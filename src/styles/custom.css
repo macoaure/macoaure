@@ -2014,3 +2014,85 @@ body::after,
 		font-size: 1.53125rem !important;
 	}
 }
+
+.sl-markdown-content .resume-skills {
+	margin-top: 0.6rem;
+	color: var(--sl-color-gray-1);
+	font-size: 0.525rem;
+	line-height: 1.4;
+}
+
+.resume-skills strong {
+	display: none;
+}
+
+/* outranks the site-wide `!important` resume list font size */
+.sl-markdown-content .resume-skills.not-content :is(ul, li) {
+	font-size: inherit !important;
+}
+
+.resume-skills ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem 0.9rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.resume-skills li {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	/* filter, not opacity: the entrance animation already drives inline opacity */
+	filter: opacity(0.65);
+	transition: filter 250ms ease;
+}
+
+.resume-skills li:hover {
+	filter: opacity(1);
+}
+
+/* PDF output keeps skills as plain, parser-friendly text. */
+@media print {
+	body:has(.resume-download) .sl-markdown-content .resume-skills {
+		color: #111;
+		font-size: 8.5pt;
+	}
+
+	body:has(.resume-download) .sl-markdown-content .resume-skills strong {
+		display: inline;
+	}
+
+	body:has(.resume-download) .sl-markdown-content .resume-skills :is(ul, li) {
+		display: inline;
+		margin: 0 !important;
+		filter: none;
+		padding: 0;
+	}
+
+	body:has(.resume-download) .sl-markdown-content .resume-skills li:not(:last-child)::after {
+		content: ' · ';
+	}
+}
+
+html.pdf-preview .sl-markdown-content .resume-skills {
+	color: #111;
+}
+
+html.pdf-preview .resume-skills strong,
+html.pdf-preview .resume-skills :is(ul, li) {
+	opacity: 1 !important;
+	transform: none !important;
+	display: inline;
+	filter: none;
+	padding: 0;
+}
+
+html.pdf-preview .resume-skills i {
+	display: none;
+}
+
+html.pdf-preview .resume-skills li:not(:last-child)::after {
+	content: ' · ';
+}

@@ -1,0 +1,162 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import type resumeData from '../data/resume.json';
+
+interface Props {
+	resume: typeof resumeData;
+	lang: 'en-US' | 'pt-BR';
+}
+
+const { resume, lang } = Astro.props;
+const t = {
+	'en-US': {
+		download: 'Save as PDF', to: 'to', present: 'to Present', skillsLabel: 'Skills', email: 'Email', phone: 'Phone',
+		profile: 'Profile', experience: 'Experience', skills: 'Skills', projects: 'Selected Projects',
+		education: 'Education', courses: 'Courses and Certifications', contact: 'Contact',
+	},
+	'pt-BR': {
+		download: 'Salvar como PDF', to: 'a', present: 'até o momento', skillsLabel: 'Habilidades', email: 'E-mail', phone: 'Telefone',
+		profile: 'Sobre', experience: 'Experiência', skills: 'Habilidades', projects: 'Projetos',
+		education: 'Formação', courses: 'Cursos e certificações', contact: 'Contato',
+	},
+}[lang];
+
+const { contact } = resume;
+const tel = `tel:${contact.phone.replace(/[^+\d]/g, '')}`;
+const short = (url: string) => url.replace(/^https:\/\/(www\.)?/, '');
+
+const month = (value: string) => {
+	const text = new Date(`${value}-01T00:00:00Z`).toLocaleDateString(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' });
+	return text[0].toUpperCase() + text.slice(1);
+};
+
+// Same slugs Starlight generated from the former Markdown headings, so deep links keep working.
+const slug = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, '').replace(/ /g, '-');
+const heading = (depth: number, text: string) => ({ depth, text, slug: slug(text) });
+
+const experience = resume.experience.map((job) => ({ ...job, heading: heading(3, `${job.title} · ${job.company}`) }));
+const education = resume.education.map((item) => ({ ...item, heading: heading(3, `${item.degree} · ${item.school}`) }));
+const sections = {
+	profile: heading(2, t.profile),
+	experience: heading(2, t.experience),
+	skills: heading(2, t.skills),
+	projects: heading(2, t.projects),
+	education: heading(2, t.education),
+	courses: heading(2, t.courses),
+	contact: heading(2, t.contact),
+};
+const headings = [
+	sections.profile,
+	sections.experience,
+	...experience.map((job) => job.heading),
+	sections.skills,
+	sections.projects,
+	sections.education,
+	...education.map((item) => item.heading),
+	sections.courses,
+	sections.contact,
+];
+
+// First match wins, so specific names come before generic words.
+const iconRules: [RegExp, string][] = [
+	[/^PHP$/, 'brands fa-php'],
+	[/^Go$/, 'brands fa-golang'],
+	[/^Java$/, 'brands fa-java'],
+	[/Laravel/, 'brands fa-laravel'],
+	[/Symfony/, 'brands fa-symfony'],
+	[/Magento/, 'brands fa-magento'],
+	[/Vue/, 'brands fa-vuejs'],
+	[/WordPress/, 'brands fa-wordpress'],
+	[/Docker/, 'brands fa-docker'],
+	[/GitHub/, 'brands fa-github'],
+	[/GitLab/, 'brands fa-gitlab'],
+	[/^Git$/, 'brands fa-git-alt'],
+	[/AWS|Amazon/, 'brands fa-aws'],
+	[/Kubernetes/, 'solid fa-dharmachakra'],
+	[/MySQL|SQL|Redis|Database/, 'solid fa-database'],
+	[/Cloud|Serverless/, 'solid fa-cloud'],
+	[/Test/, 'solid fa-vial'],
+	[/AI-/, 'solid fa-robot'],
+	[/Leadership|Management|Coordination|Mentoring/, 'solid fa-users'],
+	[/Performance|Load|Capacity/, 'solid fa-gauge-high'],
+	[/Observability|Prometheus|Grafana/, 'solid fa-chart-line'],
+	[/Incident|Recovery|Availability/, 'solid fa-shield-halved'],
+	[/Architecture|Design|Distributed/, 'solid fa-diagram-project'],
+	[/Infrastructure|Terraform|Platform/, 'solid fa-server'],
+	[/CI\/CD|Delivery|GitOps|Argo|Autoscaling/, 'solid fa-arrows-rotate'],
+	[/API|Integration/, 'solid fa-plug'],
+	[/FinOps/, 'solid fa-sack-dollar'],
+];
+const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.[1] ?? 'solid fa-code'}`;
+---
+
+<StarlightPage frontmatter={{ title: resume.title, description: resume.description }} headings={headings}>
+	<button class="sl-link-button resume-download" type="button" data-print-resume>
+		<i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+		{t.download}
+	</button>
+
+	<div class="resume-print-header">
+		<h1>{resume.name}</h1>
+		<p>{resume.headline.join(' · ')}</p>
+		<p class="resume-print-contact">
+			<a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={tel}>{contact.phone}</a> · <a href={contact.github}>{short(contact.github)}</a> · <a href={contact.linkedin}>{short(contact.linkedin)}</a>
+		</p>
+	</div>
+
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.profile.slug}>{sections.profile.text}</h2></div>
+	{resume.profile.map((text) => <p>{text}</p>)}
+
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.experience.slug}>{sections.experience.text}</h2></div>
+	{experience.map((job) => (
+		<>
+			<div class="sl-heading-wrapper level-h3"><h3 id={job.heading.slug}>{job.heading.text}</h3></div>
+			<p>
+				<time datetime={job.start}>{month(job.start)}</time> {job.end ? <>{t.to} <time datetime={job.end}>{month(job.end)}</time></> : t.present}
+				{job.location && ` · ${job.location}`}
+			</p>
+			<ul>{job.bullets.map((text) => <li>{text}</li>)}</ul>
+			<div class="resume-skills not-content">
+				<strong>{t.skillsLabel}:</strong>{' '}
+				<ul>
+					{job.skills.map((skill) => (
+						<li><i class={icon(skill)} aria-hidden="true"></i>{skill}</li>
+					))}
+				</ul>
+			</div>
+		</>
+	))}
+
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.skills.slug}>{sections.skills.text}</h2></div>
+	{resume.skills.map((group) => <p><strong>{group.category}:</strong> {group.items.join(' · ')}</p>)}
+
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.projects.slug}>{sections.projects.text}</h2></div>
+	<ul>{resume.projects.map((project) => <li><strong>{project.name}:</strong> {project.description}</li>)}</ul>
+
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.education.slug}>{sections.education.text}</h2></div>
+	{education.map((item) => (
+		<>
+			<div class="sl-heading-wrapper level-h3"><h3 id={item.heading.slug}>{item.heading.text}</h3></div>
+			<p>
+				<time datetime={item.start}>{month(item.start)}</time> {t.to} <time datetime={item.end}>{month(item.end)}</time>
+				{item.status && ` · ${item.status}`}
+			</p>
+			<p>{item.description}</p>
+		</>
+	))}
+
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.courses.slug}>{sections.courses.text}</h2></div>
+	<ul>
+		{resume.courses.map((course) => (
+			<li>{course.name}{course.date && <> · <time datetime={course.date}>{month(course.date)}</time></>}</li>
+		))}
+	</ul>
+
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.contact.slug}>{sections.contact.text}</h2></div>
+	<ul>
+		<li><a href={contact.github}>GitHub</a></li>
+		<li><a href={contact.linkedin}>LinkedIn</a></li>
+		<li>{t.email}: <a href={`mailto:${contact.email}`}>{contact.email}</a></li>
+		<li>{t.phone}: <a href={tel}>{contact.phone}</a></li>
+	</ul>
+</StarlightPage>

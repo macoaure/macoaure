@@ -1,0 +1,611 @@
+{
+	"title": "Currículo",
+	"description": "Experiência, habilidades e informações de contato de Marcos Aurelio Costa de Oliveira.",
+	"name": "Marcos Aurelio Costa de Oliveira",
+	"headline": [
+		"Arquiteto de Software",
+		"Engenheiro Backend Sênior",
+		"Gerente de Engenharia"
+	],
+	"contact": {
+		"email": "macosaures@gmail.com",
+		"phone": "+55 43 99123-6680",
+		"github": "https://github.com/macoaure",
+		"linkedin": "https://www.linkedin.com/in/macoaure"
+	},
+	"profile": [
+		"Arquiteto de software e engenheiro backend sênior com experiência em modernização de sistemas legados, construção de serviços distribuídos e liderança de equipes de engenharia em GovTech e e-commerce. Trabalho principalmente com PHP, Magento/Adobe Commerce, Laravel, Symfony, Go, Vue.js, AWS e Kubernetes.",
+		"Atuo em problemas operacionais: integrações instáveis, conciliação de pagamentos, fluxos documentais, catálogos lentos, incidentes recorrentes e implantações arriscadas. Entre os resultados recentes estão disponibilidade de 99,9%, redução de 95% no MTTR, deploys 70% mais rápidos, aumento de 192% na capacidade de processamento de eventos e redução de 65% na latência p95 de APIs."
+	],
+	"experience": [
+		{
+			"title": "Engenheiro Sênior de Backend",
+			"company": "1Doc / Softplan",
+			"start": "2025-10",
+			"end": "2026-08",
+			"location": "Londrina, Brasil",
+			"bullets": [
+				"Reduzi o tráfego da aplicação em 78% e o uso de workers em 85%, transferindo uploads de até 100 MB diretamente ao Amazon S3.",
+				"Modernizei três sistemas de documentos e mensageria, integrando aplicações PHP legadas a serviços serverless por APIs.",
+				"Processei 600.000 eventos em 28 minutos com latência p95 das APIs abaixo de 300 ms, escalando Kubernetes conforme as filas e isolando cargas.",
+				"Evitei execuções duplicadas e atualizações obsoletas em 12 milhões de entregas, combinando idempotência com atualizações condicionais no banco.",
+				"Reduzi a latência p95 de requisições ao banco de 640 para 180 ms com otimização de consultas MySQL, cache Redis e observabilidade.",
+				"Apoiei a adoção de Spec-Driven Development e engenharia assistida por IA entre aproximadamente 90 profissionais de engenharia e QA."
+			],
+			"skills": [
+				"PHP",
+				"Go",
+				"Laravel",
+				"Symfony",
+				"Hyperf",
+				"Swoole",
+				"Backend Development",
+				"AWS",
+				"Huawei Cloud",
+				"Kubernetes",
+				"Amazon S3",
+				"Amazon SQS",
+				"Serverless Architecture",
+				"Distributed Systems",
+				"MySQL",
+				"Redis",
+				"Observability",
+				"Legacy Modernization",
+				"Spec-Driven Development",
+				"AI-Assisted Software Engineering"
+			]
+		},
+		{
+			"title": "Professor Universitário",
+			"company": "UniFil",
+			"start": "2025-07",
+			"end": "2026-04",
+			"location": "Londrina, Brasil",
+			"bullets": [
+				"Lecionei programação orientada a objetos e desenvolvimento web MVC utilizando PHP, Java, princípios SOLID e padrões de projeto.",
+				"Reduzi a configuração de ambientes de aula de 90 para 10 minutos, padronizando ambientes reproduzíveis em Docker e fluxos Git.",
+				"Elevei a mediana de detecção de defeitos dos alunos de 34% para 81%, introduzindo defeitos ocultos em avaliações de testes automatizados.",
+				"Reduzi o erro mediano de estimativa de capacidade de 52% para 14% entre 60 alunos com testes de carga sob restrições controladas de recursos.",
+				"Reduzi em 48% o acoplamento mediano dos projetos dos alunos com exercícios de arquitetura e refatoração orientada a dependências."
+			],
+			"skills": [
+				"Software Engineering",
+				"PHP",
+				"Java",
+				"Object-Oriented Programming",
+				"SOLID",
+				"Design Patterns",
+				"Software Testing",
+				"Docker",
+				"Git",
+				"Code Review",
+				"Mentoring",
+				"Load Testing"
+			]
+		},
+		{
+			"title": "Sócio e Engenheiro Líder de Software",
+			"company": "Contar",
+			"start": "2025-03",
+			"end": null,
+			"location": "Remoto",
+			"bullets": [
+				"Acelerei a validação de produto de quatro semanas para cinco dias, traduzindo requisitos estratégicos em protótipos arquiteturais funcionais.",
+				"Mantive a latência p95 das APIs abaixo de 300 ms durante dois milhões de operações, isolando cargas de tenants e controlando a concorrência no banco.",
+				"Reduzi o custo de US$ 4,80 para US$ 1,65 por 10.000 transações, migrando cargas intermitentes para AWS Lambda e SQS.",
+				"Validei a consistência financeira de 10 milhões de transações, aplicando regras de partidas dobradas dentro de transações no banco de dados.",
+				"Conciliei 50.000 transações em 11 segundos com 98,7% de precisão em testes, desenvolvendo um algoritmo de correspondência com restrições financeiras.",
+				"Reduzi o lead time de entrega em 55% em uma equipe de seis pessoas com liderança técnica e releases incrementais."
+			],
+			"skills": [
+				"Software Architecture",
+				"System Design",
+				"Technical Leadership",
+				"Product Engineering",
+				"Technical Strategy",
+				"Multi-Tenant Architecture",
+				"AWS",
+				"AWS Lambda",
+				"Amazon SQS",
+				"Serverless Architecture",
+				"Distributed Systems",
+				"Software Testing",
+				"Concurrency Control",
+				"FinOps"
+			]
+		},
+		{
+			"title": "Engenheiro Principal de Software",
+			"company": "MACO Studios",
+			"start": "2024-04",
+			"end": null,
+			"location": "Remoto",
+			"bullets": [
+				"Migrei 18 milhões de registros sem indisponibilidade, mantendo sistemas legado e novo em paralelo e redirecionando gradualmente o tráfego de produção.",
+				"Reduzi o provisionamento AWS de dois dias para 35 minutos em quatro sistemas, automatizando infraestrutura, redes e controles de acesso reutilizáveis com Terraform.",
+				"Validei recuperação em 12 minutos e ponto de recuperação de 45 segundos em 24 falhas com arquitetura multi-AZ e exercícios de failover.",
+				"Reduzi a coordenação de releases de oito equipes para uma, desacoplando serviços e definindo APIs retrocompatíveis.",
+				"Eliminei 11 gargalos de produção em quatro sistemas de clientes com revisão arquitetural e otimização prática de performance."
+			],
+			"skills": [
+				"Software Architecture",
+				"Cloud Architecture",
+				"AWS",
+				"Terraform",
+				"Infrastructure as Code",
+				"Legacy Modernization",
+				"System Design",
+				"API Design",
+				"Technical Consulting",
+				"High Availability",
+				"Disaster Recovery",
+				"Performance Optimization"
+			]
+		},
+		{
+			"title": "Engenheiro de Software",
+			"company": "Farmbits",
+			"start": "2024-04",
+			"end": "2025-08",
+			"location": null,
+			"bullets": [
+				"Mantive 99,9% de disponibilidade e reduzi incidentes críticos em mais de 90% com estabilização de produção e observabilidade.",
+				"Reduzi o tempo de recuperação de incidentes de 120 minutos para menos de seis, centralizando métricas, logs e alertas com Prometheus, Grafana e Loki.",
+				"Acelerei deploys de 40 para 12 minutos, automatizando a entrega com GitHub Actions e GitOps em Kubernetes via Argo CD.",
+				"Suportei picos de tráfego de 4× com custo computacional 31% menor, escalando APIs e cargas assíncronas de forma independente em Kubernetes.",
+				"Restabeleci o processamento de 1,8 milhão de eventos de integração em 42 minutos, sem duplicar transações, usando filas persistentes e reprocessamento idempotente.",
+				"Integrei operações de comércio ao Bling, Santander e Itaú por meio de APIs de ERP e serviços bancários."
+			],
+			"skills": [
+				"AWS",
+				"Kubernetes",
+				"PHP",
+				"Magento",
+				"Observability",
+				"Prometheus",
+				"Grafana",
+				"Incident Management",
+				"CI/CD",
+				"GitHub Actions",
+				"Argo CD",
+				"Autoscaling",
+				"FinOps",
+				"System Integration",
+				"Event-Driven Architecture"
+			]
+		},
+		{
+			"title": "Arquitetura de Software",
+			"company": "BIS2BIS",
+			"start": "2022-03",
+			"end": "2024-04",
+			"location": null,
+			"bullets": [
+				"Migrei 320 cargas da AWS para Huawei Cloud em seis semanas com implantações portáveis em Kubernetes e reconciliação GitOps.",
+				"Aumentei a vazão dos serviços em 155%, de 110 para 280 RPS, adotando arquitetura PHP assíncrona com Hyperf e Swoole.",
+				"Reduzi a latência p95 em 65%, de 820 para 290 ms, com otimização da arquitetura e execução PHP.",
+				"Limitei erros de sobrecarga a 0,2%, ante 18%, durante picos de tráfego de 8×, ajustando a concorrência à capacidade do banco.",
+				"Reduzi fluxos operacionais de 75 para 12 minutos, desenvolvendo uma CLI em Go para automação de infraestrutura.",
+				"Recuperei todos os fluxos de infraestrutura interrompidos em 500 falhas, implementando operações retomáveis com estado de execução persistente."
+			],
+			"skills": [
+				"Software Architecture",
+				"PHP",
+				"Go",
+				"Hyperf",
+				"Swoole",
+				"System Design",
+				"Distributed Systems",
+				"Performance Optimization",
+				"AWS",
+				"Huawei Cloud",
+				"Kubernetes",
+				"GitOps",
+				"Argo CD",
+				"Cloud Migration",
+				"Concurrency Control"
+			]
+		},
+		{
+			"title": "Gerente de Equipe de Desenvolvimento",
+			"company": "BIS2BIS",
+			"start": "2021-03",
+			"end": "2022-03",
+			"location": null,
+			"bullets": [
+				"Gerenciei aproximadamente 40 desenvolvedores, acompanhando entregas, desenvolvimento técnico, feedback individual e padrões de engenharia.",
+				"Acelerei a preparação de releases de 45 para seis minutos em 180 repositórios, padronizando ambientes Docker e pipelines CI/CD reutilizáveis.",
+				"Limitei falhas de deploy a cinco aplicações em vez de 240, introduzindo grupos de implantação progressiva e validação automatizada.",
+				"Reduzi em 72% os incidentes causados por mudanças não testadas, separando staging de produção e introduzindo verificações automatizadas de releases.",
+				"Reduzi o tempo de fila do CI de 22 minutos para 90 segundos, separando cargas de build e reutilizando caches de dependências.",
+				"Reduzi pela metade o onboarding de desenvolvedores, de seis para três semanas, com treinamento estruturado e mentoria."
+			],
+			"skills": [
+				"Engineering Management",
+				"Technical Leadership",
+				"Mentoring",
+				"Docker",
+				"GitLab CI/CD",
+				"CI/CD",
+				"Platform Engineering",
+				"Continuous Delivery",
+				"Capacity Planning"
+			]
+		},
+		{
+			"title": "Líder Técnico",
+			"company": "BIS2BIS",
+			"start": "2020-11",
+			"end": "2021-03",
+			"location": null,
+			"bullets": [
+				"Liderei 20 desenvolvedores responsáveis por 1.200 projetos ativos e aproximadamente 800 chamados mensais.",
+				"Reduzi o backlog em 67%, de 900 para 300 chamados, priorizando impacto e definindo responsáveis técnicos.",
+				"Evitei cerca de 240 incidentes trimestrais em 180 aplicações, consolidando defeitos recorrentes em correções de dependências compartilhadas.",
+				"Identifiquei 73 configurações incompatíveis antes da publicação, automatizando testes de compatibilidade entre versões de aplicações e dependências.",
+				"Priorizei 42 melhorias de capacidade em 1.200 projetos, classificando cargas e identificando saturação de CPU e memória."
+			],
+			"skills": [
+				"Technical Leadership",
+				"PHP",
+				"Software Engineering",
+				"Capacity Planning",
+				"Root Cause Analysis",
+				"Software Testing",
+				"Observability",
+				"Incident Management"
+			]
+		},
+		{
+			"title": "Desenvolvedor Magento",
+			"company": "BIS2BIS",
+			"start": "2019-11",
+			"end": "2020-11",
+			"location": null,
+			"bullets": [
+				"Reduzi em 68% a carga de leitura do banco principal, distribuindo consultas entre réplicas MySQL e cache Redis.",
+				"Restabeleci a disponibilidade do banco em até 74 segundos em 30 falhas com failover automatizado e reconexão controlada das aplicações.",
+				"Reduzi o diagnóstico de incidentes de 60 para 10 minutos em mais de 500 projetos, centralizando os logs de produção.",
+				"Reduzi a configuração de ambientes de oito horas para 12 minutos, cocriando o Corsair para isolar dependências com Docker.",
+				"Recuperei 12.400 transações financeiras interrompidas sem cobranças duplicadas, reprocessando registros persistentes com transições de estado idempotentes.",
+				"Resolvi 3.200 chamados técnicos com diagnóstico PHP, desenvolvimento Magento e suporte à produção."
+			],
+			"skills": [
+				"PHP",
+				"Magento",
+				"MySQL",
+				"Redis",
+				"Database Replication",
+				"Docker",
+				"Caching",
+				"Observability",
+				"High Availability",
+				"Distributed Systems"
+			]
+		},
+		{
+			"title": "Desenvolvedor Júnior",
+			"company": "BIS2BIS",
+			"start": "2018-09",
+			"end": "2019-11",
+			"location": null,
+			"bullets": [
+				"Elevei a vazão do backend PHP de 35 para 92 RPS sem ampliar a infraestrutura, analisando recursos e ajustando a concorrência.",
+				"Reduzi a execução em lote de seis horas para nove minutos, substituindo varreduras completas por processamento incremental e retomável.",
+				"Restabeleci a consistência de 2,4 milhões de registros sem indisponibilidade, detectando divergências e corrigindo dados em lotes retomáveis.",
+				"Protegi a responsividade das APIs durante importações, reduzindo a latência p95 de 1,9 s para 310 ms com isolamento de cargas assíncronas.",
+				"Reduzi em 62% o tráfego da loja, desacoplando a apresentação do backend PHP com Vue.js e GraphQL.",
+				"Resolvi 1.600 chamados técnicos em aproximadamente 300 projetos com diagnóstico PHP, desenvolvimento de aplicações e suporte à produção."
+			],
+			"skills": [
+				"PHP",
+				"Backend Development",
+				"Magento",
+				"MySQL",
+				"SQL Query Optimization",
+				"Performance Optimization",
+				"Workload Isolation",
+				"GraphQL",
+				"Vue.js",
+				"Object-Oriented Programming"
+			]
+		},
+		{
+			"title": "Gerente de Projetos Voluntário",
+			"company": "Pro Indie Team",
+			"start": "2014-07",
+			"end": "2016-11",
+			"location": null,
+			"bullets": [
+				"Coordenei mais de 30 desenvolvedores e artistas na criação de protótipos de jogos independentes; aproximadamente 70% chegaram a uma demonstração jogável."
+			],
+			"skills": [
+				"Project Management",
+				"Team Coordination",
+				"Prototyping"
+			]
+		},
+		{
+			"title": "Trainee de Web Design",
+			"company": "Megamamute",
+			"start": "2015-08",
+			"end": "2016-08",
+			"location": null,
+			"bullets": [
+				"Automatizei a entrega de campanhas, reduzindo a publicação de quatro horas para oito minutos com templates PHP alimentados por dados.",
+				"Mantive a latência p95 dos arquivos abaixo de 250 ms em 1.000 RPS, separando recursos estáticos e otimizando o cache da CDN.",
+				"Evitei 46 defeitos antes da publicação ao comparar dados de campanha com registros de origem e automatizar testes de regressão visual.",
+				"Entreguei 150 campanhas de e-mail responsivas e seis landing pages promocionais, desenvolvendo interfaces web para e-commerce VTEX."
+			],
+			"skills": [
+				"PHP",
+				"Software Testing",
+				"Caching",
+				"Performance Optimization",
+				"Load Testing",
+				"CI/CD"
+			]
+		},
+		{
+			"title": "Desenvolvedor Web",
+			"company": "Guia do Explorador",
+			"start": "2015-08",
+			"end": "2016-01",
+			"location": null,
+			"bullets": [
+				"Desenvolvi temas WordPress, templates editoriais, funcionalidades AJAX e mais de 10 landing pages reutilizáveis, reduzindo em 35% o tempo de desenvolvimento."
+			],
+			"skills": [
+				"WordPress",
+				"AJAX",
+				"Web Development"
+			]
+		}
+	],
+	"skills": [
+		{
+			"category": "Backend e arquitetura",
+			"items": [
+				"PHP 5.x–8.x",
+				"Magento 1/2",
+				"Adobe Commerce",
+				"Laravel",
+				"Symfony",
+				"Hyperf",
+				"Swoole",
+				"Go",
+				"REST",
+				"SOAP",
+				"GraphQL",
+				"SOLID",
+				"monólitos modulares",
+				"microsserviços",
+				"arquitetura orientada a eventos"
+			]
+		},
+		{
+			"category": "Frontend e web",
+			"items": [
+				"Vue.js",
+				"JavaScript",
+				"jQuery",
+				"Node.js",
+				"HTML5",
+				"CSS3",
+				"Pug",
+				"Webpack",
+				"Sass",
+				"Less",
+				"WordPress",
+				"VTEX CMS"
+			]
+		},
+		{
+			"category": "Dados e mensageria",
+			"items": [
+				"MySQL",
+				"EAV",
+				"Redis",
+				"Elasticsearch",
+				"Apache Solr",
+				"Amazon SQS",
+				"retentativas",
+				"idempotência",
+				"dead-letter queues",
+				"workers assíncronos"
+			]
+		},
+		{
+			"category": "Cloud e operações",
+			"items": [
+				"AWS",
+				"Huawei Cloud",
+				"Docker",
+				"Kubernetes",
+				"ArgoCD",
+				"GitOps",
+				"GitLab CI/CD",
+				"GitHub Actions",
+				"MinIO",
+				"Dokku",
+				"Buildpacks",
+				"Prometheus",
+				"Grafana",
+				"Loki",
+				"ELK",
+				"New Relic"
+			]
+		},
+		{
+			"category": "Engenharia e liderança",
+			"items": [
+				"arquitetura de software",
+				"engenharia de performance",
+				"gestão de incidentes",
+				"análise de causa-raiz",
+				"mentoria",
+				"Jira",
+				"ServiceDesk",
+				"Specification-Driven Development",
+				"Cursor",
+				"Claude Code",
+				"Codex",
+				"testes e revisão de código assistidos por IA"
+			]
+		}
+	],
+	"projects": [
+		{
+			"name": "Proof of Erasure",
+			"description": "pesquisa sobre alegações verificáveis de exclusão de dados pessoais em sistemas blockchain imutáveis, usando dados criptografados off-chain, versionamento, Solana, Hyperledger, Solidity e Python."
+		},
+		{
+			"name": "DID Behavior Analyzer",
+			"description": "plataforma experimental de identidades descentralizadas e análise de anomalias com dados sintéticos, dashboards Vue.js e pipelines modulares."
+		},
+		{
+			"name": "Veritas",
+			"description": "protótipo de pesquisa para execução distribuída de provas de conhecimento zero, com orquestração em TypeScript e componentes em Rust."
+		},
+		{
+			"name": "Corsair",
+			"description": "automação Docker e Symfony Console para ambientes reprodutíveis de desenvolvimento Magento."
+		},
+		{
+			"name": "MageSearch",
+			"description": "busca full-text no MySQL e ponderação de relevância por atributos EAV para lojas Magento."
+		},
+		{
+			"name": "Magento Multitenancy",
+			"description": "prova de conceito com código compartilhado e balanceamento de carga para um portfólio de mais de 1.000 lojas."
+		}
+	],
+	"education": [
+		{
+			"degree": "Mestrado em Ciência da Computação",
+			"school": "Universidade Estadual de Londrina",
+			"start": "2025-01",
+			"end": "2026-12",
+			"status": "Em andamento",
+			"description": "Pesquisa sobre privacidade, exclusão verificável, criptografia e os limites de provar a recuperação de dados em sistemas descentralizados."
+		},
+		{
+			"degree": "Pós-graduação em Ciência da Computação",
+			"school": "Universidade Estadual de Londrina",
+			"start": "2023-01",
+			"end": "2025-12",
+			"status": null,
+			"description": "Arquitetura de software, sistemas distribuídos, modelagem de componentes, padrões de projeto, CI/CD, DevOps, testes, engenharia de requisitos e liderança técnica."
+		},
+		{
+			"degree": "Técnico em Sistemas de Informação",
+			"school": "SENAI",
+			"start": "2017-01",
+			"end": "2019-12",
+			"status": null,
+			"description": "Java, PHP, MySQL, desenvolvimento web, análise de sistemas, Arduino, C/C++, C#/.NET, sensores e IoT."
+		},
+		{
+			"degree": "Publicidade e Propaganda",
+			"school": "Faculdade Pitágoras",
+			"start": "2014-01",
+			"end": "2017-12",
+			"status": null,
+			"description": "Comportamento do consumidor, marketing digital, UX, branding, planejamento de campanhas, análise de conversão e conteúdo digital."
+		}
+	],
+	"courses": [
+		{
+			"name": "Sistemas de Informação pelo SENAI-LONDRINA/PR",
+			"date": null
+		},
+		{
+			"name": "Inteligência Artificial com PHP-ML pela Udemy",
+			"date": "2026-04"
+		},
+		{
+			"name": "Curso preparatório para Kubernetes Certified Application Developer (CKAD) pela Udemy",
+			"date": "2026-04"
+		},
+		{
+			"name": "Software Architecture & Technology of Large-Scale Systems pela Udemy",
+			"date": "2026-04"
+		},
+		{
+			"name": "Microservices Software Architecture: Patterns and Techniques pela Udemy",
+			"date": "2026-03"
+		},
+		{
+			"name": "Backend Master Class: Golang + Postgres + Kubernetes + gRPC pela Udemy",
+			"date": "2025-11"
+		},
+		{
+			"name": "Rust pela Udemy",
+			"date": "2025-12"
+		},
+		{
+			"name": "Jira Software pela Udemy",
+			"date": "2025-08"
+		},
+		{
+			"name": "Magento 2 Module Development pela Udemy",
+			"date": "2023-05"
+		},
+		{
+			"name": "Go (Golang): Explorando a linguagem do Google pela Udemy",
+			"date": "2024-02"
+		},
+		{
+			"name": "Blockchain Programming pela Udemy",
+			"date": "2024-02"
+		},
+		{
+			"name": "Go e Gin: Criando API REST com simplicidade pela Alura",
+			"date": "2024-02"
+		},
+		{
+			"name": "Dominando Banco de Dados com MySQL pela Udemy",
+			"date": "2024-02"
+		},
+		{
+			"name": "Docker: Ferramenta essencial para Desenvolvedores pela Udemy",
+			"date": "2022-11"
+		},
+		{
+			"name": "Testes unitários e TDD com PHP e PHPUnit pela Udemy",
+			"date": "2023-06"
+		},
+		{
+			"name": "PHP 8: Curso de Desenvolvimento Web Completo pela Udemy",
+			"date": "2023-06"
+		},
+		{
+			"name": "Curso Web Design: HTML5, CSS3 e JavaScript pela Udemy",
+			"date": "2022-05"
+		},
+		{
+			"name": "Curso Completo de PHP 7 pela Udemy",
+			"date": "2022-05"
+		},
+		{
+			"name": "SOLID: Os 5 Princípios para Boas Práticas da POO pela Udemy",
+			"date": "2022-05"
+		},
+		{
+			"name": "GitLab CI: Pipelines, Continuous Delivery e Deployment pela Udemy",
+			"date": "2022-05"
+		},
+		{
+			"name": "SOLID com PHP pela Alura",
+			"date": "2022-07"
+		},
+		{
+			"name": "PHP e Clean Architecture pela Alura",
+			"date": "2022-03"
+		},
+		{
+			"name": "Microsserviços: padrões de projeto pela Alura",
+			"date": "2021-11"
+		}
+	]
+}
