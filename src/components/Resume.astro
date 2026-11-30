@@ -12,18 +12,22 @@ const t = {
 	'en-US': {
 		download: 'Save as PDF', to: 'to', present: 'to Present', skillsLabel: 'Skills', email: 'Email', phone: 'Phone',
 		profile: 'Profile', experience: 'Experience', skills: 'Skills', projects: 'Selected Projects',
-		education: 'Education', courses: 'Courses and Certifications', contact: 'Contact',
+		education: 'Education', courses: 'Courses and Certifications', contact: 'Contact', remote: 'Remote', inSite: 'On site', hybrid: 'Hybrid',
 	},
 	'pt-BR': {
 		download: 'Salvar como PDF', to: 'a', present: 'até o momento', skillsLabel: 'Habilidades', email: 'E-mail', phone: 'Telefone',
 		profile: 'Sobre', experience: 'Experiência', skills: 'Habilidades', projects: 'Projetos',
-		education: 'Formação', courses: 'Cursos e certificações', contact: 'Contato',
+		education: 'Formação', courses: 'Cursos e certificações', contact: 'Contato', remote: 'Remoto', inSite: 'Presencial', hybrid: 'Híbrido',
 	},
 }[lang];
 
 const { contact } = resume;
 const tel = `tel:${contact.phone.replace(/[^+\d]/g, '')}`;
 const short = (url: string) => url.replace(/^https:\/\/(www\.)?/, '');
+const formatLocation = (location: string | { city: string | null; state: string | null; country: string }) =>
+	typeof location === 'string' ? location : [location.city, location.state, location.country].filter(Boolean).join(', ');
+const workType = (type: 'in site' | 'hybrid' | 'remote' | undefined) => type === 'remote' ? t.remote : type === 'hybrid' ? t.hybrid : type === 'in site' ? t.inSite : null;
+const institution = (key: string) => resume.institutions?.[key as keyof typeof resume.institutions];
 
 const month = (value: string) => {
 	const text = new Date(`${value}-01T00:00:00Z`).toLocaleDateString(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -110,10 +114,15 @@ const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.
 	<div class="sl-heading-wrapper level-h2"><h2 id={sections.experience.slug}>{sections.experience.text}</h2></div>
 	{experience.map((job) => (
 		<>
-			<div class="sl-heading-wrapper level-h3"><h3 id={job.heading.slug}>{job.heading.text}</h3></div>
+			<div class="sl-heading-wrapper level-h3">
+				<h3 id={job.heading.slug}>
+					{job.title} · {job.url ? <a href={job.url}>{job.company}</a> : job.company}
+				</h3>
+			</div>
 			<p>
 				<time datetime={job.start}>{month(job.start)}</time> {job.end ? <>{t.to} <time datetime={job.end}>{month(job.end)}</time></> : t.present}
-				{job.location && ` · ${job.location}`}
+				{job.location && ` · ${formatLocation(job.location)}`}
+				{workType(job.type) && ` · ${workType(job.type)}`}
 			</p>
 			<ul>{job.bullets.map((text) => <li>{text}</li>)}</ul>
 			<div class="resume-skills not-content">
@@ -141,6 +150,8 @@ const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.
 				<time datetime={item.start}>{month(item.start)}</time> {t.to} <time datetime={item.end}>{month(item.end)}</time>
 				{item.status && ` · ${item.status}`}
 			</p>
+			{item.institution && institution(item.institution) && <p><strong>{institution(item.institution)?.name}</strong></p>}
+			{item.bullets?.length && <ul>{item.bullets.map((text) => <li>{text}</li>)}</ul>}
 			<p>{item.description}</p>
 		</>
 	))}
@@ -148,7 +159,10 @@ const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.
 	<div class="sl-heading-wrapper level-h2"><h2 id={sections.courses.slug}>{sections.courses.text}</h2></div>
 	<ul>
 		{resume.courses.map((course) => (
-			<li>{course.name}{course.date && <> · <time datetime={course.date}>{month(course.date)}</time></>}</li>
+			<li>
+				<strong>{course.institution}</strong> · {course.name}{course.date && <> · <time datetime={course.date}>{month(course.date)}</time></>}
+				{course.bullets?.length && <ul>{course.bullets.map((text) => <li>{text}</li>)}</ul>}
+			</li>
 		))}
 	</ul>
 

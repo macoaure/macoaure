@@ -1,611 +1,1040 @@
 {
-	"title": "Resume",
-	"description": "Experience, skills, and contact information for Marcos Aurelio Costa de Oliveira.",
-	"name": "Marcos Aurelio Costa de Oliveira",
-	"headline": [
-		"Software Architect",
-		"Senior Backend Engineer",
-		"Engineering Manager"
-	],
-	"contact": {
-		"email": "macosaures@gmail.com",
-		"phone": "+55 43 99123-6680",
-		"github": "https://github.com/macoaure",
-		"linkedin": "https://www.linkedin.com/in/macoaure"
-	},
-	"profile": [
-		"Software architect and senior backend engineer with experience modernizing legacy systems, building distributed services, and leading engineering teams across GovTech and e-commerce. I work mainly with PHP, Magento/Adobe Commerce, Laravel, Symfony, Go, Vue.js, AWS, and Kubernetes.",
-		"My work focuses on operational problems: unreliable integrations, payment reconciliation, document workflows, slow catalogs, recurring incidents, and risky deployments. Recent results include 99.9% availability, 95% lower MTTR, 70% faster deployments, 192% higher event-processing capacity, and 65% lower API p95 latency."
-	],
-	"experience": [
-		{
-			"title": "Senior Backend Engineer",
-			"company": "1Doc / Softplan",
-			"start": "2025-10",
-			"end": "2026-08",
-			"location": "Londrina, Brazil",
-			"bullets": [
-				"Reduced application traffic by 78% and worker usage by 85% by offloading uploads up to 100 MB directly to Amazon S3.",
-				"Modernized three document and messaging systems by integrating legacy PHP applications with serverless services through APIs.",
-				"Processed 600,000 queued events in 28 minutes while maintaining API p95 below 300 ms through queue-driven Kubernetes autoscaling and workload isolation.",
-				"Prevented duplicate execution and stale updates across 12 million event deliveries by combining idempotency with conditional database updates.",
-				"Reduced database-backed request p95 from 640 to 180 ms through MySQL query optimization, Redis caching and observability.",
-				"Supported adoption of Spec-Driven Development and AI-assisted engineering among approximately 90 engineering and QA professionals."
-			],
-			"skills": [
-				"PHP",
-				"Go",
-				"Laravel",
-				"Symfony",
-				"Hyperf",
-				"Swoole",
-				"Backend Development",
-				"AWS",
-				"Huawei Cloud",
-				"Kubernetes",
-				"Amazon S3",
-				"Amazon SQS",
-				"Serverless Architecture",
-				"Distributed Systems",
-				"MySQL",
-				"Redis",
-				"Observability",
-				"Legacy Modernization",
-				"Spec-Driven Development",
-				"AI-Assisted Software Engineering"
-			]
-		},
-		{
-			"title": "University Professor",
-			"company": "UniFil",
-			"start": "2025-07",
-			"end": "2026-04",
-			"location": "Londrina, Brazil",
-			"bullets": [
-				"Taught object-oriented programming and MVC web development using PHP, Java, SOLID principles and design patterns.",
-				"Cut classroom environment setup from 90 to 10 minutes by standardizing reproducible Docker environments and Git workflows.",
-				"Raised median student defect-detection scores from 34% to 81% by introducing hidden defects into automated testing assessments.",
-				"Reduced median capacity-estimation error from 52% to 14% among 60 students through load testing under controlled resource constraints.",
-				"Reduced median coupling in student projects by 48% through practical architecture exercises and dependency-focused refactoring."
-			],
-			"skills": [
-				"Software Engineering",
-				"PHP",
-				"Java",
-				"Object-Oriented Programming",
-				"SOLID",
-				"Design Patterns",
-				"Software Testing",
-				"Docker",
-				"Git",
-				"Code Review",
-				"Mentoring",
-				"Load Testing"
-			]
-		},
-		{
-			"title": "Partner & Lead Software Engineer",
-			"company": "Contar",
-			"start": "2025-03",
-			"end": null,
-			"location": "Remote",
-			"bullets": [
-				"Accelerated product validation from four weeks to five days by translating strategic product requirements into working architectural prototypes.",
-				"Maintained API p95 below 300 ms during two million operations by isolating tenant workloads and controlling database concurrency.",
-				"Lowered processing cost from $4.80 to $1.65 per 10,000 transactions by moving intermittent batch workloads to AWS Lambda and SQS.",
-				"Verified financial consistency across 10 million transactions by enforcing double-entry accounting rules within database transactions.",
-				"Reconciled 50,000 transactions in 11 seconds at 98.7% test accuracy by designing a constrained transaction-matching algorithm.",
-				"Reduced delivery lead time by 55% across a six-person team through technical leadership and incremental releases."
-			],
-			"skills": [
-				"Software Architecture",
-				"System Design",
-				"Technical Leadership",
-				"Product Engineering",
-				"Technical Strategy",
-				"Multi-Tenant Architecture",
-				"AWS",
-				"AWS Lambda",
-				"Amazon SQS",
-				"Serverless Architecture",
-				"Distributed Systems",
-				"Software Testing",
-				"Concurrency Control",
-				"FinOps"
-			]
-		},
-		{
-			"title": "Principal Software Engineer",
-			"company": "MACO Studios",
-			"start": "2024-04",
-			"end": null,
-			"location": "Remote",
-			"bullets": [
-				"Migrated 18 million records without downtime by running legacy and replacement systems in parallel and gradually redirecting production traffic.",
-				"Cut AWS provisioning from two days to 35 minutes across four systems by codifying reusable infrastructure, networking and access controls in Terraform.",
-				"Validated a 12-minute recovery time and 45-second recovery point across 24 failures through multi-AZ architecture and database failover drills.",
-				"Reduced release coordination from eight teams to one by decoupling services and defining backward-compatible APIs.",
-				"Removed 11 production bottlenecks across four client systems through architecture reviews and hands-on performance optimization."
-			],
-			"skills": [
-				"Software Architecture",
-				"Cloud Architecture",
-				"AWS",
-				"Terraform",
-				"Infrastructure as Code",
-				"Legacy Modernization",
-				"System Design",
-				"API Design",
-				"Technical Consulting",
-				"High Availability",
-				"Disaster Recovery",
-				"Performance Optimization"
-			]
-		},
-		{
-			"title": "Software Engineer",
-			"company": "Farmbits",
-			"start": "2024-04",
-			"end": "2025-08",
-			"location": null,
-			"bullets": [
-				"Maintained 99.9% availability and reduced critical incidents by over 90% through production stabilization and observability.",
-				"Reduced incident recovery time from 120 minutes to under six by centralizing production metrics, logs and alerts with Prometheus, Grafana and Loki.",
-				"Accelerated deployments from 40 to 12 minutes by automating delivery through GitHub Actions and Kubernetes GitOps with Argo CD.",
-				"Supported 4× peak traffic at 31% lower compute cost by scaling API and background workloads independently on Kubernetes.",
-				"Restored integration processing for 1.8 million failed events in 42 minutes without duplicate transactions through durable queues and idempotent replay.",
-				"Integrated commerce workflows with Bling, Santander and Itaú through ERP and banking APIs."
-			],
-			"skills": [
-				"AWS",
-				"Kubernetes",
-				"PHP",
-				"Magento",
-				"Observability",
-				"Prometheus",
-				"Grafana",
-				"Incident Management",
-				"CI/CD",
-				"GitHub Actions",
-				"Argo CD",
-				"Autoscaling",
-				"FinOps",
-				"System Integration",
-				"Event-Driven Architecture"
-			]
-		},
-		{
-			"title": "Software Architecture",
-			"company": "BIS2BIS",
-			"start": "2022-03",
-			"end": "2024-04",
-			"location": null,
-			"bullets": [
-				"Migrated 320 workloads from AWS to Huawei Cloud in six weeks using portable Kubernetes deployments and GitOps reconciliation.",
-				"Increased service throughput by 155%, from 110 to 280 RPS, by adopting asynchronous PHP architecture with Hyperf and Swoole.",
-				"Reduced p95 latency by 65%, from 820 to 290 ms, through PHP runtime and architecture optimization.",
-				"Contained overload errors at 0.2%, down from 18%, during 8× traffic spikes by adapting concurrency to database capacity.",
-				"Cut operational workflows from 75 to 12 minutes by developing a Go CLI for infrastructure automation.",
-				"Recovered every interrupted infrastructure workflow across 500 failures by implementing restartable operations with persisted execution state."
-			],
-			"skills": [
-				"Software Architecture",
-				"PHP",
-				"Go",
-				"Hyperf",
-				"Swoole",
-				"System Design",
-				"Distributed Systems",
-				"Performance Optimization",
-				"AWS",
-				"Huawei Cloud",
-				"Kubernetes",
-				"GitOps",
-				"Argo CD",
-				"Cloud Migration",
-				"Concurrency Control"
-			]
-		},
-		{
-			"title": "Development Team Manager",
-			"company": "BIS2BIS",
-			"start": "2021-03",
-			"end": "2022-03",
-			"location": null,
-			"bullets": [
-				"Managed approximately 40 developers, overseeing delivery, technical development, individual feedback and engineering standards.",
-				"Accelerated release preparation from 45 to six minutes across 180 repositories by standardizing Docker environments and reusable CI/CD pipelines.",
-				"Contained deployment failures to five applications instead of 240 by introducing staged rollout groups and automated release validation.",
-				"Reduced incidents from untested changes by 72% by separating staging from production and introducing automated release checks.",
-				"Cut CI queue times from 22 minutes to 90 seconds by separating build workloads and reusing dependency caches.",
-				"Halved developer onboarding from six weeks to three through structured training and mentoring."
-			],
-			"skills": [
-				"Engineering Management",
-				"Technical Leadership",
-				"Mentoring",
-				"Docker",
-				"GitLab CI/CD",
-				"CI/CD",
-				"Platform Engineering",
-				"Continuous Delivery",
-				"Capacity Planning"
-			]
-		},
-		{
-			"title": "Technical Lead",
-			"company": "BIS2BIS",
-			"start": "2020-11",
-			"end": "2021-03",
-			"location": null,
-			"bullets": [
-				"Led 20 developers supporting 1,200 active projects and processing approximately 800 monthly tickets.",
-				"Reduced the backlog by 67%, from 900 to 300 tickets, by prioritizing impact and assigning clear technical ownership.",
-				"Prevented an estimated 240 quarterly incidents across 180 applications by consolidating recurring defects into shared dependency fixes.",
-				"Detected 73 breaking configurations before release by automating compatibility tests across application and dependency versions.",
-				"Prioritized 42 capacity improvements across 1,200 projects by classifying workloads and identifying CPU and memory saturation."
-			],
-			"skills": [
-				"Technical Leadership",
-				"PHP",
-				"Software Engineering",
-				"Capacity Planning",
-				"Root Cause Analysis",
-				"Software Testing",
-				"Observability",
-				"Incident Management"
-			]
-		},
-		{
-			"title": "Magento Developer",
-			"company": "BIS2BIS",
-			"start": "2019-11",
-			"end": "2020-11",
-			"location": null,
-			"bullets": [
-				"Reduced primary database read load by 68% by routing read-heavy workloads to MySQL replicas and caching frequent queries in Redis.",
-				"Restored database availability within 74 seconds across 30 failures through automated failover and controlled application reconnection.",
-				"Cut incident diagnosis from 60 to 10 minutes across 500+ projects by consolidating production logs into centralized observability.",
-				"Shortened environment setup from eight hours to 12 minutes by co-creating Corsair to isolate application dependencies with Docker.",
-				"Restored 12,400 interrupted financial transactions without duplicate charges by replaying durable transaction records through idempotent state transitions.",
-				"Closed 3,200 technical tickets through PHP troubleshooting, Magento development and production support."
-			],
-			"skills": [
-				"PHP",
-				"Magento",
-				"MySQL",
-				"Redis",
-				"Database Replication",
-				"Docker",
-				"Caching",
-				"Observability",
-				"High Availability",
-				"Distributed Systems"
-			]
-		},
-		{
-			"title": "Junior Developer",
-			"company": "BIS2BIS",
-			"start": "2018-09",
-			"end": "2019-11",
-			"location": null,
-			"bullets": [
-				"Increased PHP backend throughput from 35 to 92 RPS without extra infrastructure by profiling resource usage and tuning concurrency.",
-				"Cut batch execution from six hours to nine minutes by replacing full database scans with incremental, restartable processing.",
-				"Restored consistency across 2.4 million records without downtime by detecting discrepancies and repairing affected data in restartable batches.",
-				"Protected API responsiveness during imports, lowering p95 from 1.9 seconds to 310 ms by isolating background workloads.",
-				"Reduced storefront data transfer by 62% by decoupling presentation from the PHP backend with Vue.js and GraphQL.",
-				"Resolved 1,600 technical requests across approximately 300 projects through PHP troubleshooting, application development and production support."
-			],
-			"skills": [
-				"PHP",
-				"Backend Development",
-				"Magento",
-				"MySQL",
-				"SQL Query Optimization",
-				"Performance Optimization",
-				"Workload Isolation",
-				"GraphQL",
-				"Vue.js",
-				"Object-Oriented Programming"
-			]
-		},
-		{
-			"title": "Volunteer Project Manager",
-			"company": "Pro Indie Team",
-			"start": "2014-07",
-			"end": "2016-11",
-			"location": null,
-			"bullets": [
-				"Coordinated more than 30 developers and artists building independent game prototypes, with approximately 70% reaching a playable demo."
-			],
-			"skills": [
-				"Project Management",
-				"Team Coordination",
-				"Prototyping"
-			]
-		},
-		{
-			"title": "Web Design Trainee",
-			"company": "Megamamute",
-			"start": "2015-08",
-			"end": "2016-08",
-			"location": null,
-			"bullets": [
-				"Automated campaign delivery, cutting publishing time from four hours to eight minutes through a data-driven PHP template pipeline.",
-				"Kept asset latency below 250 ms p95 at 1,000 RPS by separating static assets and optimizing CDN caching.",
-				"Prevented 46 pre-release defects by comparing campaign data against source records and automating visual regression tests.",
-				"Delivered 150 responsive email campaigns and six promotional landing pages by developing web interfaces for VTEX e-commerce."
-			],
-			"skills": [
-				"PHP",
-				"Software Testing",
-				"Caching",
-				"Performance Optimization",
-				"Load Testing",
-				"CI/CD"
-			]
-		},
-		{
-			"title": "Web Developer",
-			"company": "Guia do Explorador",
-			"start": "2015-08",
-			"end": "2016-01",
-			"location": null,
-			"bullets": [
-				"Built WordPress themes, editorial templates, AJAX features, and more than 10 reusable landing pages, reducing page-development time by 35%."
-			],
-			"skills": [
-				"WordPress",
-				"AJAX",
-				"Web Development"
-			]
-		}
-	],
-	"skills": [
-		{
-			"category": "Backend and architecture",
-			"items": [
-				"PHP 5.x–8.x",
-				"Magento 1/2",
-				"Adobe Commerce",
-				"Laravel",
-				"Symfony",
-				"Hyperf",
-				"Swoole",
-				"Go",
-				"REST",
-				"SOAP",
-				"GraphQL",
-				"SOLID",
-				"modular monoliths",
-				"microservices",
-				"event-driven architecture"
-			]
-		},
-		{
-			"category": "Frontend and web",
-			"items": [
-				"Vue.js",
-				"JavaScript",
-				"jQuery",
-				"Node.js",
-				"HTML5",
-				"CSS3",
-				"Pug",
-				"Webpack",
-				"Sass",
-				"Less",
-				"WordPress",
-				"VTEX CMS"
-			]
-		},
-		{
-			"category": "Data and messaging",
-			"items": [
-				"MySQL",
-				"EAV",
-				"Redis",
-				"Elasticsearch",
-				"Apache Solr",
-				"Amazon SQS",
-				"retries",
-				"idempotency",
-				"dead-letter queues",
-				"asynchronous workers"
-			]
-		},
-		{
-			"category": "Cloud and operations",
-			"items": [
-				"AWS",
-				"Huawei Cloud",
-				"Docker",
-				"Kubernetes",
-				"ArgoCD",
-				"GitOps",
-				"GitLab CI/CD",
-				"GitHub Actions",
-				"MinIO",
-				"Dokku",
-				"Buildpacks",
-				"Prometheus",
-				"Grafana",
-				"Loki",
-				"ELK",
-				"New Relic"
-			]
-		},
-		{
-			"category": "Engineering and leadership",
-			"items": [
-				"software architecture",
-				"performance engineering",
-				"incident management",
-				"root-cause analysis",
-				"mentoring",
-				"Jira",
-				"ServiceDesk",
-				"Specification-Driven Development",
-				"Cursor",
-				"Claude Code",
-				"Codex",
-				"testing and AI-assisted code review"
-			]
-		}
-	],
-	"projects": [
-		{
-			"name": "Proof of Erasure",
-			"description": "Research into verifiable deletion claims for personal data in immutable blockchain systems, using off-chain encrypted data, versioning, Solana, Hyperledger, Solidity, and Python experiments."
-		},
-		{
-			"name": "DID Behavior Analyzer",
-			"description": "Experimental DID and anomaly-analysis platform using synthetic data, Vue.js dashboards, and modular processing pipelines."
-		},
-		{
-			"name": "Veritas",
-			"description": "Research prototype for distributed zero-knowledge proof execution using TypeScript orchestration and Rust components."
-		},
-		{
-			"name": "Corsair",
-			"description": "Docker and Symfony Console automation for reproducible Magento development environments."
-		},
-		{
-			"name": "MageSearch",
-			"description": "MySQL full-text product search and EAV relevance weighting for Magento stores."
-		},
-		{
-			"name": "Magento Multitenancy",
-			"description": "Shared-code and load-balanced multitenancy proof of concept for a portfolio of more than 1,000 stores."
-		}
-	],
-	"education": [
-		{
-			"degree": "Master’s in Computer Science",
-			"school": "State University of Londrina",
-			"start": "2025-01",
-			"end": "2026-12",
-			"status": "In progress",
-			"description": "Research on privacy, verifiable deletion, cryptography, and the limits of proving data recovery in decentralized systems."
-		},
-		{
-			"degree": "Graduate Specialization in Computer Science",
-			"school": "State University of Londrina",
-			"start": "2023-01",
-			"end": "2025-12",
-			"status": null,
-			"description": "Software architecture, distributed systems, component modeling, design patterns, software engineering, CI/CD, DevOps, testing, requirements engineering, and technical leadership."
-		},
-		{
-			"degree": "Technical Degree in Information Systems",
-			"school": "SENAI",
-			"start": "2017-01",
-			"end": "2019-12",
-			"status": null,
-			"description": "Java, PHP, MySQL, web development, systems analysis, Arduino, C/C++, C#/.NET, sensors, and IoT."
-		},
-		{
-			"degree": "Advertising and Marketing",
-			"school": "Faculdade Pitágoras",
-			"start": "2014-01",
-			"end": "2017-12",
-			"status": null,
-			"description": "Consumer behavior, digital marketing, UX, branding, campaign planning, conversion analysis, and digital content."
-		}
-	],
-	"courses": [
-		{
-			"name": "Systems Information from SENAI-LONDRINA/PR",
-			"date": null
-		},
-		{
-			"name": "Artificial Intelligence with PHP-ML from Udemy",
-			"date": "2026-04"
-		},
-		{
-			"name": "Kubernetes Certified Application Developer (CKAD) Preparation from Udemy",
-			"date": "2026-04"
-		},
-		{
-			"name": "Software Architecture & Technology of Large-Scale Systems from Udemy",
-			"date": "2026-04"
-		},
-		{
-			"name": "Microservices Software Architecture: Patterns and Techniques from Udemy",
-			"date": "2026-03"
-		},
-		{
-			"name": "Backend Master Class: Golang + Postgres + Kubernetes + gRPC from Udemy",
-			"date": "2025-11"
-		},
-		{
-			"name": "Rust from Udemy",
-			"date": "2025-12"
-		},
-		{
-			"name": "Jira Software from Udemy",
-			"date": "2025-08"
-		},
-		{
-			"name": "Magento 2 Module Development from Udemy",
-			"date": "2023-05"
-		},
-		{
-			"name": "Go (Golang): Exploring Google’s Language from Udemy",
-			"date": "2024-02"
-		},
-		{
-			"name": "Blockchain Programming from Udemy",
-			"date": "2024-02"
-		},
-		{
-			"name": "Go and Gin: Creating REST APIs Easily from Alura",
-			"date": "2024-02"
-		},
-		{
-			"name": "Dominating Databases with MySQL from Udemy",
-			"date": "2024-02"
-		},
-		{
-			"name": "Docker: Essential Tool for Developers from Udemy",
-			"date": "2022-11"
-		},
-		{
-			"name": "Unit Testing and TDD with PHP and PHPUnit from Udemy",
-			"date": "2023-06"
-		},
-		{
-			"name": "PHP 8: Complete Web Development Course from Udemy",
-			"date": "2023-06"
-		},
-		{
-			"name": "Web Design: HTML5, CSS3 and JavaScript from Udemy",
-			"date": "2022-05"
-		},
-		{
-			"name": "Complete PHP 7 Course from Udemy",
-			"date": "2022-05"
-		},
-		{
-			"name": "SOLID: The Five Principles of Object-Oriented Programming from Udemy",
-			"date": "2022-05"
-		},
-		{
-			"name": "GitLab CI: Pipelines, Continuous Delivery and Deployment from Udemy",
-			"date": "2022-05"
-		},
-		{
-			"name": "SOLID with PHP from Alura",
-			"date": "2022-07"
-		},
-		{
-			"name": "PHP and Clean Architecture from Alura",
-			"date": "2022-03"
-		},
-		{
-			"name": "Microservices: Design Patterns from Alura",
-			"date": "2021-11"
-		}
-	]
+    "title": "Resume",
+    "description": "",
+    "name": "Marcos Aurelio Costa de Oliveira",
+    "headline": [
+        "Software Architect",
+        "Senior Backend Engineer",
+        "Legacy Systems Modernization",
+        "Distributed Systems"
+    ],
+    "contact": {
+        "email": "macosaures@gmail.com",
+        "phone": "+55 43 99123-6680",
+        "github": "https://github.com/macoaure",
+        "linkedin": "https://www.linkedin.com/in/macoaure"
+    },
+    "companies": {
+        "BIS2BIS": {
+            "url": "https://bis2bis.com.br/",
+            "description": "Technology company specializing in custom commerce and e-commerce platforms for medium and large B2B, B2C, and D2C operations.",
+            "bullets": [
+                "Custom platforms for B2B, B2C, and D2C operations",
+                "Integrations with ERPs, CRMs, marketplaces, payment gateways, and shipping carriers",
+                "Checkout, logistics, dashboards, OMS, CMS, and marketing",
+                "Assisted migration preserving data, SEO, and product catalogs",
+                "Consultative support, performance, and scalability"
+            ],
+            "characteristics": [
+                "B2B and B2C online stores",
+                "Smart checkout and payments",
+                "Integrations with ERPs, CRMs, hubs, marketplaces, and shipping carriers",
+                "Multi-distribution-center operations and logistics",
+                "Dashboards, OMS, and CMS",
+                "Affiliate management and marketing tools",
+                "Customization without direct code changes",
+                "Assisted migration preserving data, SEO, and product catalogs",
+                "Consultative support with a focus on performance and scalability"
+            ]
+        },
+        "Belagrícola": {
+            "url": "https://www.belagricola.com.br/",
+            "description": "Agricultural input distributor and technology solutions provider supporting farmers with products, technical assistance, crop financing, and services across the agricultural supply chain.",
+            "bullets": [
+                "More than 8,500 farmers served across Paraná and São Paulo",
+                "21 retail locations and receiving and storage facilities",
+                "Distribution of seeds, crop protection products, and other agricultural inputs",
+                "Technical assistance, training, and crop production financing",
+                "Technology, data management, research, innovation, and agricultural sustainability"
+            ],
+            "characteristics": [
+                "Founded in 1985 in Paraná",
+                "Operations in Paraná and São Paulo",
+                "More than 8,500 farmers served",
+                "21 retail locations",
+                "Receiving, storage, and distribution facilities",
+                "Seeds, crop protection products, and other agricultural inputs",
+                "Technical assistance and training",
+                "Agricultural data management and technology solutions",
+                "Research, innovation, sustainability, and ESG principles",
+                "Technical events and platforms such as BelaSafra and Rota da Produtividade"
+            ]
+        },
+        "1Doc": {
+            "url": "https://1doc.com.br/",
+            "description": "Digital management platform replacing paper-based processes with integrated document, request tracking, communication, and customer service workflows for public institutions and businesses.",
+            "bullets": [
+                "Management of processes, documents, official submissions, memoranda, and permits",
+                "Workflows with defined stages, responsibilities, and deadline tracking",
+                "Legally valid bulk digital signatures",
+                "Customer service, ombudsman services, performance indicators, and transparency",
+                "Solutions for municipalities, city councils, sanitation utilities, public-sector pension systems (RPPS), public works, and businesses"
+            ],
+            "characteristics": [
+                "Process and document management",
+                "Official submissions, memoranda, permits, and service requests",
+                "Workflows with defined stages and responsibilities",
+                "Legally valid bulk digital signatures",
+                "Centralized service portal for citizen and customer requests",
+                "Ombudsman services, communication, and transparency",
+                "Performance indicators and management reports",
+                "Data integration within a single platform",
+                "Solutions for municipalities, city councils, sanitation utilities, public-sector pension systems (RPPS), public works, and businesses",
+                "More than 900 institutions served, according to the website"
+            ]
+        },
+        "Contar": {
+            "url": "https://contar.pro/",
+            "description": "The provided domain was inaccessible during research. In the context of this resume, the company is associated with financial technology products and transaction processing, reconciliation, and integration operations.",
+            "bullets": [
+                "User-provided domain: contar.pro",
+                "Corporate website unavailable during the review",
+                "Professional context involving financial processing and reconciliation",
+                "Operations involving integrations and transactions"
+            ],
+            "characteristics": [
+                "Provided domain: contar.pro",
+                "Corporate description could not be confirmed on the website during the review",
+                "Professional context involving financial transactions, reconciliation, and integrations"
+            ]
+        },
+        "Softplan": {
+            "url": "https://www.softplan.com.br/",
+            "description": "One of Brazil’s largest software companies and a pioneer in public-sector digital transformation, developing customized solutions to modernize processes and improve agility, transparency, and efficiency.",
+            "bullets": [
+                "Infrastructure and public works solutions",
+                "Digital and administrative process automation",
+                "Products for public defender offices, public prosecution offices, government attorney offices, and courts",
+                "Artificial intelligence solutions for the public sector",
+                "More than 900 customers and 1,500 professionals, according to the website"
+            ],
+            "characteristics": [
+                "35 years in the market",
+                "More than 1,500 specialized professionals",
+                "More than 900 customers in Brazil and abroad",
+                "Infrastructure and public works: inspections, maintenance, revenue, costs, and contracts",
+                "Digital and administrative processes: BPM, environmental licensing, co-financed projects, and 1Doc",
+                "Justice: solutions for public defender offices, public prosecution offices, government attorney offices, and courts",
+                "Artificial intelligence solutions",
+                "Focus on public-sector operations and complex operational challenges"
+            ]
+        },
+        "UniFil": {
+            "url": "https://unifil.br/",
+            "description": "University center in Londrina providing higher education, technical training, research, and community outreach through on-campus and distance learning programs aligned with technological and labor market developments.",
+            "bullets": [
+                "Established in 1972 and recognized as a university center since 2001",
+                "On-campus and distance-learning undergraduate programs, postgraduate programs, and technical courses",
+                "Academic infrastructure with laboratories and training facilities",
+                "Research, undergraduate research, community outreach, and publications",
+                "Community services and initiatives integrated with Grupo IFL"
+            ],
+            "characteristics": [
+                "Established in 1972 and recognized as a university center since 2001",
+                "On-campus and distance-learning undergraduate programs",
+                "Postgraduate programs, MBAs, specializations, and technology programs",
+                "Technical and vocational education",
+                "Institutional evaluation score of 5 for on-campus and distance learning, as reported by the institution",
+                "Infrastructure with laboratories and academic facilities",
+                "Research, undergraduate research, community outreach, and publications",
+                "Research ethics committees for human and animal research",
+                "Learning centers, virtual learning environment, and community services",
+                "Integration with Grupo IFL initiatives, including a school, veterinary hospital, and institute"
+            ]
+        },
+        "Megamamute": {
+            "url": "https://www.megamamute.com.br/",
+            "description": "Brazilian e-commerce retailer selling home goods, technology, computing products, 3D printing equipment, mobile phones, appliances, childcare products, and products for agriculture, industry, and commerce.",
+            "bullets": [
+                "Online store with customer accounts, wish lists, shopping cart, and checkout",
+                "Extensive product catalog organized by departments and subcategories",
+                "Home appliances, small appliances, computing products, smartphones, and accessories",
+                "3D printers, scanners, filaments, resins, and laser engraving equipment",
+                "Baby products, beauty, TV and video, air conditioning, and ventilation categories",
+                "Customer service, FAQs, exchanges, returns, and customer support"
+            ],
+            "characteristics": [
+                "B2C e-commerce",
+                "Diversified consumer goods and technology catalog",
+                "Online sales with promotions, discounts, and installment payments",
+                "Customer service via support channels and email",
+                "3D printing and digital fabrication product categories"
+            ]
+        },
+        "Guia do Explorador": {
+            "url": "https://www.guiadoexplorador.com.br/",
+            "description": "Brazilian student-run content company affiliated with Faculdade Pitágoras in Londrina, producing journalism, analysis, podcasts, newsletters, and storytelling connecting creativity, culture, business, and technology.",
+            "bullets": [
+                "Editorial content on creativity, culture, social media, business, technology, and Brazil",
+                "Daily and Sunday newsletters featuring curated content, analysis, and interviews",
+                "Text, audio, video, and branded content production"
+            ],
+            "characteristics": [
+                "Digital media and content production",
+                "Journalism, opinion, and market analysis",
+                "Podcasts and audio distribution",
+                "Newsletters and subscriber community",
+                "Branded content and storytelling for brands",
+                "Focus on creativity, culture, business, technology, and communications"
+            ]
+        }
+    },
+    "institutions": {
+        "UEL": {
+            "name": "Londrina State University",
+            "url": "https://www.uel.br/",
+            "description": "Public state university offering undergraduate and postgraduate programs, research, and community outreach. The Department of Computer Science offers a master’s degree in Computer Science and a postgraduate specialization in Software Engineering.",
+            "characteristics": [
+                "Public state institution in Paraná",
+                "Campus in Londrina",
+                "Master’s degree in Computer Science",
+                "Postgraduate specialization in Software Engineering",
+                "Research in computing, systems, and information technology",
+                "Education focused on research, teaching, and technological development"
+            ]
+        },
+        "SENAI": {
+            "name": "National Service for Industrial Training — SENAI Paraná",
+            "url": "https://www.senaipr.org.br/",
+            "description": "Industry-affiliated vocational education institution providing practical technical training aligned with industry needs.",
+            "characteristics": [
+                "Vocational and technological education",
+                "Dr. Celso Charuri campus in Londrina",
+                "On-campus and distance-learning technical courses",
+                "Systems Development training",
+                "Focus on employability, practical training, and industry partnerships",
+                "Technology, Industry 4.0, and solution development"
+            ]
+        },
+        "Faculdade Pitágoras": {
+            "name": "Faculdade Pitágoras",
+            "url": "https://www.pitagoras.com.br/",
+            "description": "Higher education institution offering on-campus, blended, and distance-learning programs in communications, business, technology, and engineering.",
+            "characteristics": [
+                "Undergraduate programs and professional training",
+                "On-campus and distance-learning programs",
+                "Bachelor’s degree in Advertising",
+                "Courses in digital marketing, planning, creative development, media, and brand management",
+                "Campuses and educational facilities across Brazil"
+            ]
+        },
+        "Udemy": {
+            "name": "Udemy",
+            "url": "https://www.udemy.com/",
+            "description": "Global online learning platform offering on-demand courses created by independent instructors, with content focused on professional development.",
+            "characteristics": [
+                "On-demand online courses",
+                "Technology, software development, cloud, data, and management content",
+                "Self-paced learning",
+                "Course completion certificates"
+            ]
+        },
+        "Alura": {
+            "name": "Alura",
+            "url": "https://www.alura.com.br/",
+            "description": "Brazilian online technology school offering learning paths and courses in software development, data, cloud, artificial intelligence, management, and career development.",
+            "characteristics": [
+                "Online technology courses and learning programs",
+                "Backend, frontend, data, cloud, and mobile development content",
+                "Learning paths and hands-on practice",
+                "Technology community",
+                "Training from introductory topics to technical leadership"
+            ]
+        }
+    },
+    "profile": [
+        "Software architect and senior backend engineer experienced in modernizing legacy systems, building distributed services, and leading engineering teams in GovTech and e-commerce. My primary stack includes PHP, Magento/Adobe Commerce, Laravel, Symfony, Go, Vue.js, AWS, and Kubernetes.",
+        "I address operational challenges including unreliable integrations, payment reconciliation, document workflows, slow product catalogs, recurring incidents, and high-risk deployments. Recent results include 99.9% availability, a 95% reduction in MTTR, 70% faster deployments, a 192% increase in event processing capacity, and a 65% reduction in API p95 latency."
+    ],
+    "experience": [
+        {
+            "title": "Senior Backend Engineer",
+            "company": "Softplan",
+            "url": "https://1doc.com.br/",
+            "start": "2025-10",
+            "end": "2026-08",
+            "type": "remote",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Modernized three mission-critical government communication and document management systems, incrementally extracting capabilities from legacy PHP applications into independently deployable services using the Strangler Fig Pattern, anti-corruption layers, versioned APIs, and backward-compatible data migrations.",
+                "Reduced application network traffic by 78% and worker utilization by 85% by redesigning document upload workflows around direct-to-S3 multipart uploads, presigned URLs, asynchronous validation, and lifecycle management, supporting individual files of up to 100 MB.",
+                "Redesigned distributed document processing and messaging pipelines, quadrupling processing capacity through Amazon SQS, AWS Lambda, concurrent workers, idempotent consumers, exponential backoff, and dead-letter queue recovery.",
+                "Reduced database transaction latency by 65% in document management workflows by analyzing MySQL execution plans, eliminating N+1 queries, optimizing composite indexes, shortening transaction boundaries, and introducing Redis-backed caching.",
+                "Designed interoperability between legacy PHP applications, Kubernetes workloads on Huawei Cloud, and AWS serverless services, enabling incremental modernization through API contracts, asynchronous communication, explicit service boundaries, and fault isolation.",
+                "Developed high-concurrency backend services using PHP 8, Hyperf, Swoole, and Go, reducing infrastructure resource consumption by 40% through coroutine-based execution, connection pooling, non-blocking I/O, and bounded concurrency.",
+                "Strengthened document processing integrity through checksum validation, idempotent operations, explicit processing state machines, access-controlled object storage, and automated recovery of interrupted workflows.",
+                "Introduced AI-assisted Spec-Driven Development (SDD) practices adopted by approximately 90 engineering and QA professionals, establishing structured technical specifications, acceptance criteria, context engineering, agent-assisted implementation, and automated validation workflows using Claude Code and Codex."
+            ],
+            "skills": [
+                "PHP",
+                "Go",
+                "Laravel",
+                "Symfony",
+                "Hyperf",
+                "Swoole",
+                "Backend Development",
+                "AWS",
+                "Huawei Cloud",
+                "Kubernetes",
+                "Amazon S3",
+                "Amazon SQS",
+                "Serverless Architecture",
+                "Distributed Systems",
+                "MySQL",
+                "Redis",
+                "Observability",
+                "Legacy Modernization",
+                "Spec-Driven Development",
+                "AI-Assisted Software Engineering"
+            ]
+        },
+        {
+            "title": "University Professor",
+            "company": "UniFil",
+            "url": "https://unifil.br/",
+            "start": "2025-07",
+            "end": "2026-04",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [],
+            "skills": [
+                "Software Engineering",
+                "PHP",
+                "Java",
+                "Object-Oriented Programming",
+                "SOLID",
+                "Design Patterns",
+                "Software Testing",
+                "Docker",
+                "Git",
+                "Code Review",
+                "Mentoring",
+                "Load Testing"
+            ]
+        },
+        {
+            "title": "Business Partner",
+            "company": "MSantos Mecanica Automotiva",
+            "url": "https://msantos.vip/",
+            "start": "2025-07",
+            "end": null,
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [],
+            "skills": [
+                "Business Operations",
+                "Process Improvement",
+                "Requirements Engineering"
+            ]
+        },
+        {
+            "title": "Partner and Lead Software Engineer",
+            "company": "Contar",
+            "url": "https://contar.pro/",
+            "start": "2025-03",
+            "end": null,
+            "type": "remote",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Designed and developed a multi-tenant accounting SaaS platform from the ground up, delivering integrated modules for financial management, bookkeeping, bank reconciliation, accounts payable and receivable, and financial reporting."
+            ],
+            "skills": [
+                "Software Architecture",
+                "System Design",
+                "Technical Leadership",
+                "Product Engineering",
+                "Technical Strategy",
+                "Multi-Tenant Architecture",
+                "AWS",
+                "AWS Lambda",
+                "Amazon SQS",
+                "Serverless Architecture",
+                "Distributed Systems",
+                "Software Testing",
+                "Concurrency Control",
+                "FinOps"
+            ]
+        },
+        {
+            "title": "Principal Software Engineer",
+            "company": "MACO Studios",
+            "url": "https://maco-studios.dev/",
+            "start": "2025-08",
+            "end": null,
+            "type": "remote",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Designed and delivered a warehouse management system for wholesale operations, reducing inventory reconciliation time from three days to four hours through barcode scanning, real-time inventory movements, purchase order management, and ERP integration using Laravel, PostgreSQL, and Redis.",
+                "Developed an end-to-end automotive service management platform, digitizing vehicle inspections, work orders, parts inventory, quotations, and customer approvals, reducing administrative processing time by 65% through workflow automation and WhatsApp integration.",
+                "Designed a B2B procurement platform that reduced commercial quotation turnaround from 48 hours to less than two hours by automating supplier pricing, product availability, commercial approval workflows, and purchase order generation using Symfony and Go.",
+                "Replaced a legacy desktop-based operations management system with a web application, migrating eight years of business records to PostgreSQL and enabling concurrent operations across three business units through centralized APIs, role-based access control, and transactional data migration.",
+                "Developed an operational intelligence platform consolidating sales, inventory, procurement, and financial data from four independent business systems, reducing monthly report preparation from five days to two hours through automated ETL pipelines, incremental data processing, and analytics dashboards.",
+                "Established a reusable software foundation for delivering custom business applications, reducing average development time from 16 to eight weeks through configurable workflow engines, modular authentication, notification services, document generation, OpenAPI contracts, and reusable frontend components.",
+                "Automated document-intensive business operations using OCR, structured data extraction, and human validation, reducing manual invoice and purchase order entry by 80% through asynchronous processing pipelines and AI-assisted document classification."
+            ],
+            "skills": [
+                "Software Architecture",
+                "Cloud Architecture",
+                "AWS",
+                "Terraform",
+                "Infrastructure as Code",
+                "Legacy Modernization",
+                "System Design",
+                "API Design",
+                "Technical Consulting",
+                "High Availability",
+                "Disaster Recovery",
+                "Performance Optimization"
+            ]
+        },
+        {
+            "title": "Software Engineer",
+            "company": "Farmbits",
+            "url": null,
+            "start": "2024-04",
+            "end": "2025-08",
+            "type": "remote",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Modernized the Magento 2 commerce backend using PHP 8, separating business, financial, and integration logic into independently testable components through hexagonal architecture, domain-driven design, and dependency inversion.",
+                "Designed agricultural financing integrations with Santander and Itaú, reducing manual reconciliation by 85% through persistent transaction state machines, asynchronous callbacks, idempotent processing, and automated recovery of interrupted financing operations.",
+                "Developed an event-driven integration layer between Magento and Bling ERP, reducing inventory and order synchronization latency from 45 minutes to less than two minutes through incremental processing, durable queues, concurrent consumers, and automated data reconciliation.",
+                "Quadrupled asynchronous processing capacity during peak commercial demand without increasing database capacity by implementing event-driven Kubernetes autoscaling with KEDA, bounded worker concurrency, batch persistence, and workload isolation.",
+                "Reduced critical production incidents by more than 90% and maintained 99.9% availability by eliminating database saturation, isolating external service dependencies, and implementing circuit breakers, distributed locking, and controlled failure recovery.",
+                "Reduced MTTR from 120 minutes to less than six by establishing production observability with Prometheus, Grafana, Loki, and Alertmanager, integrating application metrics, structured logging, service health indicators, and automated recovery procedures.",
+                "Reduced deployment duration from 40 to 12 minutes while preserving transactional continuity by implementing GitHub Actions, Argo CD, immutable container artifacts, backward-compatible database migrations, automated health validation, and progressive production rollouts."
+            ],
+            "skills": [
+                "AWS",
+                "Kubernetes",
+                "PHP",
+                "Magento",
+                "Observability",
+                "Prometheus",
+                "Grafana",
+                "Incident Management",
+                "CI/CD",
+                "GitHub Actions",
+                "Argo CD",
+                "Autoscaling",
+                "FinOps",
+                "System Integration",
+                "Event-Driven Architecture"
+            ]
+        },
+        {
+            "title": "Software Architect",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2022-03",
+            "end": "2024-04",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Owned the technical architecture of an ecosystem spanning approximately 1,200 e-commerce projects, serving as the CTO’s primary technical counterpart and establishing technology roadmaps, architectural standards, modernization strategies, and implementation decisions across engineering teams.",
+                "Architected and executed the migration from AWS to Huawei Cloud, transitioning 800 production stores to Kubernetes-based infrastructure through Terraform, Helm, Argo CD, GitOps, and progressive workload migration while preserving business continuity.",
+                "Evolved a multi-tenant Magento proof of concept into a production platform supporting 300 independently operated stores, reducing infrastructure resource consumption by 45% through shared immutable application images, tenant-specific persistence, workload isolation, and centralized orchestration.",
+                "Redesigned PHP integration services around persistent runtimes and coroutine-based concurrency using Hyperf and Swoole, increasing throughput from 110 to 280 RPS and reducing p95 latency from 820 to 290 milliseconds through non-blocking I/O, connection pooling, and elimination of repeated application bootstrapping.",
+                "Architected an event-driven integration backbone for ERP, marketplace, inventory, and payment services, increasing processing capacity from 1,200 to 3,500 events per minute through RabbitMQ, the transactional outbox pattern, concurrent consumers, backpressure, idempotency, and dead-letter queues.",
+                "Designed and implemented infrastructure orchestration tooling in Go using Cobra and Kubernetes APIs, reducing operational workflows from 75 to 12 minutes by automating application provisioning, tenant configuration, database initialization, deployment, and infrastructure lifecycle management.",
+                "Decoupled payment, logistics, and marketplace integrations from legacy Magento applications, enabling four engineering teams to release integration services independently through domain-driven design, versioned API contracts, anti-corruption layers, and explicit data ownership.",
+                "Reduced monthly cloud spending by 30% while maintaining established availability and capacity targets by redesigning workload placement, Kubernetes resource allocation, autoscaling policies, database topology, and caching architecture based on production telemetry and cost modeling."
+            ],
+            "skills": [
+                "Software Architecture",
+                "PHP",
+                "Go",
+                "Hyperf",
+                "Swoole",
+                "System Design",
+                "Distributed Systems",
+                "Performance Optimization",
+                "AWS",
+                "Huawei Cloud",
+                "Kubernetes",
+                "GitOps",
+                "Argo CD",
+                "Cloud Migration",
+                "Concurrency Control"
+            ]
+        },
+        {
+            "title": "Development Team Manager",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2021-03",
+            "end": "2022-03",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Managed an engineering organization of approximately 40 developers across a portfolio of 1,200 projects, establishing cross-functional teams, capacity planning, performance reviews, career development plans, hiring processes, and delivery accountability.",
+                "Increased engineering delivery capacity by 45% by restructuring development teams around commerce, integrations, platform engineering, and production support, establishing component ownership and reducing cross-team dependencies.",
+                "Established isolated development, staging, QA, and production environments across 800 production stores, reducing environment-related incidents by 75% through infrastructure standardization, immutable Docker artifacts, automated configuration, and controlled release promotion.",
+                "Reduced production regressions by 60% by establishing organization-wide software quality gates using SonarQube, PHPStan, PHPUnit, PHP_CodeSniffer, automated integration tests, and mandatory merge request validation.",
+                "Reduced GitLab CI/CD execution time from 35 to 9 minutes across 200 repositories by introducing autoscaling GitLab Runners, parallel execution, DAG pipelines, shared dependency caches, and centralized artifact management.",
+                "Reduced infrastructure provisioning time from four hours to 20 minutes by establishing reusable Terraform modules and Ansible playbooks for AWS networking, compute resources, databases, security policies, and application environments.",
+                "Established engineering performance governance across development teams, reducing change failure rates from 18% to 5% by tracking DORA metrics, implementing automated release controls, and prioritizing systemic sources of engineering rework.",
+                "Led early Kubernetes adoption, validating orchestration of 50 Magento workloads through Amazon EKS, Helm, resource quotas, health checks, and horizontal scaling as the foundation for subsequent platform modernization."
+            ],
+            "skills": [
+                "Engineering Management",
+                "Technical Leadership",
+                "Mentoring",
+                "Docker",
+                "GitLab CI/CD",
+                "CI/CD",
+                "Platform Engineering",
+                "Continuous Delivery",
+                "Capacity Planning"
+            ]
+        },
+        {
+            "title": "Technical Lead",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2020-11",
+            "end": "2021-03",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Led 20 developers across a portfolio of 1,200 Magento projects, conducting sprint planning, backlog refinement, technical estimation, one-on-one meetings, performance feedback, mentoring, and individual career development.",
+                "Reduced the engineering backlog by 67%, from 900 to 300 tickets, while managing approximately 800 monthly requests through Scrum practices, capacity planning, technical prioritization, and structured assignment of development responsibilities.",
+                "Designed a multi-tenant Magento architecture proof of concept, validating shared application code across 50 isolated store environments through tenant-specific databases, configuration isolation, dynamic routing, and shared dependency management.",
+                "Developed internal developer tooling using PHP, Symfony Console, and Docker Compose, reducing environment provisioning from 60 to 5 minutes by automating project initialization, database imports, dependency installation, and service configuration.",
+                "Designed a centralized package management platform for proprietary Magento extensions, supporting more than 100 internal packages through private Composer repositories, semantic versioning, dependency resolution, automated compatibility checks, and release management.",
+                "Established a technical development program for 20 engineers, introducing competency matrices, individual development plans, pair programming, architecture discussions, and technical workshops covering PHP, software design, testing, and database engineering.",
+                "Reduced sprint carryover from 35% to 12% by introducing structured technical discovery, requirements decomposition, dependency mapping, Definition of Ready, Definition of Done, and complexity-based estimation.",
+                "Increased engineering autonomy by delegating technical ownership of payment, logistics, marketplace, and ERP integration domains, establishing specialized development groups responsible for design decisions, implementation quality, and component evolution."
+            ],
+            "skills": [
+                "Technical Leadership",
+                "PHP",
+                "Software Engineering",
+                "Capacity Planning",
+                "Root Cause Analysis",
+                "Software Testing",
+                "Observability",
+                "Incident Management"
+            ]
+        },
+        {
+            "title": "Backend Engineer",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2019-11",
+            "end": "2020-11",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Migrated 100% of the agency’s customer base, comprising approximately 800 production Magento stores, from manual FTP deployments to containerized AWS environments, standardizing application runtimes, infrastructure configuration, dependency isolation, and deployment workflows using Docker.",
+                "Reduced application deployment time from 45 to 8 minutes by engineering reusable GitLab CI/CD pipelines for automated Composer dependency resolution, PHPUnit testing, Docker image builds, environment-specific configuration, deployment, and rollback.",
+                "Modernized legacy Magento applications from PHP 5.6 to PHP 7, reducing CPU consumption by 35% under equivalent workloads through runtime upgrades, dependency modernization, resolution of deprecated functionality, and OPcache optimization.",
+                "Established Composer-based dependency management for Magento 1 applications, reducing dependency-related deployment failures by 80% through private package repositories, semantic versioning, dependency locking, autoloading, and centralized distribution of proprietary modules.",
+                "Increased asynchronous processing throughput from 1,200 to 4,800 events per minute across ERP and marketplace integrations by optimizing RabbitMQ consumers, implementing concurrent PHP workers, batching database operations, and controlling message acknowledgments and retries.",
+                "Reduced catalog page p95 response time from 1.4 seconds to 280 milliseconds under comparable traffic conditions by introducing Redis for application caching and session storage, Varnish for full-page caching, and selective cache invalidation compatible with personalized storefront content.",
+                "Accelerated Magento catalog indexing by 85% for catalogs exceeding 100,000 SKUs by decoupling indexing from synchronous product updates, introducing background workers, optimizing EAV queries, and implementing incremental indexing and bulk database operations.",
+                "Developed a headless Magento 2 storefront architecture using Vue.js, GraphQL, JavaScript, and reusable UI components, reducing initial storefront load time by 60% through decoupled presentation, selective data retrieval, and client-side rendering optimization."
+            ],
+            "skills": [
+                "PHP",
+                "Magento",
+                "MySQL",
+                "Redis",
+                "Database Replication",
+                "Docker",
+                "Caching",
+                "Observability",
+                "High Availability",
+                "Distributed Systems"
+            ]
+        },
+        {
+            "title": "Junior Developer",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2018-09",
+            "end": "2019-11",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Developed and maintained PHP extensions for Magento 1.9 across an agency portfolio of approximately 1,200 projects, including 800 production stores, implementing business requirements through Magento’s MVC architecture, EAV persistence, observers, and resource models.",
+                "Extended Magento catalog and shopping cart price rule engines for Black Friday and seasonal campaigns, reducing campaign preparation time by 70% through custom PHP validation rules, tiered discounts, promotional product bundles, and scheduled price updates.",
+                "Developed reusable payment gateway modules adopted by more than 100 Magento stores, standardizing authorization, capture, refunds, installment calculations, and asynchronous payment notifications through PHP interfaces, the Adapter Pattern, and transactional state management.",
+                "Reduced logistics integration development time by 60% by implementing reusable PHP shipping modules extending Magento’s Carrier API, supporting volumetric shipping calculations, regional pricing, delivery estimates, and external carrier integrations.",
+                "Developed ERP and marketplace connectors for Mercado Livre, Submarino, and Magazine Luiza, synchronizing more than 500,000 daily catalog, inventory, pricing, and order updates through PHP CLI, REST/SOAP APIs, MySQL batch operations, and scheduled processing.",
+                "Reduced catalog indexing time from 90 to 18 minutes during promotional campaigns by optimizing Magento EAV queries, implementing incremental indexing routines, and replacing individual database operations with batch processing.",
+                "Contributed to the company’s first Magento 2 implementation by porting 12 proprietary Magento 1 extensions to PHP 7 and replacing legacy class rewrites and Mage dependencies with dependency injection, interceptors, service contracts, and Composer-managed packages.",
+                "Established reusable Magento 2 development foundations during the agency’s early adoption of the platform, implementing extension scaffolding, the Repository Pattern, automated PHPUnit tests, and compatibility guidelines subsequently adopted across five new e-commerce projects."
+            ],
+            "skills": [
+                "PHP",
+                "Backend Development",
+                "Magento",
+                "MySQL",
+                "SQL Query Optimization",
+                "Performance Optimization",
+                "Workload Isolation",
+                "GraphQL",
+                "Vue.js",
+                "Object-Oriented Programming"
+            ]
+        },
+        {
+            "title": "Web Design Trainee",
+            "company": "Megamamute",
+            "url": "https://www.megamamute.com.br/",
+            "start": "2015-08",
+            "end": "2016-08",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Developed more than 150 responsive email marketing templates using HTML, inline CSS, and reusable components, ensuring compatibility across mobile devices and email clients.",
+                "Developed six commercial landing pages integrated with the VTEX platform, converting design layouts into functional interfaces using HTML5, CSS3, Bootstrap, and jQuery.",
+                "Implemented dynamic components for storefronts, promotional campaigns, and product pages, consuming VTEX catalog data through JavaScript, AJAX, and JSON.",
+                "Automated steps in commercial campaign creation and updates by developing JavaScript scripts and parameterized templates to reduce manual tasks and accelerate content publishing.",
+                "Maintained production VTEX storefront customizations, performing debugging, component integration, Git version control, and template publishing through the platform’s administrative tools."
+            ],
+            "skills": [
+                "PHP",
+                "Software Testing",
+                "Caching",
+                "Performance Optimization",
+                "Load Testing",
+                "CI/CD"
+            ]
+        },
+        {
+            "title": "Web Developer",
+            "company": "Guia do Explorador",
+            "url": "https://www.guiadoexplorador.com.br/",
+            "start": "2014-06",
+            "end": "2015-08",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Developed and published the WordPress editorial portal, creating custom responsive themes using PHP, HTML5, CSS3, Bootstrap 3, and jQuery to distribute articles, interviews, and multimedia content.",
+                "Developed and maintained WordPress plugins to automate editorial workflows, integrate newsletters, and organize content using WordPress hooks, custom post types, PHP, and MySQL.",
+                "Managed the portal’s publishing and maintenance lifecycle, performing manual FTP deployments, Apache hosting configuration, WordPress updates, MySQL migrations, backups, and production fixes."
+            ],
+            "skills": [
+                "WordPress",
+                "AJAX",
+                "Web Development"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "category": "Backend and Architecture",
+            "items": [
+                "PHP 5.x–8.x",
+                "Magento 1/2",
+                "Adobe Commerce",
+                "Laravel",
+                "Symfony",
+                "Hyperf",
+                "Swoole",
+                "Go",
+                "REST",
+                "SOAP",
+                "GraphQL",
+                "SOLID",
+                "Modular Monoliths",
+                "Microservices",
+                "Event-Driven Architecture"
+            ]
+        },
+        {
+            "category": "Frontend and Web",
+            "items": [
+                "Vue.js",
+                "JavaScript",
+                "jQuery",
+                "Node.js",
+                "HTML5",
+                "CSS3",
+                "Pug",
+                "Webpack",
+                "Sass",
+                "Less",
+                "WordPress",
+                "VTEX CMS"
+            ]
+        },
+        {
+            "category": "Data and Messaging",
+            "items": [
+                "MySQL",
+                "EAV",
+                "Redis",
+                "Elasticsearch",
+                "Apache Solr",
+                "Amazon SQS",
+                "Retries",
+                "Idempotency",
+                "Dead-Letter Queues",
+                "Asynchronous Workers"
+            ]
+        },
+        {
+            "category": "Cloud and Operations",
+            "items": [
+                "AWS",
+                "Huawei Cloud",
+                "Docker",
+                "Kubernetes",
+                "ArgoCD",
+                "GitOps",
+                "GitLab CI/CD",
+                "GitHub Actions",
+                "MinIO",
+                "Dokku",
+                "Buildpacks",
+                "Prometheus",
+                "Grafana",
+                "Loki",
+                "ELK",
+                "New Relic"
+            ]
+        },
+        {
+            "category": "Engineering and Leadership",
+            "items": [
+                "Software Architecture",
+                "Performance Engineering",
+                "Incident Management",
+                "Root Cause Analysis",
+                "Mentoring",
+                "Jira",
+                "ServiceDesk",
+                "Specification-Driven Development",
+                "Cursor",
+                "Claude Code",
+                "Codex",
+                "AI-Assisted Testing and Code Review"
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "Proof of Erasure",
+            "description": "Research on verifiable claims of personal data erasure in immutable blockchain systems, using encrypted off-chain data, versioning, Solana, Hyperledger, Solidity, and Python."
+        },
+        {
+            "name": "DID Behavior Analyzer",
+            "description": "Experimental decentralized identity and anomaly detection platform using synthetic data, Vue.js dashboards, and modular pipelines."
+        },
+        {
+            "name": "Veritas",
+            "description": "Research prototype for distributed execution of zero-knowledge proofs, with TypeScript orchestration and Rust components."
+        },
+        {
+            "name": "Corsair",
+            "description": "Docker and Symfony Console automation for reproducible Magento development environments."
+        },
+        {
+            "name": "MageSearch",
+            "description": "MySQL full-text search and relevance weighting based on EAV attributes for Magento stores."
+        },
+        {
+            "name": "Magento Multitenancy",
+            "description": "Proof of concept using shared application code and load balancing for a portfolio of more than 1,000 stores."
+        }
+    ],
+    "education": [
+        {
+            "degree": "Master’s Degree in Computer Science",
+            "school": "Londrina State University",
+            "institution": "UEL",
+            "start": "2025-01",
+            "end": "2026-12",
+            "status": "In Progress",
+            "bullets": [
+                "Academic master’s program affiliated with the Department of Computer Science and the Center for Exact Sciences",
+                "Program focused on research, teaching, and development in computer science",
+                "Research related to privacy, verifiable erasure, cryptography, and data recovery"
+            ],
+            "description": "Research on privacy, verifiable erasure, cryptography, and the limits of proving data recovery in decentralized systems."
+        },
+        {
+            "degree": "Postgraduate Specialization in Computer Science",
+            "school": "Londrina State University",
+            "institution": "UEL",
+            "start": "2023-01",
+            "end": "2025-12",
+            "status": null,
+            "bullets": [
+                "Lato sensu postgraduate specialization in Software Engineering",
+                "Training in the development and management of software, systems, and computing solutions",
+                "Coursework in architecture, distributed systems, engineering, DevOps, testing, and technical leadership"
+            ],
+            "description": "Software architecture, distributed systems, component modeling, design patterns, CI/CD, DevOps, testing, requirements engineering, and technical leadership."
+        },
+        {
+            "degree": "Technical Diploma in Information Systems",
+            "school": "SENAI",
+            "institution": "SENAI",
+            "start": "2017-01",
+            "end": "2019-12",
+            "status": null,
+            "bullets": [
+                "Vocational technical training aligned with industry needs",
+                "Foundation in systems development, programming, databases, and systems analysis",
+                "Integration of theory, hands-on practice, and employability"
+            ],
+            "description": "Java, PHP, MySQL, web development, systems analysis, Arduino, C/C++, C#/.NET, sensors, and IoT."
+        },
+        {
+            "degree": "Advertising",
+            "school": "Faculdade Pitágoras",
+            "institution": "Faculdade Pitágoras",
+            "start": "2014-01",
+            "end": "2017-12",
+            "status": null,
+            "bullets": [
+                "Education in Social Communication and Advertising",
+                "Coursework in planning, creative development, media, digital marketing, and brand management",
+                "Foundation in consumer behavior, campaigns, UX, and conversion analysis"
+            ],
+            "description": "Consumer behavior, digital marketing, UX, branding, campaign planning, conversion analysis, and digital content."
+        }
+    ],
+    "courses": [
+        {
+            "name": "Information Systems at SENAI — Londrina, Paraná",
+            "date": null,
+            "institution": "SENAI",
+            "bullets": [
+                "Vocational technical training in information systems and applied software development."
+            ]
+        },
+        {
+            "name": "Artificial Intelligence with PHP-ML — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Artificial Intelligence with PHP-ML."
+            ]
+        },
+        {
+            "name": "Certified Kubernetes Application Developer (CKAD) Exam Preparation — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Certified Kubernetes Application Developer (CKAD) Exam Preparation."
+            ]
+        },
+        {
+            "name": "Software Architecture & Technology of Large-Scale Systems — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Software Architecture & Technology of Large-Scale Systems."
+            ]
+        },
+        {
+            "name": "Microservices Software Architecture: Patterns and Techniques — Udemy",
+            "date": "2026-03",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Microservices Software Architecture: Patterns and Techniques."
+            ]
+        },
+        {
+            "name": "Backend Master Class: Golang + Postgres + Kubernetes + gRPC — Udemy",
+            "date": "2025-11",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Backend Master Class: Golang + Postgres + Kubernetes + gRPC."
+            ]
+        },
+        {
+            "name": "Rust — Udemy",
+            "date": "2025-12",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Rust."
+            ]
+        },
+        {
+            "name": "Jira Software — Udemy",
+            "date": "2025-08",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Jira Software."
+            ]
+        },
+        {
+            "name": "Magento 2 Module Development — Udemy",
+            "date": "2023-05",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Magento 2 Module Development."
+            ]
+        },
+        {
+            "name": "Go (Golang): Exploring Google’s Programming Language — Udemy",
+            "date": "2024-02",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Go (Golang): Exploring Google’s Programming Language."
+            ]
+        },
+        {
+            "name": "Blockchain Programming — Udemy",
+            "date": "2024-02",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Blockchain Programming."
+            ]
+        },
+        {
+            "name": "Go and Gin: Building REST APIs with Ease — Alura",
+            "date": "2024-02",
+            "institution": "Alura",
+            "bullets": [
+                "Online course on Go and Gin: Building REST APIs with Ease."
+            ]
+        },
+        {
+            "name": "Mastering Databases with MySQL — Udemy",
+            "date": "2024-02",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Mastering Databases with MySQL."
+            ]
+        },
+        {
+            "name": "Docker: An Essential Tool for Developers — Udemy",
+            "date": "2022-11",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Docker: An Essential Tool for Developers."
+            ]
+        },
+        {
+            "name": "Unit Testing and TDD with PHP and PHPUnit — Udemy",
+            "date": "2023-06",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Unit Testing and TDD with PHP and PHPUnit."
+            ]
+        },
+        {
+            "name": "PHP 8: Complete Web Development Course — Udemy",
+            "date": "2023-06",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on PHP 8: Complete Web Development Course."
+            ]
+        },
+        {
+            "name": "Web Design: HTML5, CSS3, and JavaScript — Udemy",
+            "date": "2022-05",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Web Design: HTML5, CSS3, and JavaScript."
+            ]
+        },
+        {
+            "name": "Complete PHP 7 Course — Udemy",
+            "date": "2022-05",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on Complete PHP 7 Course."
+            ]
+        },
+        {
+            "name": "SOLID: The Five Principles of Good Object-Oriented Programming — Udemy",
+            "date": "2022-05",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on SOLID: The Five Principles of Good Object-Oriented Programming."
+            ]
+        },
+        {
+            "name": "GitLab CI: Pipelines, Continuous Delivery, and Deployment — Udemy",
+            "date": "2022-05",
+            "institution": "Udemy",
+            "bullets": [
+                "Online course on GitLab CI: Pipelines, Continuous Delivery, and Deployment."
+            ]
+        },
+        {
+            "name": "SOLID with PHP — Alura",
+            "date": "2022-07",
+            "institution": "Alura",
+            "bullets": [
+                "Online course on SOLID with PHP."
+            ]
+        },
+        {
+            "name": "PHP and Clean Architecture — Alura",
+            "date": "2022-03",
+            "institution": "Alura",
+            "bullets": [
+                "Online course on PHP and Clean Architecture."
+            ]
+        },
+        {
+            "name": "Microservices: Design Patterns — Alura",
+            "date": "2021-11",
+            "institution": "Alura",
+            "bullets": [
+                "Online course on Microservices: Design Patterns."
+            ]
+        }
+    ]
 }
