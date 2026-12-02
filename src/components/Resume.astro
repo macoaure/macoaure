@@ -61,37 +61,6 @@ const headings = [
 	sections.contact,
 ];
 
-// First match wins, so specific names come before generic words.
-const iconRules: [RegExp, string][] = [
-	[/^PHP$/, 'brands fa-php'],
-	[/^Go$/, 'brands fa-golang'],
-	[/^Java$/, 'brands fa-java'],
-	[/Laravel/, 'brands fa-laravel'],
-	[/Symfony/, 'brands fa-symfony'],
-	[/Magento/, 'brands fa-magento'],
-	[/Vue/, 'brands fa-vuejs'],
-	[/WordPress/, 'brands fa-wordpress'],
-	[/Docker/, 'brands fa-docker'],
-	[/GitHub/, 'brands fa-github'],
-	[/GitLab/, 'brands fa-gitlab'],
-	[/^Git$/, 'brands fa-git-alt'],
-	[/AWS|Amazon/, 'brands fa-aws'],
-	[/Kubernetes/, 'solid fa-dharmachakra'],
-	[/MySQL|SQL|Redis|Database/, 'solid fa-database'],
-	[/Cloud|Serverless/, 'solid fa-cloud'],
-	[/Test/, 'solid fa-vial'],
-	[/AI-/, 'solid fa-robot'],
-	[/Leadership|Management|Coordination|Mentoring/, 'solid fa-users'],
-	[/Performance|Load|Capacity/, 'solid fa-gauge-high'],
-	[/Observability|Prometheus|Grafana/, 'solid fa-chart-line'],
-	[/Incident|Recovery|Availability/, 'solid fa-shield-halved'],
-	[/Architecture|Design|Distributed/, 'solid fa-diagram-project'],
-	[/Infrastructure|Terraform|Platform/, 'solid fa-server'],
-	[/CI\/CD|Delivery|GitOps|Argo|Autoscaling/, 'solid fa-arrows-rotate'],
-	[/API|Integration/, 'solid fa-plug'],
-	[/FinOps/, 'solid fa-sack-dollar'],
-];
-const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.[1] ?? 'solid fa-code'}`;
 ---
 
 <StarlightPage frontmatter={{ title: resume.title, description: resume.description }} headings={headings}>
@@ -129,7 +98,7 @@ const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.
 				<strong>{t.skillsLabel}:</strong>{' '}
 				<ul>
 					{job.skills.map((skill) => (
-						<li><i class={icon(skill)} aria-hidden="true"></i>{skill}</li>
+						<li>{skill}</li>
 					))}
 				</ul>
 			</div>
@@ -151,7 +120,7 @@ const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.
 				{item.status && ` · ${item.status}`}
 			</p>
 			{item.institution && institution(item.institution) && <p><strong>{institution(item.institution)?.name}</strong></p>}
-			{item.bullets?.length && <ul>{item.bullets.map((text) => <li>{text}</li>)}</ul>}
+			{item.bullets?.length > 0 && <ul>{item.bullets.map((text) => <li>{text}</li>)}</ul>}
 			<p>{item.description}</p>
 		</>
 	))}
@@ -161,7 +130,7 @@ const icon = (skill: string) => `fa-${iconRules.find(([re]) => re.test(skill))?.
 		{resume.courses.map((course) => (
 			<li>
 				<strong>{course.institution}</strong> · {course.name}{course.date && <> · <time datetime={course.date}>{month(course.date)}</time></>}
-				{course.bullets?.length && <ul>{course.bullets.map((text) => <li>{text}</li>)}</ul>}
+				{course.bullets?.length > 0 && <ul>{course.bullets.map((text) => <li>{text}</li>)}</ul>}
 			</li>
 		))}
 	</ul>
