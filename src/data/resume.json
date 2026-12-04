@@ -3,7 +3,7 @@
     "description": "",
     "name": "Marcos Aurelio Costa de Oliveira",
     "headline": [
-        "Tech Lead | PHP - Go - Kubernetes - AWS"
+        "Tech Lead | PHP | Go | AWS | Kubernetes | Terraform | Distributed Systems | E-commerce Platforms | Platform Engineering"
     ],
     "contact": {
         "email": "macosaures@gmail.com",
@@ -79,21 +79,6 @@
                 "Data integration within a single platform",
                 "Solutions for municipalities, city councils, sanitation utilities, public-sector pension systems (RPPS), public works, and businesses",
                 "More than 900 institutions served, according to the website"
-            ]
-        },
-        "Contar": {
-            "url": "https://contar.pro/",
-            "description": "Multi-tenant accounting SaaS integrating financial management, bookkeeping, bank reconciliation, accounts payable and receivable, and financial reporting.",
-            "bullets": [
-                "Multi-tenant accounting SaaS",
-                "Bookkeeping and bank reconciliation",
-                "Accounts payable and receivable",
-                "Financial reporting"
-            ],
-            "characteristics": [
-                "Domain: contar.pro",
-                "Accounting and finance",
-                "Multi-tenant architecture"
             ]
         },
         "Softplan": {
@@ -258,9 +243,10 @@
         }
     },
     "profile": [
-        "Tech Lead with 8+ years in e-commerce and GovTech, working with PHP, Go, Kubernetes, and AWS. I like staying close to the code while leading people and architecture.",
-        "At BIS2BIS I grew from Junior Developer to Software Architect, second to the CTO on technology, leading the migration of about 800 stores from AWS to Huawei Cloud. At Farmbits I delivered a full migration to Magento 2, and recovery time there went from 120 to under six minutes.",
-        "Open to Tech Lead and Software Engineer roles."
+        "Tech Lead and Software Engineer with 8 years of experience building production software across e-commerce platforms, public-sector systems, financing integrations, and internal developer tooling.",
+        "Experienced in PHP, Go, AWS, Kubernetes, and Terraform, with a track record of improving performance and reliability in production, leading cloud migrations, mentoring developers, and modernizing legacy applications.",
+        "Background growing from Junior Developer to Software Architect at BIS2BIS, leading the migration of about 800 stores from AWS to Huawei Cloud, with later work on agricultural credit at Farmbits and GovTech at Softplan.",
+        "Particularly interested in Tech Lead and backend-focused Software Engineer roles centered on distributed systems, cloud architecture, and platform engineering challenges."
     ],
     "experience": [
         {
@@ -276,14 +262,14 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "I maintained legacy PHP government communication and document systems, fixing production issues and keeping them available to the institutions that depend on them",
-                "I took the migration of the Official Gazette (Diário Oficial) from legacy PHP to Laravel 12 end to end, with Filament and Livewire for the admin side, running on AWS with Amazon S3 for files",
-                "I built, end to end, a mass messaging application that works like email marketing but over WhatsApp, integrating the Meta API, including its AWS infrastructure: Amazon SQS queues, AWS Lambda functions in Go, and CloudWatch monitoring",
-                "I built an integration catalog for city governments' public service, using LLM and RAG on AWS Bedrock",
-                "I created a PHP library on top of PHP Streams to parse, compile, and merge files",
-                "I built the publishing of very large PDFs, compiled from information held in different public systems",
-                "I reworked document processing with Amazon SQS and AWS Lambda, with retries and a dead-letter queue so a failed document was not lost",
-                "We wanted AI in the delivery flow without losing control, so I introduced Spec-Driven Development, using Codex, Claude Code, Cursor, and Devin with written specs, acceptance criteria, and automated validation, to about 10 engineering and QA staff"
+                "Maintained legacy PHP government communication and document systems, fixing production issues and keeping them available to the institutions that depend on them",
+                "Took the migration of the Official Gazette (Diário Oficial) from legacy PHP to Laravel 12 end to end, with Filament and Livewire for the admin side, running on AWS with Amazon S3 for files",
+                "Built, end to end, a mass messaging application that works like email marketing but over WhatsApp, integrating the Meta API, including its AWS infrastructure: Amazon SQS queues, AWS Lambda functions in Go, and CloudWatch monitoring",
+                "Built an integration catalog for city governments' public service, using LLM and RAG on AWS Bedrock",
+                "Created a PHP library on top of PHP Streams to parse, compile, and merge files",
+                "Built the publishing of very large PDFs, compiled from information held in different public systems",
+                "Reworked document processing with Amazon SQS and AWS Lambda, with retries and a dead-letter queue so a failed document was not lost",
+                "To bring AI into the delivery flow without losing control, introduced Spec-Driven Development, using Codex, Claude Code, Cursor, and Devin with written specs, acceptance criteria, and automated validation, to about 10 engineering and QA staff"
             ],
             "skills": [
                 "PHP",
@@ -302,7 +288,7 @@
                 "RAG",
                 "Spec-Driven Development"
             ],
-            "context": "A public-sector software company, behind 1Doc, a platform for digital case and document management used by municipalities and public institutions. As a Senior Backend Engineer, I split my time between keeping legacy PHP running and building new services on AWS. Day to day, I:",
+            "context": "A public-sector software company, behind 1Doc, a platform for digital case and document management used by municipalities and public institutions. As a Senior Backend Engineer, split my time between keeping legacy PHP running and building new services on AWS. Day to day:",
             "stack": [
                 "PHP",
                 "Laravel 12",
@@ -335,125 +321,6 @@
             ]
         },
         {
-            "title": "Principal Software Engineer",
-            "company": "MACO Studios",
-            "url": "https://maco-studios.dev/",
-            "start": "2025-08",
-            "end": null,
-            "type": "remote",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [
-                "A wholesaler took three days to reconcile inventory: with a Laravel, PostgreSQL, and Redis system with barcode scanning, it now takes four hours",
-                "Commercial quotations took 48 hours; a B2B procurement platform with Symfony and Go APIs brought that to under two",
-                "People were typing invoices and purchase orders by hand: combining OCR, AI-assisted classification, and human review cut that manual entry by 80%",
-                "I built a reusable PHP foundation with workflows, authentication, notifications, and OpenAPI contracts, which took new applications from 16 to eight weeks"
-            ],
-            "skills": [
-                "PHP",
-                "Laravel",
-                "Symfony",
-                "Go",
-                "PostgreSQL",
-                "Redis",
-                "OpenAPI",
-                "OCR"
-            ],
-            "context": "A technology studio that builds custom systems for wholesale and service operations. As Principal Software Engineer, I take projects from architecture to delivery. Day to day, I:",
-            "stack": [
-                "PHP",
-                "Go",
-                "Laravel",
-                "Symfony",
-                "PostgreSQL"
-            ],
-            "duties": [
-                "Design the architecture and write the code",
-                "Turn manual operations into systems people actually use",
-                "Develop with AI agents, specification first, and review every delivery"
-            ],
-            "technologies": [
-                "PHP",
-                "Laravel",
-                "Symfony",
-                "Go",
-                "PostgreSQL",
-                "Redis",
-                "OpenAPI",
-                "OCR"
-            ]
-        },
-        {
-            "title": "Business Partner",
-            "company": "MSantos Mecanica Automotiva",
-            "url": "https://msantos.vip/",
-            "start": "2025-07",
-            "end": null,
-            "type": "in site",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [],
-            "skills": [
-                "Business Operations",
-                "Process Improvement",
-                "Requirements Engineering"
-            ],
-            "context": "An automotive repair shop in Londrina, where I am a business partner.",
-            "section": "other",
-            "duties": [
-                "Run the operation in administrative and advisory roles",
-                "Apply process improvement and requirements engineering to the shop's routine"
-            ]
-        },
-        {
-            "title": "Partner and Lead Software Engineer",
-            "company": "Contar",
-            "url": "https://contar.pro/",
-            "start": "2025-03",
-            "end": null,
-            "type": "remote",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [
-                "I designed the Serverless, Multi-tenant architecture from the ground up, so several companies share one platform",
-                "I built the financial modules on AWS Lambda and Amazon SQS: bookkeeping, bank reconciliation, payables and receivables, and reporting",
-                "I develop with Codex from written specifications and review and test everything before integrating, so each delivery can be traced back to what was asked"
-            ],
-            "skills": [
-                "Serverless",
-                "Multi-tenant",
-                "AWS Lambda",
-                "Amazon SQS"
-            ],
-            "context": "An accounting SaaS that serves multiple companies on one platform. As a partner and lead engineer, I build the product from scratch. Day to day, I:",
-            "section": "other",
-            "stack": [
-                "AWS Lambda",
-                "SQS",
-                "Serverless",
-                "Multi-tenant"
-            ],
-            "duties": [
-                "Make the architecture and product decisions",
-                "Build and review the financial modules"
-            ],
-            "technologies": [
-                "Serverless",
-                "Multi-tenant",
-                "AWS Lambda",
-                "Amazon SQS"
-            ]
-        },
-        {
             "title": "University Professor",
             "company": "UniFil",
             "url": "https://unifil.br/",
@@ -466,9 +333,9 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "I taught Java, object-oriented programming, SOLID, and Design Patterns to 160 first-year students",
-                "I ran hands-on Docker and Git training for a class of 60 third-year students",
-                "I mentored and evaluated 20 students in their internships, using Code Review to discuss their work and software testing"
+                "Taught Java, object-oriented programming, SOLID, and Design Patterns to 160 first-year students",
+                "Ran hands-on Docker and Git training for a class of 60 third-year students",
+                "Mentored and evaluated 20 students in their internships, using Code Review to discuss their work and software testing"
             ],
             "skills": [
                 "Java",
@@ -478,7 +345,7 @@
                 "Git",
                 "Code Review"
             ],
-            "context": "A university center in Londrina with on-campus and distance-learning programs. As a Computer Science professor, I taught from the first to the third year. Day to day, I:",
+            "context": "A university center in Londrina with on-campus and distance-learning programs. As a Computer Science professor, taught from the first to the third year. Day to day:",
             "section": "other",
             "stack": [
                 "Java",
@@ -512,12 +379,12 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "I migrated a legacy e-commerce system to a new Magento 2 platform end to end, doing all of it myself: code, layout, and infrastructure",
-                "On the new platform, I structured the PHP 8 backend with DDD and hexagonal architecture, so business rules could be tested on their own",
-                "Credit reconciliation was largely manual: I redesigned the Santander and Itaú flows with persistent state machines and automatic recovery in PHP 8",
-                "Demand peaks piled up work, so I used Kubernetes and KEDA to scale processing by events without increasing database capacity",
+                "Migrated a legacy e-commerce system to a new Magento 2 platform end to end, doing all of it myself: code, layout, and infrastructure",
+                "On the new platform, structured the PHP 8 backend with DDD and hexagonal architecture, so business rules could be tested on their own",
+                "Credit reconciliation was largely manual: redesigned the Santander and Itaú flows with persistent state machines and automatic recovery in PHP 8",
+                "Demand peaks piled up work: used Kubernetes and KEDA to scale processing by events without increasing database capacity",
                 "With Prometheus, Grafana, Loki, and Alertmanager, plus automated recovery, recovery time went from 120 to under six minutes",
-                "With circuit breakers, distributed locks, and isolated external dependencies on Kubernetes, we reached 99.9% availability",
+                "With circuit breakers, distributed locks, and isolated external dependencies on Kubernetes, helped reach 99.9% availability",
                 "Deployments went from 40 to 12 minutes with GitHub Actions and Argo CD, using progressive rollouts"
             ],
             "skills": [
@@ -533,7 +400,7 @@
                 "GitHub Actions",
                 "Argo CD"
             ],
-            "context": "A credit brokerage with an online store selling agricultural supplies to farmers, integrated with Santander and Itaú financing. As a Software Engineer, I worked on the store and the credit flows. Day to day, I:",
+            "context": "A credit brokerage with an online store selling agricultural supplies to farmers, integrated with Santander and Itaú financing. As a Software Engineer, worked on the store and the credit flows. Day to day:",
             "stack": [
                 "PHP 8",
                 "Magento 2",
@@ -573,14 +440,14 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "We moved our cloud from AWS to Huawei Cloud: I led the architecture and execution of migrating about 800 production stores with Kubernetes, Terraform, Helm, and Argo CD, without stopping the business",
-                "As the CTO's second on technology, I helped set the roadmap, architecture standards, and modernization decisions for about 1,200 Magento and Magento 2 projects",
-                "I defined how to separate payments, logistics, and marketplaces from legacy Magento with DDD, so four teams could deploy independently",
-                "Our PHP integrations were hitting their limit: rebuilding them with Hyperf and Swoole took throughput from 110 to 280 requests per second and p95 latency from 820 to 290 ms",
-                "I designed an event-driven integration layer with RabbitMQ for ERPs, marketplaces, inventory, and payments, raising capacity from 1,200 to 3,500 events per minute",
-                "I turned a multi-tenant proof of concept into a production Magento platform serving 300 stores",
-                "I built Go tools with Cobra on top of Kubernetes to automate store provisioning, cutting operational workflows from 75 to 12 minutes",
-                "I brought cloud cost into architecture decisions, tuning Kubernetes resources and autoscaling, and cut monthly cloud spend by 30% while keeping availability targets"
+                "Led the architecture and execution of the cloud move from AWS to Huawei Cloud, migrating about 800 production stores with Kubernetes, Terraform, Helm, and Argo CD, without stopping the business",
+                "As the CTO's second on technology, helped set the roadmap, architecture standards, and modernization decisions for about 1,200 Magento and Magento 2 projects",
+                "Defined how to separate payments, logistics, and marketplaces from legacy Magento with DDD, so four teams could deploy independently",
+                "The PHP integrations were hitting their limit: rebuilding them with Hyperf and Swoole took throughput from 110 to 280 requests per second and p95 latency from 820 to 290 ms",
+                "Designed an event-driven integration layer with RabbitMQ for ERPs, marketplaces, inventory, and payments, raising capacity from 1,200 to 3,500 events per minute",
+                "Turned a multi-tenant proof of concept into a production Magento platform serving 300 stores",
+                "Built Go tools with Cobra on top of Kubernetes to automate store provisioning, cutting operational workflows from 75 to 12 minutes",
+                "Brought cloud cost into architecture decisions, tuning Kubernetes resources and autoscaling, and cut monthly cloud spend by 30% while keeping availability targets"
             ],
             "skills": [
                 "PHP",
@@ -599,7 +466,7 @@
                 "AWS",
                 "Huawei Cloud"
             ],
-            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As Software Architect, I was second to the CTO on the technical side, effectively a technical deputy CTO: we set direction together and I carried it across the teams. Day to day, I:",
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As Software Architect, was second to the CTO on the technical side, effectively a technical deputy CTO: set direction together and carried it across the teams. Day to day:",
             "stack": [
                 "Huawei Cloud",
                 "AWS",
@@ -644,14 +511,14 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "With about 40 developers under my responsibility, I reorganized them into commerce, integrations, platform, and support teams, each with clear ownership of its components",
-                "I took part in hiring and set up performance reviews and career plans, so people knew what was expected and where they could grow",
-                "Environments behaved differently from one another, so we standardized development, staging, QA, and production with Docker images across the Magento and Magento 2 stores",
-                "We made quality checks mandatory on every merge request, with SonarQube, PHPStan, and PHPUnit catching problems in the PHP code before release",
-                "Pipelines across about 200 repositories went from 35 to nine minutes after we reworked GitLab CI/CD with parallel jobs and shared caches",
+                "Reorganized about 40 developers into commerce, integrations, platform, and support teams, each with clear ownership of its components",
+                "Took part in hiring and set up performance reviews and career plans, so people knew what was expected and where they could grow",
+                "Environments behaved differently from one another: helped standardize development, staging, QA, and production with Docker images across the Magento and Magento 2 stores",
+                "Helped make quality checks mandatory on every merge request, with SonarQube, PHPStan, and PHPUnit catching problems in the PHP code before release",
+                "Pipelines across about 200 repositories went from 35 to nine minutes after a GitLab CI/CD with parallel jobs and shared caches",
                 "Provisioning an environment on AWS went from four hours to 20 minutes with reusable Terraform modules and Ansible playbooks",
-                "I started using DORA metrics to decide where to act on rework, and our change failure rate fell from 18% to 5%",
-                "I expanded the Kubernetes use we had started with EKS, using Helm to run Magento workloads"
+                "Started using DORA metrics to decide where to act on rework, and the change failure rate fell from 18% to 5%",
+                "Expanded the earlier Kubernetes adoption on EKS, using Helm to run Magento workloads"
             ],
             "skills": [
                 "PHP",
@@ -668,7 +535,7 @@
                 "PHPStan",
                 "PHPUnit"
             ],
-            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As Development Team Manager, I was responsible for about 40 developers, their deliveries, and the production environments. Day to day, I:",
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As Development Team Manager, was responsible for about 40 developers, their deliveries, and the production environments. Day to day:",
             "stack": [
                 "AWS",
                 "EKS",
@@ -710,14 +577,14 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "The team received about 800 requests a month: I helped define how we ran Scrum and its ceremonies, from planning and dailies to reviews and retrospectives, and we took the backlog from 900 to 300 tickets",
-                "I helped move our project management to Jira, giving multiple teams one place to see priorities and follow the work",
-                "I helped restructure the team and define the technical roadmap, balancing client requests with the improvements the platform needed",
-                "I worked with multiple teams to migrate some projects to Magento 2 and to define new development approaches along the way",
-                "I brought Elasticsearch into Magento store search, giving shoppers more relevant results and taking search load off the database",
-                "With setup time already solved by Vessel, we built Corsair, a more robust tool in PHP, Symfony Console, and Docker Compose that automates creating new projects, adding modules from our private catalog, and running migrations, seeders, and other routines",
-                "I organized our internal modules in private Composer repositories and designed a multi-tenant Magento proof of concept with Docker and Nginx",
-                "I helped hire new developers, led their training with pair programming and workshops, and held 1:1s with regular feedback"
+                "With about 800 requests a month coming in, helped define how the team ran Scrum and its ceremonies, from planning and dailies to reviews and retrospectives, and helped take the backlog from 900 to 300 tickets",
+                "Helped move project management to Jira, giving multiple teams one place to see priorities and follow the work",
+                "Helped restructure the team and define the technical roadmap, balancing client requests with the improvements the platform needed",
+                "Worked with multiple teams to migrate some projects to Magento 2 and to define new development approaches along the way",
+                "Brought Elasticsearch into Magento store search, giving shoppers more relevant results and taking search load off the database",
+                "With setup time already solved by Vessel, co-built Corsair, a more robust tool in PHP, Symfony Console, and Docker Compose that automates creating new projects, adding modules from a private catalog, and running migrations, seeders, and other routines",
+                "Organized internal modules in private Composer repositories and designed a multi-tenant Magento proof of concept with Docker and Nginx",
+                "Helped hire new developers, led their training with pair programming and workshops, and held 1:1s with regular feedback"
             ],
             "skills": [
                 "PHP",
@@ -731,7 +598,7 @@
                 "Nginx",
                 "Scrum"
             ],
-            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As a hands-on Technical Lead, I stayed in the code while leading the Magento team of 20 developers. Day to day, I:",
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As a hands-on Technical Lead, stayed in the code while leading the Magento team of 20 developers. Day to day:",
             "stack": [
                 "PHP",
                 "Magento 2",
@@ -771,14 +638,14 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Developers needed a simpler way to run projects, so I created Vessel, a Bash CLI that handles Docker and Docker Compose for them and cut environment setup from 60 to five minutes",
-                "I moved Magento 1.9 and Magento 2 projects to the same Docker Compose setup and automated the repetitive configuration with Bash and Symfony",
-                "I helped take about 800 stores off manual FTP deployments and into Docker containers on AWS, running on EC2 and EKS",
-                "Deployments went from 45 to eight minutes once we had reusable GitLab CI/CD pipelines that installed with Composer, ran PHPUnit, built the Docker images, and rolled back on failure",
-                "I upgraded Magento 1.9 modules built on Zend and Varien from PHP 5.6 to PHP 7, and shared them through private Composer repositories kept in Bitbucket",
-                "Catalog pages were still slow, so I evolved the Redis and Varnish setup from my junior years with selective invalidation that respected personalized content: p95 latency dropped from 1.4 s to 280 ms",
-                "I took the REST and SOAP integrations I had worked on as a junior a step further: besides keeping their Cron jobs running, I improved the slow SQL queries in MySQL behind them",
-                "I built a headless Magento 2 storefront with Vue.js and GraphQL, fetching only the data each page needs"
+                "Developers needed a simpler way to run projects: created Vessel, a Bash CLI that handles Docker and Docker Compose for them and cut environment setup from 60 to five minutes",
+                "Moved Magento 1.9 and Magento 2 projects to the same Docker Compose setup and automated the repetitive configuration with Bash and Symfony",
+                "Helped take about 800 stores off manual FTP deployments and into Docker containers on AWS, running on EC2 and EKS",
+                "Deployments went from 45 to eight minutes with reusable GitLab CI/CD pipelines that installed with Composer, ran PHPUnit, built the Docker images, and rolled back on failure",
+                "Upgraded Magento 1.9 modules built on Zend and Varien from PHP 5.6 to PHP 7, and shared them through private Composer repositories kept in Bitbucket",
+                "Catalog pages were still slow: evolved the Redis and Varnish setup from the junior years with selective invalidation that respected personalized content: p95 latency dropped from 1.4 s to 280 ms",
+                "Took the REST and SOAP integrations from the junior role a step further: besides keeping their Cron jobs running, improved the slow SQL queries in MySQL behind them",
+                "Built a headless Magento 2 storefront with Vue.js and GraphQL, fetching only the data each page needs"
             ],
             "skills": [
                 "PHP",
@@ -807,7 +674,7 @@
                 "Vue.js",
                 "GraphQL"
             ],
-            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. When I was a Backend Engineer there, we were leaving manual FTP deployments behind and moving to containers on AWS. Day to day, I:",
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. During my time as a Backend Engineer, the company was leaving manual FTP deployments behind and moving to containers on AWS. Day to day:",
             "stack": [
                 "PHP",
                 "Magento 2",
@@ -888,7 +755,7 @@
                 "Varnish",
                 "Cron"
             ],
-            "context": "Magento e-commerce agency with about 1,200 Magento projects that builds features shared across its project base, including 800 stores in production. I worked there as a Junior Developer. My main responsibilities included:",
+            "context": "Magento e-commerce agency with about 1,200 Magento projects that builds features shared across its project base, including 800 stores in production. Worked there as a Junior Developer. Main responsibilities included:",
             "stack": [
                 "PHP",
                 "Magento 1.9",
@@ -950,7 +817,7 @@
                 "AJAX",
                 "Git"
             ],
-            "context": "Megamamute is a Brazilian online retailer selling home goods, appliances, technology, and computing products on the VTEX e-commerce platform. I worked there for one year as a Web Design Trainee. My main responsibilities included:",
+            "context": "Megamamute is a Brazilian online retailer selling home goods, appliances, technology, and computing products on the VTEX e-commerce platform. Worked there for one year as a Web Design Trainee. Main responsibilities included:",
             "section": "earlier",
             "stack": [
                 "JavaScript",
@@ -985,9 +852,9 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "I built the editorial portal on WordPress, with custom responsive themes in PHP and Bootstrap",
-                "The editorial team repeated the same tasks, so I wrote plugins in PHP and JavaScript to automate routines and newsletters",
-                "I kept the portal running, handling publishing, MySQL migrations, backups, and production fixes"
+                "Built the editorial portal on WordPress, with custom responsive themes in PHP and Bootstrap",
+                "The editorial team repeated the same tasks: wrote plugins in PHP and JavaScript to automate routines and newsletters",
+                "Kept the portal running, handling publishing, MySQL migrations, backups, and production fixes"
             ],
             "skills": [
                 "WordPress",
@@ -996,7 +863,7 @@
                 "JavaScript",
                 "Bootstrap"
             ],
-            "context": "A student-run content company of Faculdade Pitágoras, publishing an editorial portal, newsletters, and podcasts. As a Web Developer, I took care of the portal. Day to day, I:",
+            "context": "A student-run content company of Faculdade Pitágoras, publishing an editorial portal, newsletters, and podcasts. As a Web Developer, took care of the portal. Day to day:",
             "section": "other",
             "stack": [
                 "WordPress",

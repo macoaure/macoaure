@@ -3,7 +3,7 @@
     "description": "",
     "name": "Marcos Aurelio Costa de Oliveira",
     "headline": [
-        "Tech Lead | PHP - Go - Kubernetes - AWS"
+        "Tech Lead | PHP | Go | AWS | Kubernetes | Terraform | Sistemas Distribuídos | Plataformas de E-commerce | Engenharia de Plataforma"
     ],
     "contact": {
         "email": "macosaures@gmail.com",
@@ -79,21 +79,6 @@
                 "Integração de dados em uma única plataforma",
                 "Soluções para prefeituras, câmaras, saneamento, RPPS, obras e empresas",
                 "Mais de 900 instituições atendidas, segundo o site"
-            ]
-        },
-        "Contar": {
-            "url": "https://contar.pro/",
-            "description": "SaaS contábil multi-tenant que integra gestão financeira, escrituração contábil, conciliação bancária, contas a pagar e a receber e relatórios financeiros.",
-            "bullets": [
-                "SaaS contábil multi-tenant",
-                "Escrituração contábil e conciliação bancária",
-                "Contas a pagar e a receber",
-                "Relatórios financeiros"
-            ],
-            "characteristics": [
-                "Domínio: contar.pro",
-                "Contabilidade e finanças",
-                "Arquitetura multi-tenant"
             ]
         },
         "Softplan": {
@@ -258,9 +243,10 @@
         }
     },
     "profile": [
-        "Tech Lead com mais de 8 anos em e-commerce e GovTech, trabalhando com PHP, Go, Kubernetes e AWS. Gosto de continuar perto do código enquanto lidero pessoas e arquitetura.",
-        "Na BIS2BIS fui de Desenvolvedor Júnior a Arquiteto de Software, segundo do CTO em tecnologia, liderando a migração de cerca de 800 lojas da AWS para a Huawei Cloud. Na Farmbits entreguei uma migração completa para Magento 2, e o tempo de recuperação caiu de 120 para menos de seis minutos.",
-        "Busco posições de Tech Lead e Engenheiro de Software."
+        "Tech Lead e Engenheiro de Software com 8 anos de experiência construindo software em produção para plataformas de e-commerce, sistemas do setor público, integrações de financiamento e ferramentas internas para desenvolvedores.",
+        "Experiência em PHP, Go, AWS, Kubernetes e Terraform, com histórico de melhorar desempenho e confiabilidade em produção, liderar migrações de nuvem, mentorar desenvolvedores e modernizar aplicações legadas.",
+        "Trajetória de Desenvolvedor Júnior a Arquiteto de Software na BIS2BIS, liderando a migração de cerca de 800 lojas da AWS para a Huawei Cloud, seguida de atuação com crédito agrícola na Farmbits e GovTech na Softplan.",
+        "Interesse especial em posições de Tech Lead e de Engenheiro de Software com foco em backend, voltadas a sistemas distribuídos, arquitetura em nuvem e engenharia de plataforma."
     ],
     "experience": [
         {
@@ -302,7 +288,7 @@
                 "RAG",
                 "Spec-Driven Development"
             ],
-            "context": "Empresa de software para o setor público, dona do 1Doc, plataforma de gestão digital de protocolos e documentos usada por prefeituras e órgãos públicos. Como Engenheiro Sênior de Backend, eu me dividia entre manter o PHP legado no ar e construir novos serviços na AWS. No dia a dia, eu:",
+            "context": "Empresa de software para o setor público, dona do 1Doc, plataforma de gestão digital de protocolos e documentos usada por prefeituras e órgãos públicos. Como Engenheiro Sênior de Backend, me dividi entre manter o PHP legado no ar e construir novos serviços na AWS. No dia a dia:",
             "stack": [
                 "PHP",
                 "Laravel 12",
@@ -311,10 +297,10 @@
                 "RAG"
             ],
             "duties": [
-                "Mantinha sistemas governamentais legados",
-                "Conduzia entregas de ponta a ponta, da aplicação à infraestrutura",
-                "Construía integrações com filas, serverless e IA",
-                "Ajudava os times a adotar desenvolvimento assistido por IA com método"
+                "Mantive sistemas governamentais legados",
+                "Conduzi entregas de ponta a ponta, da aplicação à infraestrutura",
+                "Construí integrações com filas, serverless e IA",
+                "Ajudei os times a adotar desenvolvimento assistido por IA com método"
             ],
             "technologies": [
                 "PHP",
@@ -332,125 +318,6 @@
                 "LLM",
                 "RAG",
                 "Spec-Driven Development"
-            ]
-        },
-        {
-            "title": "Engenheiro Principal de Software",
-            "company": "MACO Studios",
-            "url": "https://maco-studios.dev/",
-            "start": "2025-08",
-            "end": null,
-            "type": "remote",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [
-                "Um atacadista levava três dias para conferir o estoque: com um sistema em Laravel, PostgreSQL e Redis, com leitura de código de barras, hoje leva quatro horas",
-                "Uma cotação comercial demorava 48 horas; uma plataforma de compras B2B com APIs em Symfony e Go reduziu isso para menos de duas",
-                "As pessoas digitavam notas e pedidos de compra à mão: combinando OCR, classificação assistida por IA e revisão humana, a digitação manual caiu 80%",
-                "Criei uma base reutilizável em PHP com workflows, autenticação, notificações e contratos OpenAPI, que levou novas aplicações de 16 para oito semanas"
-            ],
-            "skills": [
-                "PHP",
-                "Laravel",
-                "Symfony",
-                "Go",
-                "PostgreSQL",
-                "Redis",
-                "OpenAPI",
-                "OCR"
-            ],
-            "context": "Estúdio de tecnologia que cria sistemas sob medida para operações de atacado e serviços. Como Engenheiro Principal de Software, levo os projetos da arquitetura à entrega. No dia a dia, eu:",
-            "stack": [
-                "PHP",
-                "Go",
-                "Laravel",
-                "Symfony",
-                "PostgreSQL"
-            ],
-            "duties": [
-                "Desenho a arquitetura e escrevo o código",
-                "Transformo operações manuais em sistemas que as pessoas realmente usam",
-                "Desenvolvo com agentes de IA, especificação primeiro, e reviso cada entrega"
-            ],
-            "technologies": [
-                "PHP",
-                "Laravel",
-                "Symfony",
-                "Go",
-                "PostgreSQL",
-                "Redis",
-                "OpenAPI",
-                "OCR"
-            ]
-        },
-        {
-            "title": "Sócio",
-            "company": "MSantos Mecanica Automotiva",
-            "url": "https://msantos.vip/",
-            "start": "2025-07",
-            "end": null,
-            "type": "in site",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [],
-            "skills": [
-                "Business Operations",
-                "Process Improvement",
-                "Requirements Engineering"
-            ],
-            "context": "Oficina de mecânica automotiva em Londrina, da qual sou sócio.",
-            "section": "other",
-            "duties": [
-                "Dirijo a operação com funções administrativas e de conselho",
-                "Aplico melhoria de processos e engenharia de requisitos à rotina da oficina"
-            ]
-        },
-        {
-            "title": "Sócio e Engenheiro Líder de Software",
-            "company": "Contar",
-            "url": "https://contar.pro/",
-            "start": "2025-03",
-            "end": null,
-            "type": "remote",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [
-                "Projetei do zero a arquitetura Serverless e Multi-tenant, para que várias empresas compartilhem a mesma plataforma",
-                "Construí os módulos financeiros sobre AWS Lambda e Amazon SQS: escrituração, conciliação bancária, contas a pagar e a receber e relatórios",
-                "Desenvolvo com o Codex a partir de especificações escritas e reviso e testo tudo antes de integrar, para que cada entrega possa ser rastreada até o que foi pedido"
-            ],
-            "skills": [
-                "Serverless",
-                "Multi-tenant",
-                "AWS Lambda",
-                "Amazon SQS"
-            ],
-            "context": "SaaS contábil que atende várias empresas na mesma plataforma. Como sócio e engenheiro líder, construo o produto desde o início. No dia a dia, eu:",
-            "section": "other",
-            "stack": [
-                "AWS Lambda",
-                "SQS",
-                "Serverless",
-                "Multi-tenant"
-            ],
-            "duties": [
-                "Tomo as decisões de arquitetura e produto",
-                "Desenvolvo e reviso os módulos financeiros"
-            ],
-            "technologies": [
-                "Serverless",
-                "Multi-tenant",
-                "AWS Lambda",
-                "Amazon SQS"
             ]
         },
         {
@@ -478,7 +345,7 @@
                 "Git",
                 "Code Review"
             ],
-            "context": "Centro universitário de Londrina, com cursos presenciais e a distância. Como professor de Ciência da Computação, lecionei do primeiro ao terceiro ano. No dia a dia, eu:",
+            "context": "Centro universitário de Londrina, com cursos presenciais e a distância. Como professor de Ciência da Computação, lecionei do primeiro ao terceiro ano. No dia a dia:",
             "section": "other",
             "stack": [
                 "Java",
@@ -487,8 +354,8 @@
                 "Git"
             ],
             "duties": [
-                "Preparava e dava aulas e atividades práticas",
-                "Orientava e avaliava estágios"
+                "Preparei e dei aulas e atividades práticas",
+                "Orientei e avaliei estágios"
             ],
             "technologies": [
                 "Java",
@@ -533,7 +400,7 @@
                 "GitHub Actions",
                 "Argo CD"
             ],
-            "context": "Corretora de crédito com loja virtual de insumos agrícolas para produtores, integrada ao financiamento do Santander e do Itaú. Como Engenheiro de Software, trabalhei na loja e nos fluxos de crédito. No dia a dia, eu:",
+            "context": "Corretora de crédito com loja virtual de insumos agrícolas para produtores, integrada ao financiamento do Santander e do Itaú. Como Engenheiro de Software, trabalhei na loja e nos fluxos de crédito. No dia a dia:",
             "stack": [
                 "PHP 8",
                 "Magento 2",
@@ -542,9 +409,9 @@
                 "Argo CD"
             ],
             "duties": [
-                "Conduzia de ponta a ponta a migração da loja legada para o Magento 2",
-                "Desenvolvia a loja e as integrações de financiamento",
-                "Cuidava de confiabilidade, observabilidade e deploys"
+                "Conduzi de ponta a ponta a migração da loja legada para o Magento 2",
+                "Desenvolvi a loja e as integrações de financiamento",
+                "Cuidei de confiabilidade, observabilidade e deploys"
             ],
             "technologies": [
                 "PHP 8",
@@ -599,7 +466,7 @@
                 "AWS",
                 "Huawei Cloud"
             ],
-            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Como Arquiteto de Software, eu era o segundo do CTO na parte técnica, na prática um sub-CTO técnico: definíamos a direção juntos e eu a levava aos times. No dia a dia, eu:",
+            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Como Arquiteto de Software, fui o segundo do CTO na parte técnica, na prática um sub-CTO técnico: definimos a direção juntos e a levei aos times. No dia a dia:",
             "stack": [
                 "Huawei Cloud",
                 "AWS",
@@ -608,10 +475,10 @@
                 "PHP"
             ],
             "duties": [
-                "Dividia com o CTO as decisões de tecnologia e o roadmap técnico",
-                "Liderar a migração de nuvem da AWS para a Huawei Cloud",
-                "Definia padrões de arquitetura e liderava a modernização entre os times",
-                "Transformava prioridades do negócio em planos técnicos e acompanhava até a produção"
+                "Dividi com o CTO as decisões de tecnologia e o roadmap técnico",
+                "Liderei a migração de nuvem da AWS para a Huawei Cloud",
+                "Defini padrões de arquitetura e liderei a modernização entre os times",
+                "Transformei prioridades do negócio em planos técnicos e acompanhei até a produção"
             ],
             "technologies": [
                 "PHP",
@@ -668,7 +535,7 @@
                 "PHPStan",
                 "PHPUnit"
             ],
-            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Como Gerente de Equipe de Desenvolvimento, eu respondia por cerca de 40 desenvolvedores, pelas entregas e pelos ambientes de produção. No dia a dia, eu:",
+            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Como Gerente de Equipe de Desenvolvimento, respondi por cerca de 40 desenvolvedores, pelas entregas e pelos ambientes de produção. No dia a dia:",
             "stack": [
                 "AWS",
                 "EKS",
@@ -677,9 +544,9 @@
                 "GitLab CI/CD"
             ],
             "duties": [
-                "Cuidava da estrutura dos times, do planejamento de capacidade e das entregas",
-                "Conduzia contratações, avaliações de desempenho, planos de carreira e feedbacks",
-                "Trabalhava com os times nas práticas de plataforma, qualidade e release"
+                "Cuidei da estrutura dos times, do planejamento de capacidade e das entregas",
+                "Conduzi contratações, avaliações de desempenho, planos de carreira e feedbacks",
+                "Trabalhei com os times nas práticas de plataforma, qualidade e release"
             ],
             "technologies": [
                 "PHP",
@@ -731,7 +598,7 @@
                 "Nginx",
                 "Scrum"
             ],
-            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Como Líder Técnico hands-on, eu continuava no código enquanto liderava o time Magento de 20 desenvolvedores. No dia a dia, eu:",
+            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Como Líder Técnico hands-on, continuei no código enquanto liderava o time Magento de 20 desenvolvedores. No dia a dia:",
             "stack": [
                 "PHP",
                 "Magento 2",
@@ -740,10 +607,10 @@
                 "Scrum"
             ],
             "duties": [
-                "Programava e revisava código junto com o time",
-                "Colaborava nas mudanças de gestão de projetos e na definição de novas abordagens de desenvolvimento entre várias equipes",
-                "Participava de contratações, treinamentos, 1:1s e feedbacks",
-                "Ajudava a definir o roadmap técnico"
+                "Programei e revisei código junto com o time",
+                "Colaborei nas mudanças de gestão de projetos e na definição de novas abordagens de desenvolvimento entre várias equipes",
+                "Participei de contratações, treinamentos, 1:1s e feedbacks",
+                "Ajudei a definir o roadmap técnico"
             ],
             "technologies": [
                 "PHP",
@@ -807,7 +674,7 @@
                 "Vue.js",
                 "GraphQL"
             ],
-            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Na época em que fui Backend Engineer, estávamos deixando o deploy manual por FTP para trás e indo para contêineres na AWS. No dia a dia, eu:",
+            "context": "Agência de e-commerce Magento e Magento 2 com cerca de 1.200 projetos Magento e 800 lojas em produção. Na época em que fui Backend Engineer, estávamos deixando o deploy manual por FTP para trás e indo para contêineres na AWS. No dia a dia:",
             "stack": [
                 "PHP",
                 "Magento 2",
@@ -816,9 +683,9 @@
                 "Composer"
             ],
             "duties": [
-                "Ajudava a levar lojas e ambientes de desenvolvimento para o Docker",
-                "Cuidava dos ambientes na AWS, dos pipelines de deploy e dos pacotes Magento",
-                "Trabalhava no desempenho e nas integrações das lojas"
+                "Ajudei a levar lojas e ambientes de desenvolvimento para o Docker",
+                "Cuidei dos ambientes na AWS, dos pipelines de deploy e dos pacotes Magento",
+                "Trabalhei no desempenho e nas integrações das lojas"
             ],
             "technologies": [
                 "PHP",
@@ -888,7 +755,7 @@
                 "Varnish",
                 "Cron"
             ],
-            "context": "Agência de e-commerce Magento com cerca de 1.200 projetos Magento, que desenvolve funcionalidades compartilhadas por toda a base de projetos, com 800 lojas em produção. Atuei como Desenvolvedor Júnior. Minhas principais responsabilidades eram:",
+            "context": "Agência de e-commerce Magento com cerca de 1.200 projetos Magento, que desenvolve funcionalidades compartilhadas por toda a base de projetos, com 800 lojas em produção. Atuei como Desenvolvedor Júnior. Minhas principais responsabilidades foram:",
             "stack": [
                 "PHP",
                 "Magento 1.9",
@@ -950,7 +817,7 @@
                 "AJAX",
                 "Git"
             ],
-            "context": "A Megamamute é uma varejista online brasileira de produtos para casa, eletrodomésticos, tecnologia e informática, na plataforma de e-commerce VTEX. Trabalhei lá por um ano como Trainee de Web Design. Minhas principais responsabilidades eram:",
+            "context": "A Megamamute é uma varejista online brasileira de produtos para casa, eletrodomésticos, tecnologia e informática, na plataforma de e-commerce VTEX. Trabalhei lá por um ano como Trainee de Web Design. Minhas principais responsabilidades foram:",
             "section": "earlier",
             "stack": [
                 "JavaScript",
@@ -996,7 +863,7 @@
                 "JavaScript",
                 "Bootstrap"
             ],
-            "context": "Empresa júnior de conteúdo da Faculdade Pitágoras, que publica portal editorial, newsletters e podcasts. Como Desenvolvedor Web, cuidei do portal. No dia a dia, eu:",
+            "context": "Empresa júnior de conteúdo da Faculdade Pitágoras, que publica portal editorial, newsletters e podcasts. Como Desenvolvedor Web, cuidei do portal. No dia a dia:",
             "section": "other",
             "stack": [
                 "WordPress",
@@ -1005,8 +872,8 @@
                 "JavaScript"
             ],
             "duties": [
-                "Desenvolvia e publicava o portal",
-                "Mantinha o site e o banco de dados"
+                "Desenvolvi e publiquei o portal",
+                "Mantive o site e o banco de dados"
             ],
             "technologies": [
                 "WordPress",
