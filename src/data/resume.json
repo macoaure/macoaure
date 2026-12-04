@@ -318,6 +318,12 @@
                 "LLM",
                 "RAG",
                 "Spec-Driven Development"
+            ],
+            "pdfBullets": [
+                1,
+                2,
+                3,
+                7
             ]
         },
         {
@@ -425,6 +431,12 @@
                 "Alertmanager",
                 "GitHub Actions",
                 "Argo CD"
+            ],
+            "pdfBullets": [
+                0,
+                4,
+                5,
+                6
             ]
         },
         {
@@ -496,6 +508,12 @@
                 "Terraform",
                 "AWS",
                 "Huawei Cloud"
+            ],
+            "pdfBullets": [
+                0,
+                1,
+                3,
+                7
             ]
         },
         {
@@ -562,6 +580,11 @@
                 "SonarQube",
                 "PHPStan",
                 "PHPUnit"
+            ],
+            "pdfBullets": [
+                0,
+                4,
+                6
             ]
         },
         {
@@ -623,6 +646,10 @@
                 "Docker Compose",
                 "Nginx",
                 "Scrum"
+            ],
+            "pdfBullets": [
+                0,
+                5
             ]
         },
         {
@@ -713,6 +740,10 @@
                 "GitLab CI/CD",
                 "Vue.js",
                 "GraphQL"
+            ],
+            "pdfBullets": [
+                0,
+                5
             ]
         },
         {
@@ -788,6 +819,9 @@
                 "Redis",
                 "Varnish",
                 "Cron"
+            ],
+            "pdfBullets": [
+                1
             ]
         },
         {
@@ -954,6 +988,13 @@
                 "Tool use and function calling",
                 "Customer-service agents and bots",
                 "OCR and structured document extraction"
+            ],
+            "pdfItems": [
+                0,
+                2,
+                5,
+                12,
+                15
             ]
         },
         {
@@ -1082,25 +1123,29 @@
             "name": "Certified Kubernetes Application Developer (CKAD) Exam Preparation — Udemy",
             "date": "2026-04",
             "institution": "Udemy",
-            "bullets": []
+            "bullets": [],
+            "pdf": true
         },
         {
             "name": "Software Architecture & Technology of Large-Scale Systems — Udemy",
             "date": "2026-04",
             "institution": "Udemy",
-            "bullets": []
+            "bullets": [],
+            "pdf": true
         },
         {
             "name": "Microservices Software Architecture: Patterns and Techniques — Udemy",
             "date": "2026-04",
             "institution": "Udemy",
-            "bullets": []
+            "bullets": [],
+            "pdf": true
         },
         {
             "name": "Backend Master Class: Golang + Postgres + Kubernetes + gRPC — Udemy",
             "date": "2025-12",
             "institution": "Udemy",
-            "bullets": []
+            "bullets": [],
+            "pdf": true
         },
         {
             "name": "Rust — Udemy",

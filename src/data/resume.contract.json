@@ -195,6 +195,7 @@
                 "skills"
             ],
             "properties": {
+                "pdfBullets": { "type": "array", "items": { "type": "integer", "minimum": 0 } },
                 "context": { "type": "string" },
                 "duties": { "$ref": "#/$defs/stringList" },
                 "technologies": { "$ref": "#/$defs/stringList" },
@@ -254,6 +255,7 @@
                 "items"
             ],
             "properties": {
+                "pdfItems": { "type": "array", "items": { "type": "integer", "minimum": 0 } },
                 "category": {
                     "type": "string"
                 },
@@ -334,6 +336,7 @@
                 "bullets"
             ],
             "properties": {
+                "pdf": { "type": "boolean" },
                 "name": {
                     "type": "string"
                 },

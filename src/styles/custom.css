@@ -484,9 +484,13 @@ header.header {
 	display: none;
 }
 
+.print-only {
+	display: none;
+}
+
 @page {
 	size: A4;
-	margin: 14mm 16mm 16mm;
+	margin: 10mm 13mm;
 }
 
 @media print {
@@ -494,8 +498,8 @@ header.header {
 		background: #fff !important;
 		color: #111 !important;
 		font-family: Arial, Helvetica, sans-serif;
-		font-size: 9.5pt;
-		line-height: 1.35;
+		font-size: 9pt;
+		line-height: 1.25;
 	}
 
 	body:has(.resume-download) header.header,
@@ -556,8 +560,8 @@ header.header {
 
 	body:has(.resume-download) .sl-markdown-content {
 		font-family: Arial, Helvetica, sans-serif;
-		font-size: 9.5pt;
-		line-height: 1.35;
+		font-size: 9pt;
+		line-height: 1.25;
 		orphans: 3;
 		widows: 3;
 	}
@@ -672,18 +676,18 @@ header.header {
 	}
 
 	body:has(.resume-download) .sl-markdown-content h2 {
-		margin-block: 0.9rem 0.35rem !important;
+		margin-block: 0.45rem 0.2rem !important;
 		display: block;
 	}
 
 	body:has(.resume-download) .sl-markdown-content h3 {
-		margin-block: 0.65rem 0.08rem !important;
+		margin-block: 0.3rem 0.05rem !important;
 		display: block;
 		text-transform: none;
 	}
 
 	body:has(.resume-download) .sl-markdown-content li {
-		margin-block: 0.08rem !important;
+		margin-block: 0 !important;
 	}
 
 	body:has(.resume-download) .sl-markdown-content .sl-anchor-link {
@@ -695,6 +699,15 @@ header.header {
 	body:has(.resume-download) .sl-heading-wrapper:has(> h2#contato),
 	body:has(.resume-download) .sl-heading-wrapper:has(> h2#contato) + ul {
 		display: none !important;
+	}
+
+	/* the PDF is a 2-page cut of the web resume */
+	body:has(.resume-download) .sl-markdown-content .no-print {
+		display: none !important;
+	}
+
+	body:has(.resume-download) .sl-markdown-content .print-only {
+		display: inline;
 	}
 }
 
@@ -770,8 +783,8 @@ html.pdf-preview .resume-print-contact {
 html.pdf-preview .sl-markdown-content {
 	padding: 0 16mm 16mm !important;
 	font-family: Arial, Helvetica, sans-serif;
-	font-size: 9.5pt;
-	line-height: 1.35;
+	font-size: 9pt;
+	line-height: 1.25;
 }
 
 html.pdf-preview .sl-markdown-content * {
