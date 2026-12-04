@@ -1,0 +1,91 @@
+{
+    "headline": "Tech Lead | PHP - Go - AWS",
+    "profile": "Tech Lead and Software Engineer with 8 years in e-commerce and public-sector software, working with PHP, Go, and AWS. Led the move of about 800 production online stores to another cloud provider and managed about 40 developers.",
+    "skills": [
+        {
+            "category": "Languages and frameworks",
+            "items": "PHP, Go, JavaScript, Java, SQL, Laravel, Symfony, Hyperf, Swoole, Magento 1/2, Adobe Commerce, Vue.js"
+        },
+        {
+            "category": "Cloud, delivery and observability",
+            "items": "AWS (Lambda, S3, SQS), Huawei Cloud, Kubernetes, KEDA, Docker, Terraform, Helm, Argo CD, GitLab CI/CD, GitHub Actions, Prometheus, Grafana, Loki"
+        },
+        {
+            "category": "Architecture and data",
+            "items": "Domain-Driven Design, Hexagonal Architecture, Event-Driven Architecture, Microservices, Multi-Tenancy, REST and GraphQL APIs, MySQL, PostgreSQL, Redis, RabbitMQ"
+        },
+        {
+            "category": "Applied AI and leadership",
+            "items": "Spec-Driven Development, coding agents (Claude Code, Codex, Cursor, Devin), retrieval-augmented generation (RAG), Model Context Protocol (MCP), team management, mentoring, incident management, Scrum"
+        }
+    ],
+    "project": {
+        "name": "Proof of Erasure",
+        "description": "Master's research (in progress) on proving that data was deleted from a ledger that only allows additions, as blockchains do.",
+        "stack": "Solana, Hyperledger, Solidity, Python, TypeScript, Rust"
+    },
+    "roles": {
+        "2025-10": {
+            "context": "Softplan makes public-sector software, including 1Doc, where municipalities manage digital cases and documents.",
+            "bullets": [
+                "Migrated the Official Gazette (Diário Oficial) from legacy PHP to Laravel 12, owning it end to end.",
+                "Built a WhatsApp bulk messaging application end to end, including queues and monitoring.",
+                "Reworked document processing with retries and a failure queue, so failed documents were not lost.",
+                "Introduced Spec-Driven Development for AI coding agents to about 10 engineers and QA staff."
+            ]
+        },
+        "2024-04": {
+            "context": "Farmbits is a credit brokerage whose online store sells farm supplies, financed through the banks Santander and Itaú.",
+            "bullets": [
+                "Migrated the legacy online store to Magento 2 alone: code, layout, and infrastructure.",
+                "Cut recovery time from 120 to under 6 minutes with monitoring, alerts, and automated recovery.",
+                "Helped reach 99.9% availability by containing failures in external services.",
+                "Cut deployment time from 40 to 12 minutes with automated pipelines and gradual rollouts."
+            ]
+        },
+        "2022-03": {
+            "context": "E-commerce agency with about 1,200 Magento online-store projects and 800 stores in production; second to the Chief Technology Officer (CTO) on technology.",
+            "bullets": [
+                "Led the migration of about 800 production stores from AWS to Huawei Cloud without stopping the business.",
+                "Rebuilt overloaded integrations, raising throughput from 110 to 280 requests per second.",
+                "Designed an event-driven integration layer, raising capacity from 1,200 to 3,500 events per minute.",
+                "Cut monthly cloud spend by 30% by tuning resources and automatic scaling."
+            ]
+        },
+        "2021-03": {
+            "context": "Same agency; managed about 40 developers, their deliveries, and the production environments.",
+            "bullets": [
+                "Reorganized about 40 developers into four teams, each owning its components.",
+                "Cut build and release pipelines across about 200 repositories from 35 to 9 minutes.",
+                "Cut the share of releases that caused failures from 18% to 5% using delivery metrics."
+            ]
+        },
+        "2020-11": {
+            "context": "Same agency; hands-on lead of the 20-developer Magento team.",
+            "bullets": [
+                "Helped cut the backlog from 900 to 300 tickets by shaping how the team ran Scrum.",
+                "Co-built Corsair, an internal tool that automates project creation and database setup."
+            ]
+        },
+        "2019-11": {
+            "context": "Same agency, while it moved from manual file-upload deployments to containers in the cloud.",
+            "bullets": [
+                "Created Vessel, an internal command-line tool, cutting environment setup from 60 to 5 minutes.",
+                "Cut catalog page response time (95th percentile) from 1.4 s to 280 ms with selective caching."
+            ]
+        },
+        "2018-09": {
+            "context": "Same agency; built features shared across its client stores.",
+            "bullets": [
+                "Processed more than 500,000 daily catalog, stock, price, and order updates in scheduled batches.",
+                "Cut shipping integration development time by 60% with reusable carrier modules."
+            ]
+        },
+        "2025-07": {
+            "context": "A university center in Londrina; Computer Science courses.",
+            "bullets": [
+                "Taught Java and software design principles to 160 first-year students."
+            ]
+        }
+    }
+}

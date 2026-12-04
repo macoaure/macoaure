@@ -1,0 +1,91 @@
+{
+    "headline": "Tech Lead | PHP - Go - AWS",
+    "profile": "Tech Lead e Engenheiro de Software com 8 anos em e-commerce e software para o setor público, trabalhando com PHP, Go e AWS. Liderei a mudança de cerca de 800 lojas virtuais em produção para outro provedor de nuvem e gerenciei cerca de 40 desenvolvedores.",
+    "skills": [
+        {
+            "category": "Linguagens e frameworks",
+            "items": "PHP, Go, JavaScript, Java, SQL, Laravel, Symfony, Hyperf, Swoole, Magento 1/2, Adobe Commerce, Vue.js"
+        },
+        {
+            "category": "Nuvem, entrega e observabilidade",
+            "items": "AWS (Lambda, S3, SQS), Huawei Cloud, Kubernetes, KEDA, Docker, Terraform, Helm, Argo CD, GitLab CI/CD, GitHub Actions, Prometheus, Grafana, Loki"
+        },
+        {
+            "category": "Arquitetura e dados",
+            "items": "Domain-Driven Design, Hexagonal Architecture, Event-Driven Architecture, Microservices, Multi-Tenancy, REST and GraphQL APIs, MySQL, PostgreSQL, Redis, RabbitMQ"
+        },
+        {
+            "category": "IA aplicada e liderança",
+            "items": "Spec-Driven Development, agentes de código (Claude Code, Codex, Cursor, Devin), retrieval-augmented generation (RAG), Model Context Protocol (MCP), gestão de equipes, mentoria, gestão de incidentes, Scrum"
+        }
+    ],
+    "project": {
+        "name": "Proof of Erasure",
+        "description": "Pesquisa de mestrado (em andamento) sobre como provar que um dado foi apagado de um registro que só permite acréscimos, como uma blockchain.",
+        "stack": "Solana, Hyperledger, Solidity, Python, TypeScript, Rust"
+    },
+    "roles": {
+        "2025-10": {
+            "context": "A Softplan desenvolve software para o setor público, como o 1Doc, em que municípios gerenciam processos e documentos digitais.",
+            "bullets": [
+                "Migrei o Diário Oficial de PHP legado para Laravel 12, assumindo a entrega de ponta a ponta.",
+                "Construí uma aplicação de envio em massa por WhatsApp, incluindo filas e monitoramento.",
+                "Refiz o processamento de documentos com novas tentativas e fila de falhas, sem perder documentos.",
+                "Introduzi Spec-Driven Development com agentes de IA a cerca de 10 pessoas de engenharia e QA."
+            ]
+        },
+        "2024-04": {
+            "context": "A Farmbits é uma corretora de crédito com loja virtual de insumos agrícolas, financiados pelos bancos Santander e Itaú.",
+            "bullets": [
+                "Migrei sozinho a loja virtual legada para Magento 2: código, layout e infraestrutura.",
+                "Reduzi a recuperação de 120 para menos de 6 minutos com monitoramento, alertas e automação.",
+                "Ajudei a alcançar 99,9% de disponibilidade contendo falhas de serviços externos.",
+                "Reduzi o deploy de 40 para 12 minutos com pipelines automatizados e liberação gradual."
+            ]
+        },
+        "2022-03": {
+            "context": "Agência de e-commerce com cerca de 1.200 projetos de lojas Magento e 800 lojas em produção; segundo do diretor de tecnologia (CTO) na área técnica.",
+            "bullets": [
+                "Liderei a migração de cerca de 800 lojas em produção da AWS para a Huawei Cloud sem paradas.",
+                "Reconstruí integrações sobrecarregadas, elevando a vazão de 110 para 280 requisições por segundo.",
+                "Desenhei uma integração orientada a eventos, elevando de 1.200 para 3.500 eventos por minuto.",
+                "Reduzi em 30% o gasto mensal com nuvem ajustando recursos e escala automática."
+            ]
+        },
+        "2021-03": {
+            "context": "Mesma agência; gerenciei cerca de 40 desenvolvedores, suas entregas e os ambientes de produção.",
+            "bullets": [
+                "Reorganizei cerca de 40 desenvolvedores em quatro times, cada um dono dos seus componentes.",
+                "Reduzi de 35 para 9 minutos os pipelines de entrega de cerca de 200 repositórios.",
+                "Reduzi de 18% para 5% as entregas que causavam falhas usando métricas de entrega."
+            ]
+        },
+        "2020-11": {
+            "context": "Mesma agência; liderança técnica, ainda programando, do time Magento de 20 desenvolvedores.",
+            "bullets": [
+                "Ajudei a reduzir o backlog de 900 para 300 chamados ao definir como o time praticava Scrum.",
+                "Coconstruí o Corsair, ferramenta interna que automatiza a criação de projetos e bancos de dados."
+            ]
+        },
+        "2019-11": {
+            "context": "Mesma agência, na transição de deploys manuais por envio de arquivos para contêineres na nuvem.",
+            "bullets": [
+                "Criei o Vessel, ferramenta interna de linha de comando, reduzindo o setup de 60 para 5 minutos.",
+                "Reduzi a resposta das páginas de catálogo (percentil 95) de 1,4 s para 280 ms com cache seletivo."
+            ]
+        },
+        "2018-09": {
+            "context": "Mesma agência; desenvolvi recursos compartilhados entre as lojas dos clientes.",
+            "bullets": [
+                "Processei mais de 500.000 atualizações diárias de catálogo, estoque, preço e pedidos em lotes.",
+                "Reduzi em 60% o desenvolvimento de integrações de frete com módulos reutilizáveis."
+            ]
+        },
+        "2025-07": {
+            "context": "Centro universitário em Londrina; curso de Ciência da Computação.",
+            "bullets": [
+                "Ensinei Java e princípios de projeto de software a 160 alunos do primeiro ano."
+            ]
+        }
+    }
+}

@@ -707,7 +707,7 @@ header.header {
 	}
 
 	body:has(.resume-download) .sl-markdown-content .print-only {
-		display: inline;
+		display: revert;
 	}
 }
 
