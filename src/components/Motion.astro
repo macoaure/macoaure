@@ -1,7 +1,7 @@
 <div class="motion-progress" data-motion-progress aria-hidden="true"></div>
 
 <script>
-	import { animate, inView, scroll, stagger } from 'motion';
+	import { animate, inView, scroll } from 'motion';
 
 	const setupMotion = () => {
 		document
@@ -23,19 +23,6 @@
 				{ amount: 0.15 },
 				);
 			});
-
-		document.querySelectorAll<HTMLElement>('.resume-skills:not([data-motion-ready])').forEach((list) => {
-			list.setAttribute('data-motion-ready', '');
-			const chips = list.querySelectorAll<HTMLElement>('li');
-			chips.forEach((chip) => (chip.style.opacity = '0'));
-			inView(list, () => {
-				const enter = animate(chips, { opacity: [0, 1], y: [6, 0] }, { duration: 0.35, delay: stagger(0.03), ease: 'easeOut' });
-				return () => {
-					enter.stop();
-					animate(chips, { opacity: 0, y: 6 }, { duration: 0.2, ease: 'easeIn' });
-				};
-			});
-		});
 	};
 
 	// Random floating markers in the side margins; rebuilt on every page view so no two look the same.

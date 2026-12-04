@@ -109,9 +109,11 @@
                 "email",
                 "phone",
                 "github",
-                "linkedin"
+                "linkedin",
+                "location"
             ],
             "properties": {
+                "location": { "type": "string" },
                 "email": {
                     "type": "string",
                     "format": "email"
@@ -188,10 +190,16 @@
                 "start",
                 "end",
                 "location",
+                "context",
                 "bullets",
                 "skills"
             ],
             "properties": {
+                "context": { "type": "string" },
+                "duties": { "$ref": "#/$defs/stringList" },
+                "technologies": { "$ref": "#/$defs/stringList" },
+                "stack": { "$ref": "#/$defs/stringList" },
+                "section": { "enum": ["earlier", "other"] },
                 "title": {
                     "type": "string"
                 },
@@ -232,9 +240,7 @@
                         "country": { "type": "string" }
                     }
                 },
-                "bullets": {
-                    "$ref": "#/$defs/stringList"
-                },
+                "bullets": { "$ref": "#/$defs/stringList", "maxItems": 8 },
                 "skills": {
                     "$ref": "#/$defs/stringList"
                 }

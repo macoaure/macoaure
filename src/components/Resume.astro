@@ -11,12 +11,12 @@ const { resume, lang } = Astro.props;
 const t = {
 	'en-US': {
 		download: 'Save as PDF', to: 'to', present: 'to Present', skillsLabel: 'Skills', email: 'Email', phone: 'Phone',
-		profile: 'Profile', experience: 'Experience', skills: 'Skills', projects: 'Selected Projects',
+		profile: 'Summary', experience: 'Experience', earlier: 'Earlier Experience', during: 'During my time at', technologies: 'Key Technologies', achievements: 'Achievements and Impact', other: 'Extracurricular Activities', skills: 'Skills', projects: 'Selected Projects',
 		education: 'Education', courses: 'Courses and Certifications', contact: 'Contact', remote: 'Remote', inSite: 'On site', hybrid: 'Hybrid',
 	},
 	'pt-BR': {
 		download: 'Salvar como PDF', to: 'a', present: 'até o momento', skillsLabel: 'Habilidades', email: 'E-mail', phone: 'Telefone',
-		profile: 'Sobre', experience: 'Experiência', skills: 'Habilidades', projects: 'Projetos',
+		profile: 'Resumo', experience: 'Experiência', earlier: 'Experiência anterior', during: 'Durante minha atuação em', technologies: 'Principais tecnologias', achievements: 'Conquistas e impacto', other: 'Atividades extracurriculares', skills: 'Habilidades', projects: 'Projetos',
 		education: 'Formação', courses: 'Cursos e certificações', contact: 'Contato', remote: 'Remoto', inSite: 'Presencial', hybrid: 'Híbrido',
 	},
 }[lang];
@@ -39,10 +39,15 @@ const slug = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu,
 const heading = (depth: number, text: string) => ({ depth, text, slug: slug(text) });
 
 const experience = resume.experience.map((job) => ({ ...job, heading: heading(3, `${job.title} · ${job.company}`) }));
+const main = experience.filter((job) => !job.section);
+const earlier = experience.filter((job) => job.section === 'earlier');
+const other = experience.filter((job) => job.section === 'other');
 const education = resume.education.map((item) => ({ ...item, heading: heading(3, `${item.degree} · ${item.school}`) }));
 const sections = {
 	profile: heading(2, t.profile),
 	experience: heading(2, t.experience),
+	earlier: heading(2, t.earlier),
+	other: heading(2, t.other),
 	skills: heading(2, t.skills),
 	projects: heading(2, t.projects),
 	education: heading(2, t.education),
@@ -51,13 +56,15 @@ const sections = {
 };
 const headings = [
 	sections.profile,
-	sections.experience,
-	...experience.map((job) => job.heading),
 	sections.skills,
+	sections.experience,
+	...main.map((job) => job.heading),
+	...(earlier.length ? [sections.earlier, ...earlier.map((job) => job.heading)] : []),
 	sections.projects,
 	sections.education,
 	...education.map((item) => item.heading),
 	sections.courses,
+	...(other.length ? [sections.other, ...other.map((job) => job.heading)] : []),
 	sections.contact,
 ];
 
@@ -71,42 +78,81 @@ const headings = [
 
 	<div class="resume-print-header">
 		<h1>{resume.name}</h1>
-		<p>{resume.headline.join(' · ')}</p>
+		{resume.headline.map((line) => <p>{line}</p>)}
 		<p class="resume-print-contact">
-			<a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={tel}>{contact.phone}</a> · <a href={contact.github}>{short(contact.github)}</a> · <a href={contact.linkedin}>{short(contact.linkedin)}</a>
+			{contact.location} · <a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={tel}>{contact.phone}</a> · <a href={contact.github}>{short(contact.github)}</a> · <a href={contact.linkedin}>{short(contact.linkedin)}</a>
 		</p>
 	</div>
 
 	<div class="sl-heading-wrapper level-h2"><h2 id={sections.profile.slug}>{sections.profile.text}</h2></div>
 	{resume.profile.map((text) => <p>{text}</p>)}
 
+	<div class="sl-heading-wrapper level-h2"><h2 id={sections.skills.slug}>{sections.skills.text}</h2></div>
+	{resume.skills.map((group) => <p><strong>{group.category}:</strong> {group.items.join(' - ')}</p>)}
+
 	<div class="sl-heading-wrapper level-h2"><h2 id={sections.experience.slug}>{sections.experience.text}</h2></div>
-	{experience.map((job) => (
+	{main.map((job) => (
 		<>
 			<div class="sl-heading-wrapper level-h3">
 				<h3 id={job.heading.slug}>
-					{job.title} · {job.url ? <a href={job.url}>{job.company}</a> : job.company}
+					{job.title}{job.stack && ` | ${job.stack.join(' - ')}`}
 				</h3>
 			</div>
 			<p>
+				<strong>{job.url ? <a href={job.url}>{job.company}</a> : job.company}</strong> ·{' '}
 				<time datetime={job.start}>{month(job.start)}</time> {job.end ? <>{t.to} <time datetime={job.end}>{month(job.end)}</time></> : t.present}
 				{job.location && ` · ${formatLocation(job.location)}`}
 				{workType(job.type) && ` · ${workType(job.type)}`}
 			</p>
-			<ul>{job.bullets.map((text) => <li>{text}</li>)}</ul>
-			<div class="resume-skills not-content">
-				<strong>{t.skillsLabel}:</strong>{' '}
-				<ul>
-					{job.skills.map((skill) => (
-						<li>{skill}</li>
-					))}
-				</ul>
-			</div>
+			{job.context && <p>{job.context}</p>}
+			{job.technologies ? (
+				<>
+					<ul>{job.duties?.map((text) => <li>{text}</li>)}</ul>
+					<p><strong>{t.achievements}:</strong></p>
+					<ul>{job.bullets.map((text) => <li>{text}</li>)}</ul>
+					<p><strong>{t.technologies}:</strong> {job.technologies.join(' - ')}</p>
+				</>
+			) : (
+				<>
+				<p>{t.during} {job.company}:</p>
+				<ul>{[...job.bullets, ...(job.duties ?? [])].map((text) => <li>{text}</li>)}</ul>
+				<p><strong>{t.skillsLabel}:</strong> {job.skills.join(' - ')}</p>
+				</>
+			)}
 		</>
 	))}
 
-	<div class="sl-heading-wrapper level-h2"><h2 id={sections.skills.slug}>{sections.skills.text}</h2></div>
-	{resume.skills.map((group) => <p><strong>{group.category}:</strong> {group.items.join(' · ')}</p>)}
+	{earlier.length > 0 && <div class="sl-heading-wrapper level-h2"><h2 id={sections.earlier.slug}>{sections.earlier.text}</h2></div>}
+	{earlier.map((job) => (
+		<>
+			<div class="sl-heading-wrapper level-h3">
+				<h3 id={job.heading.slug}>
+					{job.title}{job.stack && ` | ${job.stack.join(' - ')}`}
+				</h3>
+			</div>
+			<p>
+				<strong>{job.url ? <a href={job.url}>{job.company}</a> : job.company}</strong> ·{' '}
+				<time datetime={job.start}>{month(job.start)}</time> {job.end ? <>{t.to} <time datetime={job.end}>{month(job.end)}</time></> : t.present}
+				{job.location && ` · ${formatLocation(job.location)}`}
+				{workType(job.type) && ` · ${workType(job.type)}`}
+			</p>
+			{job.context && <p>{job.context}</p>}
+			{job.technologies ? (
+				<>
+					<ul>{job.duties?.map((text) => <li>{text}</li>)}</ul>
+					<p><strong>{t.achievements}:</strong></p>
+					<ul>{job.bullets.map((text) => <li>{text}</li>)}</ul>
+					<p><strong>{t.technologies}:</strong> {job.technologies.join(' - ')}</p>
+				</>
+			) : (
+				<>
+				<p>{t.during} {job.company}:</p>
+				<ul>{[...job.bullets, ...(job.duties ?? [])].map((text) => <li>{text}</li>)}</ul>
+				<p><strong>{t.skillsLabel}:</strong> {job.skills.join(' - ')}</p>
+				</>
+			)}
+		</>
+	))}
 
 	<div class="sl-heading-wrapper level-h2"><h2 id={sections.projects.slug}>{sections.projects.text}</h2></div>
 	<ul>{resume.projects.map((project) => <li><strong>{project.name}:</strong> {project.description}</li>)}</ul>
@@ -135,8 +181,41 @@ const headings = [
 		))}
 	</ul>
 
+	{other.length > 0 && <div class="sl-heading-wrapper level-h2"><h2 id={sections.other.slug}>{sections.other.text}</h2></div>}
+	{other.map((job) => (
+		<>
+			<div class="sl-heading-wrapper level-h3">
+				<h3 id={job.heading.slug}>
+					{job.title}{job.stack && ` | ${job.stack.join(' - ')}`}
+				</h3>
+			</div>
+			<p>
+				<strong>{job.url ? <a href={job.url}>{job.company}</a> : job.company}</strong> ·{' '}
+				<time datetime={job.start}>{month(job.start)}</time> {job.end ? <>{t.to} <time datetime={job.end}>{month(job.end)}</time></> : t.present}
+				{job.location && ` · ${formatLocation(job.location)}`}
+				{workType(job.type) && ` · ${workType(job.type)}`}
+			</p>
+			{job.context && <p>{job.context}</p>}
+			{job.technologies ? (
+				<>
+					<ul>{job.duties?.map((text) => <li>{text}</li>)}</ul>
+					<p><strong>{t.achievements}:</strong></p>
+					<ul>{job.bullets.map((text) => <li>{text}</li>)}</ul>
+					<p><strong>{t.technologies}:</strong> {job.technologies.join(' - ')}</p>
+				</>
+			) : (
+				<>
+				<p>{t.during} {job.company}:</p>
+				<ul>{[...job.bullets, ...(job.duties ?? [])].map((text) => <li>{text}</li>)}</ul>
+				<p><strong>{t.skillsLabel}:</strong> {job.skills.join(' - ')}</p>
+				</>
+			)}
+		</>
+	))}
+
 	<div class="sl-heading-wrapper level-h2"><h2 id={sections.contact.slug}>{sections.contact.text}</h2></div>
 	<ul>
+		<li>{contact.location}</li>
 		<li><a href={contact.github}>GitHub</a></li>
 		<li><a href={contact.linkedin}>LinkedIn</a></li>
 		<li>{t.email}: <a href={`mailto:${contact.email}`}>{contact.email}</a></li>

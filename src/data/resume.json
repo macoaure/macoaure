@@ -3,15 +3,14 @@
     "description": "",
     "name": "Marcos Aurelio Costa de Oliveira",
     "headline": [
-        "Tech Lead",
-        "Distributed systems and agentic development",
-        "Modernizing legacy systems without stopping operations"
+        "Tech Lead | PHP - Go - Kubernetes - AWS"
     ],
     "contact": {
         "email": "macosaures@gmail.com",
         "phone": "+55 43 99123-6680",
         "github": "https://github.com/macoaure",
-        "linkedin": "https://www.linkedin.com/in/macoaure"
+        "linkedin": "https://www.linkedin.com/in/macoaure",
+        "location": "Londrina, Brazil (UTC−3) · Remote"
     },
     "companies": {
         "BIS2BIS": {
@@ -259,8 +258,9 @@
         }
     },
     "profile": [
-        "Tech Lead with 8 years of experience in PHP, Go, and Kubernetes, leading teams and modernizing legacy systems into distributed services with agentic development in GovTech and e-commerce.",
-        "I solve operational problems: unreliable integrations, payment reconciliation, document workflows, slow catalogs, recurring incidents, and risky deployments. Recent results: 99.9% availability, 95% lower MTTR, 70% faster deployments, 192% more event capacity, and 65% lower API p95 latency. I apply agentic development (Claude Code and Codex) with specs and automated validation."
+        "Tech Lead with 8+ years in e-commerce and GovTech, working with PHP, Go, Kubernetes, and AWS. I like staying close to the code while leading people and architecture.",
+        "At BIS2BIS I grew from Junior Developer to Software Architect, second to the CTO on technology, leading the migration of about 800 stores from AWS to Huawei Cloud. At Farmbits I delivered a full migration to Magento 2, and recovery time there went from 120 to under six minutes.",
+        "Open to Tech Lead and Software Engineer roles."
     ],
     "experience": [
         {
@@ -276,105 +276,62 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "One of Brazil's largest software companies for the public sector (more than 900 customers and 1,500 professionals, according to its website); work on government communication and document systems of the 1Doc platform.",
-                "Introduced Spec-Driven Development with AI agents (Claude Code and Codex), adopted by about 90 engineering and QA staff: technical specs, acceptance criteria, context engineering, and automated validation.",
-                "Mass messaging system for city governments over the WhatsApp API, built in Go with Amazon SQS queues and Amazon CloudWatch monitoring.",
-                "With LLMs from the AWS API in Go services, I integrated intelligent agents into customer-service bot automation.",
-                "Modernized three government communication and document systems, extracting features from legacy PHP into independently deployable services (Strangler Fig, versioned APIs).",
-                "Quadrupled document processing capacity with Amazon SQS, AWS Lambda, and idempotent consumers with retries and a dead-letter queue."
+                "I maintained legacy PHP government communication and document systems, fixing production issues and keeping them available to the institutions that depend on them",
+                "I took the migration of the Official Gazette (Diário Oficial) from legacy PHP to Laravel 12 end to end, with Filament and Livewire for the admin side, running on AWS with Amazon S3 for files",
+                "I built, end to end, a mass messaging application that works like email marketing but over WhatsApp, integrating the Meta API, including its AWS infrastructure: Amazon SQS queues, AWS Lambda functions in Go, and CloudWatch monitoring",
+                "I built an integration catalog for city governments' public service, using LLM and RAG on AWS Bedrock",
+                "I created a PHP library on top of PHP Streams to parse, compile, and merge files",
+                "I built the publishing of very large PDFs, compiled from information held in different public systems",
+                "I reworked document processing with Amazon SQS and AWS Lambda, with retries and a dead-letter queue so a failed document was not lost",
+                "We wanted AI in the delivery flow without losing control, so I introduced Spec-Driven Development, using Codex, Claude Code, Cursor, and Devin with written specs, acceptance criteria, and automated validation, to about 10 engineering and QA staff"
             ],
             "skills": [
-                "Agentic Coding",
-                "Spec-Driven Development",
-                "LLM Integration",
-                "Legacy Modernization",
+                "PHP",
+                "PHP Streams",
+                "Laravel 12",
+                "Filament",
+                "Livewire",
                 "Go",
-                "PHP",
-                "Amazon SQS",
-                "AWS Lambda",
-                "Amazon CloudWatch",
-                "WhatsApp API"
-            ]
-        },
-        {
-            "title": "University Professor",
-            "company": "UniFil",
-            "url": "https://unifil.br/",
-            "start": "2025-07",
-            "end": "2026-04",
-            "type": "in site",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [
-                "University center in Londrina offering on-campus and distance undergraduate programs, postgraduate programs, and technical courses.",
-                "Taught Object-Oriented Programming with Java to 160 first-year students.",
-                "Gave a Docker course to a class of 60 third-year students.",
-                "Advised and sat on the evaluation panel for the practical internships of 20 third-year students."
-            ],
-            "skills": [
-                "Software Engineering",
-                "PHP",
-                "Java",
-                "Object-Oriented Programming",
-                "SOLID",
-                "Design Patterns",
-                "Software Testing",
-                "Docker",
-                "Git",
-                "Code Review"
-            ]
-        },
-        {
-            "title": "Business Partner",
-            "company": "MSantos Mecanica Automotiva",
-            "url": "https://msantos.vip/",
-            "start": "2025-07",
-            "end": null,
-            "type": "in site",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [
-                "Automotive repair shop in Londrina; partner in administrative and advisory roles."
-            ],
-            "skills": [
-                "Business Operations",
-                "Process Improvement",
-                "Requirements Engineering"
-            ]
-        },
-        {
-            "title": "Partner and Lead Software Engineer",
-            "company": "Contar",
-            "url": "https://contar.pro/",
-            "start": "2025-03",
-            "end": null,
-            "type": "remote",
-            "location": {
-                "city": "Londrina",
-                "state": "Paraná",
-                "country": "Brazil"
-            },
-            "bullets": [
-                "Multi-tenant accounting SaaS for financial management, bank reconciliation, and reporting.",
-                "From scratch, I designed and built the product, from the multi-tenant architecture to the bookkeeping, bank reconciliation, accounts payable and receivable, and reporting modules.",
-                "Starting from specifications, I built the SaaS with a coding agent (Codex), reviewing and testing every delivery before integrating it."
-            ],
-            "skills": [
-                "Software Architecture",
-                "Multi-Tenant Architecture",
-                "Agentic Coding",
-                "Codex",
-                "Serverless Architecture",
+                "AWS",
                 "AWS Lambda",
                 "Amazon SQS",
-                "Product Engineering",
-                "Technical Leadership"
+                "Amazon S3",
+                "CloudWatch",
+                "AWS Bedrock",
+                "LLM",
+                "RAG",
+                "Spec-Driven Development"
+            ],
+            "context": "A public-sector software company, behind 1Doc, a platform for digital case and document management used by municipalities and public institutions. As a Senior Backend Engineer, I split my time between keeping legacy PHP running and building new services on AWS. Day to day, I:",
+            "stack": [
+                "PHP",
+                "Laravel 12",
+                "Go",
+                "AWS",
+                "RAG"
+            ],
+            "duties": [
+                "Maintained legacy government systems",
+                "Led end-to-end deliveries, from application to infrastructure",
+                "Built integrations with queues, serverless, and AI",
+                "Helped the teams adopt AI-assisted development with a clear method"
+            ],
+            "technologies": [
+                "PHP",
+                "PHP Streams",
+                "Laravel 12",
+                "Filament",
+                "Livewire",
+                "Go",
+                "AWS",
+                "AWS Lambda",
+                "Amazon SQS",
+                "Amazon S3",
+                "CloudWatch",
+                "AWS Bedrock",
+                "LLM",
+                "RAG",
+                "Spec-Driven Development"
             ]
         },
         {
@@ -390,24 +347,156 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Custom business systems development (warehouse, automotive services, B2B procurement, operational intelligence) for wholesale and service operations.",
-                "Inventory reconciliation that took three days now takes four hours, with a wholesale warehouse system (barcode scanning, real-time movements, ERP integration) in Laravel, PostgreSQL, and Redis.",
-                "From 48 hours to under two: commercial quotations now run on a B2B platform that automates supplier pricing, approvals, and purchase orders (Symfony and Go).",
-                "A reusable foundation (configurable workflows, authentication, notifications, and OpenAPI contracts) cut average development time for custom applications from 16 to eight weeks.",
-                "Manual invoice and purchase order entry fell 80% with OCR, structured extraction, human validation, and AI-assisted document classification.",
-                "Delivered custom systems with agent-assisted development: specification first, implementation with Claude Code, and human review of code and tests."
+                "A wholesaler took three days to reconcile inventory: with a Laravel, PostgreSQL, and Redis system with barcode scanning, it now takes four hours",
+                "Commercial quotations took 48 hours; a B2B procurement platform with Symfony and Go APIs brought that to under two",
+                "People were typing invoices and purchase orders by hand: combining OCR, AI-assisted classification, and human review cut that manual entry by 80%",
+                "I built a reusable PHP foundation with workflows, authentication, notifications, and OpenAPI contracts, which took new applications from 16 to eight weeks"
             ],
             "skills": [
-                "Software Architecture",
-                "System Design",
-                "Agentic Coding",
-                "Claude Code",
-                "API Design",
+                "PHP",
                 "Laravel",
                 "Symfony",
                 "Go",
                 "PostgreSQL",
+                "Redis",
+                "OpenAPI",
                 "OCR"
+            ],
+            "context": "A technology studio that builds custom systems for wholesale and service operations. As Principal Software Engineer, I take projects from architecture to delivery. Day to day, I:",
+            "stack": [
+                "PHP",
+                "Go",
+                "Laravel",
+                "Symfony",
+                "PostgreSQL"
+            ],
+            "duties": [
+                "Design the architecture and write the code",
+                "Turn manual operations into systems people actually use",
+                "Develop with AI agents, specification first, and review every delivery"
+            ],
+            "technologies": [
+                "PHP",
+                "Laravel",
+                "Symfony",
+                "Go",
+                "PostgreSQL",
+                "Redis",
+                "OpenAPI",
+                "OCR"
+            ]
+        },
+        {
+            "title": "Business Partner",
+            "company": "MSantos Mecanica Automotiva",
+            "url": "https://msantos.vip/",
+            "start": "2025-07",
+            "end": null,
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [],
+            "skills": [
+                "Business Operations",
+                "Process Improvement",
+                "Requirements Engineering"
+            ],
+            "context": "An automotive repair shop in Londrina, where I am a business partner.",
+            "section": "other",
+            "duties": [
+                "Run the operation in administrative and advisory roles",
+                "Apply process improvement and requirements engineering to the shop's routine"
+            ]
+        },
+        {
+            "title": "Partner and Lead Software Engineer",
+            "company": "Contar",
+            "url": "https://contar.pro/",
+            "start": "2025-03",
+            "end": null,
+            "type": "remote",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "I designed the Serverless, Multi-tenant architecture from the ground up, so several companies share one platform",
+                "I built the financial modules on AWS Lambda and Amazon SQS: bookkeeping, bank reconciliation, payables and receivables, and reporting",
+                "I develop with Codex from written specifications and review and test everything before integrating, so each delivery can be traced back to what was asked"
+            ],
+            "skills": [
+                "Serverless",
+                "Multi-tenant",
+                "AWS Lambda",
+                "Amazon SQS"
+            ],
+            "context": "An accounting SaaS that serves multiple companies on one platform. As a partner and lead engineer, I build the product from scratch. Day to day, I:",
+            "section": "other",
+            "stack": [
+                "AWS Lambda",
+                "SQS",
+                "Serverless",
+                "Multi-tenant"
+            ],
+            "duties": [
+                "Make the architecture and product decisions",
+                "Build and review the financial modules"
+            ],
+            "technologies": [
+                "Serverless",
+                "Multi-tenant",
+                "AWS Lambda",
+                "Amazon SQS"
+            ]
+        },
+        {
+            "title": "University Professor",
+            "company": "UniFil",
+            "url": "https://unifil.br/",
+            "start": "2025-07",
+            "end": "2026-04",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "I taught Java, object-oriented programming, SOLID, and Design Patterns to 160 first-year students",
+                "I ran hands-on Docker and Git training for a class of 60 third-year students",
+                "I mentored and evaluated 20 students in their internships, using Code Review to discuss their work and software testing"
+            ],
+            "skills": [
+                "Java",
+                "SOLID",
+                "Design Patterns",
+                "Docker",
+                "Git",
+                "Code Review"
+            ],
+            "context": "A university center in Londrina with on-campus and distance-learning programs. As a Computer Science professor, I taught from the first to the third year. Day to day, I:",
+            "section": "other",
+            "stack": [
+                "Java",
+                "SOLID",
+                "Docker",
+                "Git"
+            ],
+            "duties": [
+                "Prepared and taught classes and practical activities",
+                "Guided and evaluated internships"
+            ],
+            "technologies": [
+                "Java",
+                "SOLID",
+                "Design Patterns",
+                "Docker",
+                "Git",
+                "Code Review"
             ]
         },
         {
@@ -423,24 +512,52 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Agricultural e-commerce on Magento 2 with multiple credit integrations and asynchronous processing at demand peaks.",
-                "Manual reconciliation 85% lower in the agricultural financing integrations with Santander and Itaú, with persistent state machines, asynchronous callbacks, and automatic recovery.",
-                "Critical incidents cut by more than 90%, with 99.9% availability, thanks to circuit breakers, distributed locks, and isolation of external dependencies.",
-                "With observability (Prometheus, Grafana, Loki, and Alertmanager) and automated recovery, I took MTTR from 120 to under six minutes.",
-                "Deployments that took 40 minutes now take 12, with GitHub Actions, Argo CD, immutable images, and progressive rollouts.",
-                "Refactored the Magento 2 backend into testable components with help from Cursor and human review of every change."
+                "I migrated a legacy e-commerce system to a new Magento 2 platform end to end, doing all of it myself: code, layout, and infrastructure",
+                "On the new platform, I structured the PHP 8 backend with DDD and hexagonal architecture, so business rules could be tested on their own",
+                "Credit reconciliation was largely manual: I redesigned the Santander and Itaú flows with persistent state machines and automatic recovery in PHP 8",
+                "Demand peaks piled up work, so I used Kubernetes and KEDA to scale processing by events without increasing database capacity",
+                "With Prometheus, Grafana, Loki, and Alertmanager, plus automated recovery, recovery time went from 120 to under six minutes",
+                "With circuit breakers, distributed locks, and isolated external dependencies on Kubernetes, we reached 99.9% availability",
+                "Deployments went from 40 to 12 minutes with GitHub Actions and Argo CD, using progressive rollouts"
             ],
             "skills": [
-                "Event-Driven Architecture",
-                "PHP",
-                "Magento",
+                "PHP 8",
+                "Magento 2",
+                "DDD",
                 "Kubernetes",
-                "Observability",
-                "Incident Management",
-                "CI/CD",
+                "KEDA",
+                "Prometheus",
+                "Grafana",
+                "Loki",
+                "Alertmanager",
                 "GitHub Actions",
-                "Argo CD",
-                "Cursor"
+                "Argo CD"
+            ],
+            "context": "A credit brokerage with an online store selling agricultural supplies to farmers, integrated with Santander and Itaú financing. As a Software Engineer, I worked on the store and the credit flows. Day to day, I:",
+            "stack": [
+                "PHP 8",
+                "Magento 2",
+                "Kubernetes",
+                "DDD",
+                "Argo CD"
+            ],
+            "duties": [
+                "Owned the migration from the legacy store to Magento 2 end to end",
+                "Developed the store and its financing integrations",
+                "Looked after reliability, observability, and deployments"
+            ],
+            "technologies": [
+                "PHP 8",
+                "Magento 2",
+                "DDD",
+                "Kubernetes",
+                "KEDA",
+                "Prometheus",
+                "Grafana",
+                "Loki",
+                "Alertmanager",
+                "GitHub Actions",
+                "Argo CD"
             ]
         },
         {
@@ -456,24 +573,62 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Magento agency for custom e-commerce, with 1,200 clients; software and integration architecture for the platform.",
-                "Served as the CTO's main technical counterpart on the architecture of an ecosystem of about 1,200 e-commerce projects: roadmaps, standards, and modernization decisions.",
-                "Drove the migration of 800 production stores from AWS to Huawei Cloud on Kubernetes (Terraform, Helm, Argo CD) without interrupting operations.",
-                "PHP integration services with Hyperf and Swoole: throughput from 110 to 280 RPS and p95 latency from 820 to 290 ms.",
-                "ERP, marketplace, and payment integrations went from 1,200 to 3,500 events per minute with RabbitMQ, the Transactional Outbox, and dead-letter queues.",
-                "With help from ChatGPT, I prototyped solutions, compared architecture alternatives, and documented technical decisions."
+                "We moved our cloud from AWS to Huawei Cloud: I led the architecture and execution of migrating about 800 production stores with Kubernetes, Terraform, Helm, and Argo CD, without stopping the business",
+                "As the CTO's second on technology, I helped set the roadmap, architecture standards, and modernization decisions for about 1,200 Magento and Magento 2 projects",
+                "I defined how to separate payments, logistics, and marketplaces from legacy Magento with DDD, so four teams could deploy independently",
+                "Our PHP integrations were hitting their limit: rebuilding them with Hyperf and Swoole took throughput from 110 to 280 requests per second and p95 latency from 820 to 290 ms",
+                "I designed an event-driven integration layer with RabbitMQ for ERPs, marketplaces, inventory, and payments, raising capacity from 1,200 to 3,500 events per minute",
+                "I turned a multi-tenant proof of concept into a production Magento platform serving 300 stores",
+                "I built Go tools with Cobra on top of Kubernetes to automate store provisioning, cutting operational workflows from 75 to 12 minutes",
+                "I brought cloud cost into architecture decisions, tuning Kubernetes resources and autoscaling, and cut monthly cloud spend by 30% while keeping availability targets"
             ],
             "skills": [
-                "Software Architecture",
-                "System Design",
-                "Distributed Systems",
-                "Event-Driven Architecture",
-                "Cloud Migration",
-                "Kubernetes",
-                "Terraform",
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "Hyperf",
+                "Swoole",
+                "Go",
+                "Cobra",
                 "RabbitMQ",
-                "Performance Optimization",
-                "ChatGPT"
+                "DDD",
+                "Kubernetes",
+                "Helm",
+                "Argo CD",
+                "Terraform",
+                "AWS",
+                "Huawei Cloud"
+            ],
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As Software Architect, I was second to the CTO on the technical side, effectively a technical deputy CTO: we set direction together and I carried it across the teams. Day to day, I:",
+            "stack": [
+                "Huawei Cloud",
+                "AWS",
+                "Kubernetes",
+                "Go",
+                "PHP"
+            ],
+            "duties": [
+                "Shared technology decisions and the technical roadmap with the CTO",
+                "Led the cloud migration from AWS to Huawei Cloud",
+                "Set architecture standards and led modernization across teams",
+                "Turned business priorities into technical plans and followed them into production"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "Hyperf",
+                "Swoole",
+                "Go",
+                "Cobra",
+                "RabbitMQ",
+                "DDD",
+                "Kubernetes",
+                "Helm",
+                "Argo CD",
+                "Terraform",
+                "AWS",
+                "Huawei Cloud"
             ]
         },
         {
@@ -489,19 +644,57 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Management of the development area, responsible for delivery to the client portfolio and for production environments.",
-                "Managed about 40 developers across 1,200 projects: team structure, capacity planning, performance reviews, career plans, and hiring.",
-                "Teams reorganized by domain (commerce, integrations, platform, and support), with clear ownership of each component, raised delivery capacity by 45%.",
-                "Environment-related incidents 75% lower across 800 stores, with development, staging, QA, and production standardized on immutable Docker images."
+                "With about 40 developers under my responsibility, I reorganized them into commerce, integrations, platform, and support teams, each with clear ownership of its components",
+                "I took part in hiring and set up performance reviews and career plans, so people knew what was expected and where they could grow",
+                "Environments behaved differently from one another, so we standardized development, staging, QA, and production with Docker images across the Magento and Magento 2 stores",
+                "We made quality checks mandatory on every merge request, with SonarQube, PHPStan, and PHPUnit catching problems in the PHP code before release",
+                "Pipelines across about 200 repositories went from 35 to nine minutes after we reworked GitLab CI/CD with parallel jobs and shared caches",
+                "Provisioning an environment on AWS went from four hours to 20 minutes with reusable Terraform modules and Ansible playbooks",
+                "I started using DORA metrics to decide where to act on rework, and our change failure rate fell from 18% to 5%",
+                "I expanded the Kubernetes use we had started with EKS, using Helm to run Magento workloads"
             ],
             "skills": [
-                "Engineering Management",
-                "Technical Leadership",
-                "Mentoring",
-                "Capacity Planning",
-                "Platform Engineering",
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "AWS",
+                "EKS",
+                "Helm",
                 "Docker",
-                "CI/CD"
+                "Terraform",
+                "Ansible",
+                "GitLab CI/CD",
+                "SonarQube",
+                "PHPStan",
+                "PHPUnit"
+            ],
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As Development Team Manager, I was responsible for about 40 developers, their deliveries, and the production environments. Day to day, I:",
+            "stack": [
+                "AWS",
+                "EKS",
+                "Terraform",
+                "Docker",
+                "GitLab CI/CD"
+            ],
+            "duties": [
+                "Looked after team structure, capacity planning, and delivery",
+                "Handled hiring, performance reviews, career plans, and feedback",
+                "Worked with the teams on platform, quality, and release practices"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "AWS",
+                "EKS",
+                "Helm",
+                "Docker",
+                "Terraform",
+                "Ansible",
+                "GitLab CI/CD",
+                "SonarQube",
+                "PHPStan",
+                "PHPUnit"
             ]
         },
         {
@@ -517,20 +710,52 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Technical leadership of the Magento team, responsible for the client request backlog and the development environment.",
-                "Led 20 developers across 1,200 Magento projects: sprints, backlog, estimates, 1:1s, and mentoring.",
-                "Backlog 67% smaller (from 900 to 300 tickets), with Scrum, technical prioritization, and capacity planning, for about 800 monthly requests.",
-                "Development environment provisioning went from 60 to five minutes with a PHP tool (Symfony Console and Docker Compose)."
+                "The team received about 800 requests a month: I helped define how we ran Scrum and its ceremonies, from planning and dailies to reviews and retrospectives, and we took the backlog from 900 to 300 tickets",
+                "I helped move our project management to Jira, giving multiple teams one place to see priorities and follow the work",
+                "I helped restructure the team and define the technical roadmap, balancing client requests with the improvements the platform needed",
+                "I worked with multiple teams to migrate some projects to Magento 2 and to define new development approaches along the way",
+                "I brought Elasticsearch into Magento store search, giving shoppers more relevant results and taking search load off the database",
+                "With setup time already solved by Vessel, we built Corsair, a more robust tool in PHP, Symfony Console, and Docker Compose that automates creating new projects, adding modules from our private catalog, and running migrations, seeders, and other routines",
+                "I organized our internal modules in private Composer repositories and designed a multi-tenant Magento proof of concept with Docker and Nginx",
+                "I helped hire new developers, led their training with pair programming and workshops, and held 1:1s with regular feedback"
             ],
             "skills": [
-                "Technical Leadership",
-                "Mentoring",
-                "Scrum",
-                "Capacity Planning",
-                "Multi-Tenant Architecture",
-                "Docker",
                 "PHP",
-                "Magento"
+                "Magento",
+                "Magento 2",
+                "Elasticsearch",
+                "Symfony",
+                "Composer",
+                "Docker",
+                "Docker Compose",
+                "Nginx",
+                "Scrum"
+            ],
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. As a hands-on Technical Lead, I stayed in the code while leading the Magento team of 20 developers. Day to day, I:",
+            "stack": [
+                "PHP",
+                "Magento 2",
+                "Elasticsearch",
+                "Docker",
+                "Scrum"
+            ],
+            "duties": [
+                "Coded and reviewed alongside the team",
+                "Helped change how projects were managed and define new development approaches across multiple teams",
+                "Took part in hiring, training, 1:1s, and feedback",
+                "Helped define the technical roadmap"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "Elasticsearch",
+                "Symfony",
+                "Composer",
+                "Docker",
+                "Docker Compose",
+                "Nginx",
+                "Scrum"
             ]
         },
         {
@@ -546,19 +771,81 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Backend engineering for the Magento platform, focused on deployment, infrastructure, and store performance.",
-                "Took 100% of the customer base, about 800 Magento stores, from manual FTP deployments to Docker containers on AWS.",
-                "Reusable GitLab CI/CD pipelines (tests, image builds, deployment, and automated rollback) cut deployment from 45 to eight minutes.",
-                "CPU usage 35% lower after upgrading Magento applications from PHP 5.6 to PHP 7 and tuning OPcache."
+                "Developers needed a simpler way to run projects, so I created Vessel, a Bash CLI that handles Docker and Docker Compose for them and cut environment setup from 60 to five minutes",
+                "I moved Magento 1.9 and Magento 2 projects to the same Docker Compose setup and automated the repetitive configuration with Bash and Symfony",
+                "I helped take about 800 stores off manual FTP deployments and into Docker containers on AWS, running on EC2 and EKS",
+                "Deployments went from 45 to eight minutes once we had reusable GitLab CI/CD pipelines that installed with Composer, ran PHPUnit, built the Docker images, and rolled back on failure",
+                "I upgraded Magento 1.9 modules built on Zend and Varien from PHP 5.6 to PHP 7, and shared them through private Composer repositories kept in Bitbucket",
+                "Catalog pages were still slow, so I evolved the Redis and Varnish setup from my junior years with selective invalidation that respected personalized content: p95 latency dropped from 1.4 s to 280 ms",
+                "I took the REST and SOAP integrations I had worked on as a junior a step further: besides keeping their Cron jobs running, I improved the slow SQL queries in MySQL behind them",
+                "I built a headless Magento 2 storefront with Vue.js and GraphQL, fetching only the data each page needs"
             ],
             "skills": [
                 "PHP",
-                "Magento",
+                "Magento 1.9",
+                "Magento 2",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "MySQL",
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron",
+                "Docker",
+                "Docker Compose",
+                "AWS",
+                "EC2",
+                "EKS",
+                "Composer",
+                "GitLab CI/CD",
+                "Vue.js",
+                "GraphQL"
+            ],
+            "context": "A Magento and Magento 2 e-commerce agency with about 1,200 Magento projects and 800 stores in production. When I was a Backend Engineer there, we were leaving manual FTP deployments behind and moving to containers on AWS. Day to day, I:",
+            "stack": [
+                "PHP",
+                "Magento 2",
                 "Docker",
                 "AWS",
-                "GitLab CI/CD",
-                "Performance Optimization",
                 "Composer"
+            ],
+            "duties": [
+                "Helped move stores and development environments to Docker",
+                "Took care of the AWS environments, deployment pipelines, and Magento packages",
+                "Worked on store performance and integrations"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento 1.9",
+                "Magento 2",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "MySQL",
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron",
+                "Docker",
+                "Docker Compose",
+                "AWS",
+                "EC2",
+                "EKS",
+                "Composer",
+                "GitLab CI/CD",
+                "Vue.js",
+                "GraphQL"
             ]
         },
         {
@@ -574,18 +861,66 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "PHP extension development for Magento 1.9, from seasonal campaigns to payment gateways.",
-                "Built and maintained PHP extensions for Magento 1.9 across about 1,200 projects, including 800 production stores.",
-                "Preparing seasonal and Black Friday campaigns became 70% faster with price rule and cart extensions.",
-                "Built reusable payment gateway modules adopted by more than 100 stores, standardizing authorization, capture, refunds, and installments."
+                "Optimized catalog reindexing for campaigns by tuning queries over the Magento EAV model in MySQL and running operations in batches, so price and catalog changes reached the stores sooner",
+                "Processed more than 500,000 daily catalog, stock, price, and order updates in batches scheduled by Cron, integrating ERPs and marketplaces through REST and SOAP",
+                "Made Black Friday preparation 70% faster by extending Magento price and cart rules in PHP with scheduled price updates",
+                "Maintained and created payment modules for Mercado Pago, Pagar.me, and PayPal, standardizing authorization, capture, refunds, and installments",
+                "Cut shipping integration development time by 60% with reusable carrier modules for Correios, Melhor Envio, Jadlog, and TNT",
+                "Set up the first caching layer, with Redis for Magento cache and sessions and Varnish for full-page caching, easing the load on servers and database",
+                "Created reusable Magento 2 foundations with extension skeletons and PHPUnit tests, adopted in five new projects"
             ],
             "skills": [
                 "PHP",
-                "Magento",
+                "Magento 1.9",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "AJAX",
+                "jQuery",
                 "MySQL",
-                "Backend Development",
-                "Payment Gateway Integration",
-                "Object-Oriented Programming"
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron"
+            ],
+            "context": "Magento e-commerce agency with about 1,200 Magento projects that builds features shared across its project base, including 800 stores in production. I worked there as a Junior Developer. My main responsibilities included:",
+            "stack": [
+                "PHP",
+                "Magento 1.9",
+                "Zend",
+                "Symfony",
+                "Bash"
+            ],
+            "duties": [
+                "Implementing Magento modules in PHP with the Zend and Varien libraries",
+                "Creating automations in Bash and Symfony, versioned in Bitbucket",
+                "Configuring caching with Varnish and Redis",
+                "Maintaining SQL queries and scheduler-based queues",
+                "Maintaining and creating payment, shipping, and basic store feature modules"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento 1.9",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "AJAX",
+                "jQuery",
+                "MySQL",
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron"
             ]
         },
         {
@@ -601,10 +936,9 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Brazilian B2C e-commerce retailer of home goods, technology, and computing products, with an online store on the VTEX platform.",
-                "Produced more than 150 responsive email marketing templates, compatible with mobile devices and major email clients.",
-                "Built six commercial landing pages integrated with VTEX using HTML5, CSS3, Bootstrap, and jQuery.",
-                "JavaScript scripts and parameterized templates automated campaign creation and updates, reducing manual work."
+                "Delivered email campaigns that work on mobile and major email clients, totaling more than 150 templates in one year, by building reusable components in HTML5 and inline CSS",
+                "Created six landing pages for sales campaigns in one year, integrating HTML5, CSS3, Bootstrap, and jQuery with VTEX",
+                "Reduced manual work and sped up campaign publishing by automating creation and updates with JavaScript scripts and parameterized templates"
             ],
             "skills": [
                 "HTML5",
@@ -614,6 +948,27 @@
                 "Bootstrap",
                 "VTEX",
                 "AJAX",
+                "Git"
+            ],
+            "context": "Megamamute is a Brazilian online retailer selling home goods, appliances, technology, and computing products on the VTEX e-commerce platform. I worked there for one year as a Web Design Trainee. My main responsibilities included:",
+            "section": "earlier",
+            "stack": [
+                "JavaScript",
+                "HTML5",
+                "CSS3",
+                "jQuery",
+                "VTEX"
+            ],
+            "duties": [
+                "Maintaining VTEX storefront customizations in production",
+                "Developing dynamic components for storefronts, campaigns, and product pages",
+                "Creating email marketing templates and campaign landing pages"
+            ],
+            "technologies": [
+                "VTEX",
+                "HTML5 and CSS3",
+                "JavaScript (AJAX, JSON)",
+                "jQuery and Bootstrap",
                 "Git"
             ]
         },
@@ -630,21 +985,49 @@
                 "country": "Brazil"
             },
             "bullets": [
-                "Student-run content company of Faculdade Pitágoras in Londrina, with an editorial portal, newsletters, and podcasts.",
-                "Published the editorial portal on WordPress, with custom responsive themes in PHP, HTML5, CSS3, and Bootstrap 3.",
-                "Wrote WordPress plugins for editorial automation, newsletter integration, and content organization (hooks and custom post types)."
+                "I built the editorial portal on WordPress, with custom responsive themes in PHP and Bootstrap",
+                "The editorial team repeated the same tasks, so I wrote plugins in PHP and JavaScript to automate routines and newsletters",
+                "I kept the portal running, handling publishing, MySQL migrations, backups, and production fixes"
             ],
             "skills": [
                 "WordPress",
                 "PHP",
                 "MySQL",
                 "JavaScript",
-                "jQuery",
-                "Web Development"
+                "Bootstrap"
+            ],
+            "context": "A student-run content company of Faculdade Pitágoras, publishing an editorial portal, newsletters, and podcasts. As a Web Developer, I took care of the portal. Day to day, I:",
+            "section": "other",
+            "stack": [
+                "WordPress",
+                "PHP",
+                "MySQL",
+                "JavaScript"
+            ],
+            "duties": [
+                "Developed and published the portal",
+                "Kept the site and its database maintained"
+            ],
+            "technologies": [
+                "WordPress",
+                "PHP",
+                "MySQL",
+                "JavaScript",
+                "Bootstrap"
             ]
         }
     ],
     "skills": [
+        {
+            "category": "Languages",
+            "items": [
+                "PHP 5.x–8.x",
+                "Go",
+                "JavaScript",
+                "Java",
+                "SQL"
+            ]
+        },
         {
             "category": "Architecture and design",
             "items": [
@@ -659,53 +1042,16 @@
             ]
         },
         {
-            "category": "Agentic development (AI coding)",
+            "category": "Cloud and infrastructure",
             "items": [
-                "Spec-Driven Development",
-                "Context engineering",
-                "Coding agents (Claude Code, Codex, Cursor)",
-                "AGENTS.md and CLAUDE.md",
-                "Agent skills and hooks",
-                "Model Context Protocol (MCP)",
-                "Human-in-the-loop",
-                "Automated validation of agent output",
-                "Prompt engineering",
-                "GitHub Copilot",
-                "ChatGPT"
-            ]
-        },
-        {
-            "category": "Applied AI (LLMs and RAG)",
-            "items": [
-                "LLM integration via the AWS API",
-                "RAG (retrieval-augmented generation)",
-                "Tool use and function calling",
-                "Customer-service agents and bots",
-                "OCR and structured document extraction"
-            ]
-        },
-        {
-            "category": "Languages",
-            "items": [
-                "PHP 5.x–8.x",
-                "Go",
-                "JavaScript",
-                "Java",
-                "SQL"
-            ]
-        },
-        {
-            "category": "Frameworks and platforms",
-            "items": [
-                "Magento 1/2",
-                "Adobe Commerce",
-                "Laravel",
-                "Symfony",
-                "Hyperf",
-                "Swoole",
-                "Vue.js",
-                "WordPress",
-                "VTEX"
+                "AWS (Lambda, S3, SQS)",
+                "Huawei Cloud",
+                "Kubernetes",
+                "KEDA",
+                "Docker",
+                "Terraform",
+                "Helm",
+                "Argo CD and GitOps"
             ]
         },
         {
@@ -723,16 +1069,38 @@
             ]
         },
         {
-            "category": "Cloud and infrastructure",
+            "category": "Agentic development and applied AI",
             "items": [
-                "AWS (Lambda, S3, SQS)",
-                "Huawei Cloud",
-                "Kubernetes",
-                "KEDA",
-                "Docker",
-                "Terraform",
-                "Helm",
-                "Argo CD and GitOps"
+                "Spec-Driven Development",
+                "Context engineering",
+                "Coding agents (Claude Code, Codex, Cursor, Devin)",
+                "AGENTS.md and CLAUDE.md",
+                "Agent skills and hooks",
+                "Model Context Protocol (MCP)",
+                "Human-in-the-loop",
+                "Automated validation of agent output",
+                "Prompt engineering",
+                "GitHub Copilot",
+                "ChatGPT",
+                "LLM integration via the AWS API",
+                "RAG (retrieval-augmented generation)",
+                "Tool use and function calling",
+                "Customer-service agents and bots",
+                "OCR and structured document extraction"
+            ]
+        },
+        {
+            "category": "Frameworks and platforms",
+            "items": [
+                "Magento 1/2",
+                "Adobe Commerce",
+                "Laravel",
+                "Symfony",
+                "Hyperf",
+                "Swoole",
+                "Vue.js",
+                "WordPress",
+                "VTEX"
             ]
         },
         {
@@ -765,23 +1133,23 @@
     "projects": [
         {
             "name": "Proof of Erasure",
-            "description": "Born from my master's research at UEL (in progress). What does it mean to prove that data was deleted from a ledger designed to never forget? This is the question behind it. I explore encrypted off-chain data and versioning across Solana, Hyperledger, and Solidity, with Python for the experiments. Along the way I built Custodia, a prototype that distributes zero-knowledge proof execution through TypeScript orchestration and Rust components."
+            "description": "Master's research at UEL (in progress) on proving that data was deleted from an append-only ledger. Encrypted off-chain data and versioning on Solana, Hyperledger, and Solidity, with Python experiments; includes Custodia, a prototype distributing zero-knowledge proof execution (TypeScript, Rust)."
         },
         {
             "name": "DID Behavior Analyzer",
-            "description": "Built during my master's research at UEL. If a decentralized identity is meant to protect you, how hard is it to track anyway? To find out, I wrote a Python algorithm that generates and simulates many kinds of behavior over DIDs, then checks whether those patterns can be traced back to one identity. Synthetic data, modular pipelines, and Vue.js dashboards turn the simulations into something you can inspect."
+            "description": "Master's research tool testing whether behavior over decentralized identifiers can be traced to one identity. Wrote the Python algorithm that generates and simulates behaviors; synthetic data, Vue.js dashboards."
         },
         {
             "name": "Corsair",
-            "description": "Created during my years at BIS2BIS, working on Magento e-commerce. Every new Magento developer lost days to local setup. Inspired by Laravel Sail, I built Corsair in Bash: one command-line interface that brings up a complete Docker environment, so anyone can clone the project and start working without installing PHP, a web server, or a database."
+            "description": "Docker-based automation tool for Magento, built at BIS2BIS with PHP and Symfony as a more robust successor to Vessel. Automates new project creation, module installation from a private catalog, migrations, seeders, and other routines."
         },
         {
             "name": "MageSearch",
-            "description": "MySQL full-text search and relevance weighting based on EAV attributes for Magento stores."
+            "description": "MySQL full-text search with relevance weighting on EAV attributes for Magento stores."
         },
         {
             "name": "Magento Multitenancy",
-            "description": "Started as a proof of concept while I was Technical Lead at BIS2BIS, and later evolved as Software Architect. Running one Magento copy per store does not scale. I moved tenant isolation to Nginx: a single shared codebase serves many stores, and environment variables tell each request which tenant it belongs to. Each store keeps its own configuration, with no application duplication."
+            "description": "One shared Magento codebase serving many stores, with tenant isolation in Nginx. Started the proof of concept as Technical Lead and evolved it as Software Architect."
         }
     ],
     "education": [
