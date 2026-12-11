@@ -1,0 +1,353 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://macoaure.dev/schemas/resume.contract.json",
+    "title": "Resume data contract",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "title",
+        "description",
+        "name",
+        "headline",
+        "contact",
+        "companies",
+        "institutions",
+        "profile",
+        "experience",
+        "skills",
+        "projects",
+        "education",
+        "courses"
+    ],
+    "properties": {
+        "title": {
+            "type": "string"
+        },
+        "description": {
+            "type": "string"
+        },
+        "name": {
+            "type": "string"
+        },
+        "headline": {
+            "$ref": "#/$defs/stringList"
+        },
+        "contact": {
+            "$ref": "#/$defs/contact"
+        },
+        "companies": {
+            "type": "object",
+            "additionalProperties": {
+                "$ref": "#/$defs/company"
+            }
+        },
+        "institutions": {
+            "type": "object",
+            "additionalProperties": {
+                "$ref": "#/$defs/institution"
+            }
+        },
+        "profile": {
+            "$ref": "#/$defs/stringList"
+        },
+        "experience": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/experience"
+            }
+        },
+        "skills": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/skillGroup"
+            }
+        },
+        "projects": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/project"
+            }
+        },
+        "education": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/education"
+            }
+        },
+        "courses": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/course"
+            }
+        }
+    },
+    "$defs": {
+        "stringList": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "dateMonth": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "nullableDateMonth": {
+            "anyOf": [
+                {
+                    "$ref": "#/$defs/dateMonth"
+                },
+                {
+                    "type": "null"
+                }
+            ]
+        },
+        "contact": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "email",
+                "phone",
+                "github",
+                "linkedin",
+                "location"
+            ],
+            "properties": {
+                "location": { "type": "string" },
+                "email": {
+                    "type": "string",
+                    "format": "email"
+                },
+                "phone": {
+                    "type": "string"
+                },
+                "github": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "linkedin": {
+                    "type": "string",
+                    "format": "uri"
+                }
+            }
+        },
+        "company": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "url",
+                "description",
+                "characteristics"
+            ],
+            "properties": {
+                "url": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "description": {
+                    "type": "string"
+                },
+                "bullets": {
+                    "$ref": "#/$defs/stringList"
+                },
+                "characteristics": {
+                    "$ref": "#/$defs/stringList"
+                }
+            }
+        },
+        "institution": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "name",
+                "url",
+                "description",
+                "characteristics"
+            ],
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "url": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "description": {
+                    "type": "string"
+                },
+                "characteristics": {
+                    "$ref": "#/$defs/stringList"
+                }
+            }
+        },
+        "experience": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "title",
+                "company",
+                "url",
+                "start",
+                "end",
+                "location",
+                "context",
+                "bullets",
+                "skills"
+            ],
+            "properties": {
+                "context": { "type": "string" },
+                "duties": { "$ref": "#/$defs/stringList" },
+                "technologies": { "$ref": "#/$defs/stringList" },
+                "stack": { "$ref": "#/$defs/stringList" },
+                "section": { "enum": ["earlier", "other"] },
+                "title": {
+                    "type": "string"
+                },
+                "company": {
+                    "type": "string"
+                },
+                "url": {
+                    "anyOf": [
+                        { "type": "string", "format": "uri" },
+                        { "type": "null" }
+                    ]
+                },
+                "start": {
+                    "$ref": "#/$defs/dateMonth"
+                },
+                "end": {
+                    "$ref": "#/$defs/nullableDateMonth"
+                },
+                "type": {
+                    "type": "string",
+                    "enum": [
+                        "in site",
+                        "hybrid",
+                        "remote"
+                    ]
+                },
+                "location": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "city",
+                        "state",
+                        "country"
+                    ],
+                    "properties": {
+                        "city": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+                        "state": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+                        "country": { "type": "string" }
+                    }
+                },
+                "bullets": { "$ref": "#/$defs/stringList", "maxItems": 8 },
+                "skills": {
+                    "$ref": "#/$defs/stringList"
+                }
+            }
+        },
+        "skillGroup": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "category",
+                "items"
+            ],
+            "properties": {
+                "category": {
+                    "type": "string"
+                },
+                "items": {
+                    "$ref": "#/$defs/stringList"
+                }
+            }
+        },
+        "project": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "name",
+                "description"
+            ],
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "description": {
+                    "type": "string"
+                }
+            }
+        },
+        "education": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "degree",
+                "school",
+                "institution",
+                "start",
+                "end",
+                "status",
+                "description"
+            ],
+            "properties": {
+                "degree": {
+                    "type": "string"
+                },
+                "institution": {
+                    "type": "string"
+                },
+                "school": {
+                    "type": "string"
+                },
+                "start": {
+                    "$ref": "#/$defs/dateMonth"
+                },
+                "end": {
+                    "$ref": "#/$defs/dateMonth"
+                },
+                "status": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "bullets": {
+                    "$ref": "#/$defs/stringList"
+                },
+                "description": {
+                    "type": "string"
+                }
+            }
+        },
+        "course": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "name",
+                "date",
+                "institution",
+                "bullets"
+            ],
+            "properties": {
+                "pdf": { "type": "boolean" },
+                "name": {
+                    "type": "string"
+                },
+                "institution": {
+                    "type": "string"
+                },
+                "date": {
+                    "$ref": "#/$defs/nullableDateMonth"
+                },
+                "bullets": {
+                    "$ref": "#/$defs/stringList"
+                }
+            }
+        }
+    }
+}

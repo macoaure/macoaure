@@ -22,3 +22,9 @@ pnpm-debug.log*
 # Playwright output
 test-results/
 playwright-report/
+
+# generated resume output and drafts
+out/
+
+# raw profile dump, kept local
+src/data/input.json

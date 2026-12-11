@@ -1,0 +1,1278 @@
+{
+    "title": "Resume",
+    "description": "",
+    "name": "Marcos Aurelio Costa de Oliveira",
+    "headline": [
+        "Tech Lead | PHP - Go - AWS"
+    ],
+    "contact": {
+        "email": "macosaures@gmail.com",
+        "phone": "+55 43 99123-6680",
+        "github": "https://github.com/macoaure",
+        "linkedin": "https://www.linkedin.com/in/macoaure",
+        "location": "Londrina, Brazil (UTC−3) · Remote"
+    },
+    "companies": {
+        "BIS2BIS": {
+            "url": "https://bis2bis.com.br/",
+            "description": "Technology company specializing in custom commerce and e-commerce platforms for medium and large B2B, B2C, and D2C operations.",
+            "bullets": [
+                "Custom platforms for B2B, B2C, and D2C operations",
+                "Integrations with ERPs, CRMs, marketplaces, payment gateways, and shipping carriers",
+                "Checkout, logistics, dashboards, OMS, CMS, and marketing",
+                "Assisted migration preserving data, SEO, and product catalogs",
+                "Consultative support, performance, and scalability"
+            ],
+            "characteristics": [
+                "B2B and B2C online stores",
+                "Smart checkout and payments",
+                "Integrations with ERPs, CRMs, hubs, marketplaces, and shipping carriers",
+                "Multi-distribution-center operations and logistics",
+                "Dashboards, OMS, and CMS",
+                "Affiliate management and marketing tools",
+                "Customization without direct code changes",
+                "Assisted migration preserving data, SEO, and product catalogs",
+                "Consultative support with a focus on performance and scalability"
+            ]
+        },
+        "Belagrícola": {
+            "url": "https://www.belagricola.com.br/",
+            "description": "Agricultural input distributor and technology solutions provider supporting farmers with products, technical assistance, crop financing, and services across the agricultural supply chain.",
+            "bullets": [
+                "More than 8,500 farmers served across Paraná and São Paulo",
+                "21 retail locations and receiving and storage facilities",
+                "Distribution of seeds, crop protection products, and other agricultural inputs",
+                "Technical assistance, training, and crop production financing",
+                "Technology, data management, research, innovation, and agricultural sustainability"
+            ],
+            "characteristics": [
+                "Founded in 1985 in Paraná",
+                "Operations in Paraná and São Paulo",
+                "More than 8,500 farmers served",
+                "21 retail locations",
+                "Receiving, storage, and distribution facilities",
+                "Seeds, crop protection products, and other agricultural inputs",
+                "Technical assistance and training",
+                "Agricultural data management and technology solutions",
+                "Research, innovation, sustainability, and ESG principles",
+                "Technical events and platforms such as BelaSafra and Rota da Produtividade"
+            ]
+        },
+        "1Doc": {
+            "url": "https://1doc.com.br/",
+            "description": "Digital management platform replacing paper-based processes with integrated document, request tracking, communication, and customer service workflows for public institutions and businesses.",
+            "bullets": [
+                "Management of processes, documents, official submissions, memoranda, and permits",
+                "Workflows with defined stages, responsibilities, and deadline tracking",
+                "Legally valid bulk digital signatures",
+                "Customer service, ombudsman services, performance indicators, and transparency",
+                "Solutions for municipalities, city councils, sanitation utilities, public-sector pension systems (RPPS), public works, and businesses"
+            ],
+            "characteristics": [
+                "Process and document management",
+                "Official submissions, memoranda, permits, and service requests",
+                "Workflows with defined stages and responsibilities",
+                "Legally valid bulk digital signatures",
+                "Centralized service portal for citizen and customer requests",
+                "Ombudsman services, communication, and transparency",
+                "Performance indicators and management reports",
+                "Data integration within a single platform",
+                "Solutions for municipalities, city councils, sanitation utilities, public-sector pension systems (RPPS), public works, and businesses",
+                "More than 900 institutions served, according to the website"
+            ]
+        },
+        "Softplan": {
+            "url": "https://www.softplan.com.br/",
+            "description": "One of Brazil’s largest software companies and a pioneer in public-sector digital transformation, developing customized solutions to modernize processes and improve agility, transparency, and efficiency.",
+            "bullets": [
+                "Infrastructure and public works solutions",
+                "Digital and administrative process automation",
+                "Products for public defender offices, public prosecution offices, government attorney offices, and courts",
+                "Artificial intelligence solutions for the public sector",
+                "More than 900 customers and 1,500 professionals, according to the website"
+            ],
+            "characteristics": [
+                "35 years in the market",
+                "More than 1,500 specialized professionals",
+                "More than 900 customers in Brazil and abroad",
+                "Infrastructure and public works: inspections, maintenance, revenue, costs, and contracts",
+                "Digital and administrative processes: BPM, environmental licensing, co-financed projects, and 1Doc",
+                "Justice: solutions for public defender offices, public prosecution offices, government attorney offices, and courts",
+                "Artificial intelligence solutions",
+                "Focus on public-sector operations and complex operational challenges"
+            ]
+        },
+        "UniFil": {
+            "url": "https://unifil.br/",
+            "description": "University center in Londrina providing higher education, technical training, research, and community outreach through on-campus and distance learning programs aligned with technological and labor market developments.",
+            "bullets": [
+                "Established in 1972 and recognized as a university center since 2001",
+                "On-campus and distance-learning undergraduate programs, postgraduate programs, and technical courses",
+                "Academic infrastructure with laboratories and training facilities",
+                "Research, undergraduate research, community outreach, and publications",
+                "Community services and initiatives integrated with Grupo IFL"
+            ],
+            "characteristics": [
+                "Established in 1972 and recognized as a university center since 2001",
+                "On-campus and distance-learning undergraduate programs",
+                "Postgraduate programs, MBAs, specializations, and technology programs",
+                "Technical and vocational education",
+                "Institutional evaluation score of 5 for on-campus and distance learning, as reported by the institution",
+                "Infrastructure with laboratories and academic facilities",
+                "Research, undergraduate research, community outreach, and publications",
+                "Research ethics committees for human and animal research",
+                "Learning centers, virtual learning environment, and community services",
+                "Integration with Grupo IFL initiatives, including a school, veterinary hospital, and institute"
+            ]
+        },
+        "Megamamute": {
+            "url": "https://www.megamamute.com.br/",
+            "description": "Brazilian e-commerce retailer selling home goods, technology, computing products, 3D printing equipment, mobile phones, appliances, childcare products, and products for agriculture, industry, and commerce.",
+            "bullets": [
+                "Online store with customer accounts, wish lists, shopping cart, and checkout",
+                "Extensive product catalog organized by departments and subcategories",
+                "Home appliances, small appliances, computing products, smartphones, and accessories",
+                "3D printers, scanners, filaments, resins, and laser engraving equipment",
+                "Baby products, beauty, TV and video, air conditioning, and ventilation categories",
+                "Customer service, FAQs, exchanges, returns, and customer support"
+            ],
+            "characteristics": [
+                "B2C e-commerce",
+                "Diversified consumer goods and technology catalog",
+                "Online sales with promotions, discounts, and installment payments",
+                "Customer service via support channels and email",
+                "3D printing and digital fabrication product categories"
+            ]
+        },
+        "Guia do Explorador": {
+            "url": "https://www.guiadoexplorador.com.br/",
+            "description": "Brazilian student-run content company affiliated with Faculdade Pitágoras in Londrina, producing journalism, analysis, podcasts, newsletters, and storytelling connecting creativity, culture, business, and technology.",
+            "bullets": [
+                "Editorial content on creativity, culture, social media, business, technology, and Brazil",
+                "Daily and Sunday newsletters featuring curated content, analysis, and interviews",
+                "Text, audio, video, and branded content production"
+            ],
+            "characteristics": [
+                "Digital media and content production",
+                "Journalism, opinion, and market analysis",
+                "Podcasts and audio distribution",
+                "Newsletters and subscriber community",
+                "Branded content and storytelling for brands",
+                "Focus on creativity, culture, business, technology, and communications"
+            ]
+        }
+    },
+    "institutions": {
+        "UEL": {
+            "name": "Londrina State University",
+            "url": "https://www.uel.br/",
+            "description": "Public state university offering undergraduate and postgraduate programs, research, and community outreach. The Department of Computer Science offers a master’s degree in Computer Science and a postgraduate specialization in Software Engineering.",
+            "characteristics": [
+                "Public state institution in Paraná",
+                "Campus in Londrina",
+                "Master’s degree in Computer Science",
+                "Postgraduate specialization in Software Engineering",
+                "Research in computing, systems, and information technology",
+                "Education focused on research, teaching, and technological development"
+            ]
+        },
+        "SENAI": {
+            "name": "National Service for Industrial Training — SENAI Paraná",
+            "url": "https://www.senaipr.org.br/",
+            "description": "Industry-affiliated vocational education institution providing practical technical training aligned with industry needs.",
+            "characteristics": [
+                "Vocational and technological education",
+                "Dr. Celso Charuri campus in Londrina",
+                "On-campus and distance-learning technical courses",
+                "Systems Development training",
+                "Focus on employability, practical training, and industry partnerships",
+                "Technology, Industry 4.0, and solution development"
+            ]
+        },
+        "Faculdade Pitágoras": {
+            "name": "Faculdade Pitágoras",
+            "url": "https://www.pitagoras.com.br/",
+            "description": "Higher education institution offering on-campus, blended, and distance-learning programs in communications, business, technology, and engineering.",
+            "characteristics": [
+                "Undergraduate programs and professional training",
+                "On-campus and distance-learning programs",
+                "Bachelor’s degree in Advertising",
+                "Courses in digital marketing, planning, creative development, media, and brand management",
+                "Campuses and educational facilities across Brazil"
+            ]
+        },
+        "Udemy": {
+            "name": "Udemy",
+            "url": "https://www.udemy.com/",
+            "description": "Global online learning platform offering on-demand courses created by independent instructors, with content focused on professional development.",
+            "characteristics": [
+                "On-demand online courses",
+                "Technology, software development, cloud, data, and management content",
+                "Self-paced learning",
+                "Course completion certificates"
+            ]
+        },
+        "Alura": {
+            "name": "Alura",
+            "url": "https://www.alura.com.br/",
+            "description": "Brazilian online technology school offering learning paths and courses in software development, data, cloud, artificial intelligence, management, and career development.",
+            "characteristics": [
+                "Online technology courses and learning programs",
+                "Backend, frontend, data, cloud, and mobile development content",
+                "Learning paths and hands-on practice",
+                "Technology community",
+                "Training from introductory topics to technical leadership"
+            ]
+        },
+        "UniFil": {
+            "name": "UniFil - Centro Universitário Filadélfia",
+            "url": "https://unifil.br/",
+            "description": "University center in Londrina providing higher education, technical training, research, and community outreach through on-campus and distance learning programs aligned with technological and labor market developments.",
+            "characteristics": [
+                "Established in 1972 and recognized as a university center since 2001",
+                "On-campus and distance-learning undergraduate programs",
+                "Postgraduate programs, MBAs, specializations, and technology programs",
+                "Technical and vocational education",
+                "Institutional evaluation score of 5 for on-campus and distance learning, as reported by the institution",
+                "Infrastructure with laboratories and academic facilities",
+                "Research, undergraduate research, community outreach, and publications",
+                "Research ethics committees for human and animal research",
+                "Learning centers, virtual learning environment, and community services",
+                "Integration with Grupo IFL initiatives, including a school, veterinary hospital, and institute"
+            ]
+        }
+    },
+    "profile": [
+        "Tech Lead and Software Engineer with 8 years in e-commerce and public-sector software, working with PHP, Go, and AWS. Led the move of about 800 production online stores to another cloud provider and managed about 40 developers.",
+        "Grew from Junior Developer to Software Architect at the e-commerce agency BIS2BIS, then worked on agricultural credit at Farmbits and government technology at Softplan. Looking for Tech Lead and backend Software Engineer roles in distributed systems, cloud architecture, and platform engineering."
+    ],
+    "experience": [
+        {
+            "title": "Senior Backend Engineer",
+            "company": "Softplan",
+            "url": "https://1doc.com.br/",
+            "start": "2025-10",
+            "end": "2026-08",
+            "type": "remote",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Maintained legacy government communication and document systems, fixing production issues so the institutions that depend on them could keep working",
+                "Migrated the Official Gazette (Diário Oficial), where governments publish official acts, from legacy PHP to Laravel 12, owning it end to end, admin area included",
+                "Built a WhatsApp bulk messaging application, similar to email marketing, end to end, including its queues, serverless functions, and monitoring",
+                "Built an integration catalog for city governments' public services, using language models with retrieval-augmented generation (RAG)",
+                "Created a PHP library that parses, compiles, and merges files as streams",
+                "Built the publishing of very large PDFs compiled from information held in different public systems",
+                "Reworked document processing with retries and a queue that holds failures, so a failed document was not lost",
+                "Introduced Spec-Driven Development to about 10 engineers and QA staff: AI coding agents working from written specs, acceptance criteria, and automated validation, so AI entered delivery without losing control"
+            ],
+            "skills": [
+                "PHP",
+                "PHP Streams",
+                "Laravel 12",
+                "Filament",
+                "Livewire",
+                "Go",
+                "AWS",
+                "AWS Lambda",
+                "Amazon SQS",
+                "Amazon S3",
+                "CloudWatch",
+                "AWS Bedrock",
+                "LLM",
+                "RAG",
+                "Spec-Driven Development",
+                "Meta WhatsApp API",
+                "Codex",
+                "Claude Code",
+                "Cursor",
+                "Devin",
+                "Dead-letter queue"
+            ],
+            "context": "A public-sector software company behind 1Doc, a platform where municipalities and public institutions manage digital cases and documents. As a Senior Backend Engineer, split my time between keeping legacy PHP running and building new cloud services. Day to day:",
+            "stack": [
+                "PHP",
+                "Laravel 12",
+                "Go",
+                "AWS",
+                "RAG"
+            ],
+            "duties": [
+                "Maintained legacy government systems",
+                "Led end-to-end deliveries, from application to infrastructure",
+                "Built integrations with queues, serverless, and AI",
+                "Helped the teams adopt AI-assisted development with a clear method"
+            ],
+            "technologies": [
+                "PHP",
+                "PHP Streams",
+                "Laravel 12",
+                "Filament",
+                "Livewire",
+                "Go",
+                "AWS",
+                "AWS Lambda",
+                "Amazon SQS",
+                "Amazon S3",
+                "CloudWatch",
+                "AWS Bedrock",
+                "LLM",
+                "RAG",
+                "Spec-Driven Development",
+                "Meta WhatsApp API",
+                "Codex",
+                "Claude Code",
+                "Cursor",
+                "Devin",
+                "Dead-letter queue"
+            ]
+        },
+        {
+            "title": "University Professor",
+            "company": "UniFil",
+            "url": "https://unifil.br/",
+            "start": "2025-07",
+            "end": "2026-04",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Taught Java, object-oriented programming, and software design principles to 160 first-year students",
+                "Ran hands-on Docker and Git training for a class of 60 third-year students",
+                "Mentored and evaluated 20 students in their internships, using code review to discuss their work and software testing"
+            ],
+            "skills": [
+                "Java",
+                "SOLID",
+                "Design Patterns",
+                "Docker",
+                "Git",
+                "Code Review"
+            ],
+            "context": "A university center in Londrina with on-campus and distance-learning programs. As a Computer Science professor, taught from the first to the third year. Day to day:",
+            "section": "other",
+            "stack": [
+                "Java",
+                "SOLID",
+                "Docker",
+                "Git"
+            ],
+            "duties": [
+                "Prepared and taught classes and practical activities",
+                "Guided and evaluated internships"
+            ],
+            "technologies": [
+                "Java",
+                "SOLID",
+                "Design Patterns",
+                "Docker",
+                "Git",
+                "Code Review"
+            ]
+        },
+        {
+            "title": "Software Engineer",
+            "company": "Farmbits",
+            "url": null,
+            "start": "2024-04",
+            "end": "2025-08",
+            "type": "remote",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Migrated a legacy e-commerce system to a new Magento 2 platform end to end, doing all of it myself: code, layout, and infrastructure",
+                "Structured the new backend around business rules (Domain-Driven Design and hexagonal architecture), so they could be tested on their own",
+                "Redesigned the largely manual credit reconciliation with both banks, saving the state of each process and recovering it automatically",
+                "Scaled processing with incoming events when demand peaks piled up work, without increasing database capacity",
+                "Cut recovery time from 120 to under six minutes with monitoring, alerting, and automated recovery",
+                "Helped reach 99.9% availability by isolating external services and stopping their failures from spreading",
+                "Cut deployment time from 40 to 12 minutes with automated pipelines and gradual rollouts"
+            ],
+            "skills": [
+                "PHP 8",
+                "Magento 2",
+                "DDD",
+                "Kubernetes",
+                "KEDA",
+                "Prometheus",
+                "Grafana",
+                "Loki",
+                "Alertmanager",
+                "GitHub Actions",
+                "Argo CD",
+                "Circuit breakers",
+                "Distributed locks",
+                "State machines"
+            ],
+            "context": "A credit brokerage whose online store sells agricultural supplies to farmers, financed through the banks Santander and Itaú. As a Software Engineer, worked on the store and the credit flows. Day to day:",
+            "stack": [
+                "PHP 8",
+                "Magento 2",
+                "Kubernetes",
+                "DDD",
+                "Argo CD"
+            ],
+            "duties": [
+                "Owned the migration from the legacy store to Magento 2 end to end",
+                "Developed the store and its financing integrations",
+                "Looked after reliability, observability, and deployments"
+            ],
+            "technologies": [
+                "PHP 8",
+                "Magento 2",
+                "DDD",
+                "Kubernetes",
+                "KEDA",
+                "Prometheus",
+                "Grafana",
+                "Loki",
+                "Alertmanager",
+                "GitHub Actions",
+                "Argo CD",
+                "Circuit breakers",
+                "Distributed locks",
+                "State machines"
+            ]
+        },
+        {
+            "title": "Software Architect",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2022-03",
+            "end": "2024-04",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Led the architecture and execution of the migration of about 800 production stores from AWS to Huawei Cloud, without stopping the business",
+                "Helped set the roadmap, architecture standards, and modernization decisions for about 1,200 online-store projects, as second to the CTO",
+                "Defined how to separate payments, logistics, and marketplaces from the legacy platform, so four teams could deploy independently",
+                "Rebuilt PHP integrations that were hitting their limit, raising throughput from 110 to 280 requests per second and cutting 95th-percentile response time from 820 to 290 ms",
+                "Designed an event-driven integration layer for business management systems (ERPs), marketplaces, inventory, and payments, raising capacity from 1,200 to 3,500 events per minute",
+                "Turned a proof of concept where many stores share one platform (multi-tenant) into a production platform serving 300 stores",
+                "Cut store provisioning workflows from 75 to 12 minutes with internal command-line tools written in Go",
+                "Cut monthly cloud spend by 30% while keeping availability targets, by tuning resources and automatic scaling"
+            ],
+            "skills": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "Hyperf",
+                "Swoole",
+                "Go",
+                "Cobra",
+                "RabbitMQ",
+                "DDD",
+                "Kubernetes",
+                "Helm",
+                "Argo CD",
+                "Terraform",
+                "AWS",
+                "Huawei Cloud"
+            ],
+            "context": "An e-commerce agency with about 1,200 Magento online-store projects and 800 stores in production. As Software Architect, was second to the Chief Technology Officer (CTO) on the technical side: set direction together and carried it across the teams. Day to day:",
+            "stack": [
+                "Huawei Cloud",
+                "AWS",
+                "Kubernetes",
+                "Go",
+                "PHP"
+            ],
+            "duties": [
+                "Shared technology decisions and the technical roadmap with the CTO",
+                "Led the cloud migration from AWS to Huawei Cloud",
+                "Set architecture standards and led modernization across teams",
+                "Turned business priorities into technical plans and followed them into production"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "Hyperf",
+                "Swoole",
+                "Go",
+                "Cobra",
+                "RabbitMQ",
+                "DDD",
+                "Kubernetes",
+                "Helm",
+                "Argo CD",
+                "Terraform",
+                "AWS",
+                "Huawei Cloud"
+            ]
+        },
+        {
+            "title": "Development Team Manager",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2021-03",
+            "end": "2022-03",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Reorganized about 40 developers into commerce, integrations, platform, and support teams, each with clear ownership of its components",
+                "Took part in hiring and set up performance reviews and career plans, so people knew what was expected and where they could grow",
+                "Helped standardize development, staging, QA, and production environments with container images, so they behaved the same way across stores",
+                "Helped make automated quality checks mandatory on every code change, catching problems before release",
+                "Cut build and release pipelines across about 200 code repositories from 35 to nine minutes with parallel jobs and shared caches",
+                "Cut environment provisioning from four hours to 20 minutes with reusable infrastructure code",
+                "Cut the share of releases that caused failures from 18% to 5%, using delivery metrics to decide where to reduce rework",
+                "Expanded the earlier Kubernetes adoption to run more store workloads"
+            ],
+            "skills": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "AWS",
+                "EKS",
+                "Helm",
+                "Docker",
+                "Terraform",
+                "Ansible",
+                "GitLab CI/CD",
+                "SonarQube",
+                "PHPStan",
+                "PHPUnit",
+                "DORA metrics"
+            ],
+            "context": "An e-commerce agency with about 1,200 Magento online-store projects and 800 stores in production. As Development Team Manager, was responsible for about 40 developers, their deliveries, and the production environments. Day to day:",
+            "stack": [
+                "AWS",
+                "EKS",
+                "Terraform",
+                "Docker",
+                "GitLab CI/CD"
+            ],
+            "duties": [
+                "Looked after team structure, capacity planning, and delivery",
+                "Handled hiring, performance reviews, career plans, and feedback",
+                "Worked with the teams on platform, quality, and release practices"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "AWS",
+                "EKS",
+                "Helm",
+                "Docker",
+                "Terraform",
+                "Ansible",
+                "GitLab CI/CD",
+                "SonarQube",
+                "PHPStan",
+                "PHPUnit",
+                "DORA metrics"
+            ]
+        },
+        {
+            "title": "Technical Lead",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2020-11",
+            "end": "2021-03",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Helped take the backlog from 900 to 300 tickets, with about 800 requests arriving a month, by shaping how the team ran Scrum, from planning to retrospectives",
+                "Helped move project management to Jira, giving multiple teams one place to see priorities and follow the work",
+                "Helped restructure the team and define the technical roadmap, balancing client requests with the improvements the platform needed",
+                "Worked with multiple teams to migrate some projects to Magento 2 and to define new development approaches along the way",
+                "Improved store search with Elasticsearch, giving shoppers more relevant results and taking search load off the database",
+                "Co-built Corsair, an internal tool that automates creating projects, adding modules from a private catalog, and preparing databases, as a more robust successor to the earlier setup tool, Vessel",
+                "Organized internal modules in private package repositories and designed a proof of concept where many stores share one platform",
+                "Helped hire new developers, led their training with pair programming and workshops, and held 1:1s with regular feedback"
+            ],
+            "skills": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "Elasticsearch",
+                "Symfony",
+                "Composer",
+                "Docker",
+                "Docker Compose",
+                "Nginx",
+                "Scrum",
+                "Jira",
+                "Symfony Console"
+            ],
+            "context": "An e-commerce agency with about 1,200 Magento online-store projects and 800 stores in production. As a hands-on Technical Lead, stayed in the code while leading the Magento team of 20 developers. Day to day:",
+            "stack": [
+                "PHP",
+                "Magento 2",
+                "Elasticsearch",
+                "Docker",
+                "Scrum"
+            ],
+            "duties": [
+                "Coded and reviewed alongside the team",
+                "Helped change how projects were managed and define new development approaches across multiple teams",
+                "Took part in hiring, training, 1:1s, and feedback",
+                "Helped define the technical roadmap"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento",
+                "Magento 2",
+                "Elasticsearch",
+                "Symfony",
+                "Composer",
+                "Docker",
+                "Docker Compose",
+                "Nginx",
+                "Scrum",
+                "Jira",
+                "Symfony Console"
+            ]
+        },
+        {
+            "title": "Backend Engineer",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2019-11",
+            "end": "2020-11",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Created Vessel, an internal command-line tool that handles containers for developers, cutting environment setup from 60 to five minutes",
+                "Moved old and new store projects to the same container setup and automated the repetitive configuration",
+                "Helped take about 800 stores off manual file-upload deployments and into containers on AWS",
+                "Cut deployments from 45 to eight minutes with reusable pipelines that test, build, and roll back on failure",
+                "Upgraded legacy store modules from PHP 5.6 to PHP 7 and shared them through private package repositories",
+                "Cut catalog page response time (95th percentile) from 1.4 s to 280 ms by refreshing cached content selectively, while keeping personalized content correct",
+                "Improved the slow database queries behind the system integrations I had worked on as a junior, besides keeping their scheduled jobs running",
+                "Built a storefront separated from the store backend (headless) with Vue.js, fetching only the data each page needs"
+            ],
+            "skills": [
+                "PHP",
+                "Magento 1.9",
+                "Magento 2",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "MySQL",
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron",
+                "Docker",
+                "Docker Compose",
+                "AWS",
+                "EC2",
+                "EKS",
+                "Composer",
+                "GitLab CI/CD",
+                "Vue.js",
+                "GraphQL",
+                "FTP"
+            ],
+            "context": "An e-commerce agency with about 1,200 Magento online-store projects and 800 stores in production. As a Backend Engineer, worked while the company moved from manual file-upload (FTP) deployments to containers in the cloud. Day to day:",
+            "stack": [
+                "PHP",
+                "Magento 2",
+                "Docker",
+                "AWS",
+                "Composer"
+            ],
+            "duties": [
+                "Helped move stores and development environments to Docker",
+                "Took care of the AWS environments, deployment pipelines, and Magento packages",
+                "Worked on store performance and integrations"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento 1.9",
+                "Magento 2",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "MySQL",
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron",
+                "Docker",
+                "Docker Compose",
+                "AWS",
+                "EC2",
+                "EKS",
+                "Composer",
+                "GitLab CI/CD",
+                "Vue.js",
+                "GraphQL",
+                "FTP"
+            ]
+        },
+        {
+            "title": "Junior Developer",
+            "company": "BIS2BIS",
+            "url": "https://bis2bis.com.br/",
+            "start": "2018-09",
+            "end": "2019-11",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Sent price and catalog changes to stores sooner by tuning database queries and running campaign updates in batches",
+                "Processed more than 500,000 daily catalog, stock, price, and order updates in scheduled batches, connecting business management systems and marketplaces",
+                "Made Black Friday preparation 70% faster with scheduled price updates added to the price and cart rules",
+                "Maintained and created payment modules for three payment providers, standardizing authorization, capture, refunds, and installments",
+                "Cut shipping integration development time by 60% with reusable modules for four carriers",
+                "Set up the first caching layer, easing the load on servers and database",
+                "Created reusable module templates with automated tests, adopted in five new projects"
+            ],
+            "skills": [
+                "PHP",
+                "Magento 1.9",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "AJAX",
+                "jQuery",
+                "MySQL",
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron",
+                "Mercado Pago",
+                "Pagar.me",
+                "PayPal",
+                "Correios",
+                "Melhor Envio",
+                "Jadlog",
+                "TNT"
+            ],
+            "context": "An e-commerce agency with about 1,200 Magento online-store projects, including 800 stores in production, building features shared across its project base. As a Junior Developer, main responsibilities included:",
+            "stack": [
+                "PHP",
+                "Magento 1.9",
+                "Zend",
+                "Symfony",
+                "Bash"
+            ],
+            "duties": [
+                "Implementing Magento modules in PHP with the Zend and Varien libraries",
+                "Creating automations in Bash and Symfony, versioned in Bitbucket",
+                "Configuring caching with Varnish and Redis",
+                "Maintaining SQL queries and scheduler-based queues",
+                "Maintaining and creating payment, shipping, and basic store feature modules"
+            ],
+            "technologies": [
+                "PHP",
+                "Magento 1.9",
+                "Zend",
+                "Varien",
+                "Symfony",
+                "PHPUnit",
+                "REST",
+                "SOAP",
+                "Bash",
+                "Bitbucket",
+                "AJAX",
+                "jQuery",
+                "MySQL",
+                "SQL",
+                "Redis",
+                "Varnish",
+                "Cron",
+                "Mercado Pago",
+                "Pagar.me",
+                "PayPal",
+                "Correios",
+                "Melhor Envio",
+                "Jadlog",
+                "TNT"
+            ]
+        },
+        {
+            "title": "Web Design Trainee",
+            "company": "Megamamute",
+            "url": "https://www.megamamute.com.br/",
+            "start": "2015-08",
+            "end": "2016-08",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Delivered more than 150 email campaign templates in one year that work on mobile and major email clients, using reusable components",
+                "Created six landing pages for sales campaigns in one year, integrated with the e-commerce platform",
+                "Reduced manual work and sped up campaign publishing by automating their creation and updates with parameterized templates"
+            ],
+            "skills": [
+                "HTML5",
+                "CSS3",
+                "JavaScript",
+                "jQuery",
+                "Bootstrap",
+                "VTEX",
+                "AJAX",
+                "Git"
+            ],
+            "context": "A Brazilian online retailer selling home goods, appliances, and technology products. Worked there for one year as a Web Design Trainee. Main responsibilities included:",
+            "section": "earlier",
+            "stack": [
+                "JavaScript",
+                "HTML5",
+                "CSS3",
+                "jQuery",
+                "VTEX"
+            ],
+            "duties": [
+                "Maintaining VTEX storefront customizations in production",
+                "Developing dynamic components for storefronts, campaigns, and product pages",
+                "Creating email marketing templates and campaign landing pages"
+            ],
+            "technologies": [
+                "VTEX",
+                "HTML5 and CSS3",
+                "JavaScript (AJAX, JSON)",
+                "jQuery and Bootstrap",
+                "Git"
+            ]
+        },
+        {
+            "title": "Web Developer",
+            "company": "Guia do Explorador",
+            "url": "https://www.guiadoexplorador.com.br/",
+            "start": "2014-06",
+            "end": "2015-08",
+            "type": "in site",
+            "location": {
+                "city": "Londrina",
+                "state": "Paraná",
+                "country": "Brazil"
+            },
+            "bullets": [
+                "Built the editorial portal on WordPress, with custom themes that adapt to any screen",
+                "Wrote plugins that automate newsletters and other tasks the editorial team repeated",
+                "Kept the portal running, handling publishing, database migrations, backups, and production fixes"
+            ],
+            "skills": [
+                "WordPress",
+                "PHP",
+                "MySQL",
+                "JavaScript",
+                "Bootstrap"
+            ],
+            "context": "A student-run content company of Faculdade Pitágoras, publishing an editorial portal, newsletters, and podcasts. As a Web Developer, took care of the portal. Day to day:",
+            "section": "other",
+            "stack": [
+                "WordPress",
+                "PHP",
+                "MySQL",
+                "JavaScript"
+            ],
+            "duties": [
+                "Developed and published the portal",
+                "Kept the site and its database maintained"
+            ],
+            "technologies": [
+                "WordPress",
+                "PHP",
+                "MySQL",
+                "JavaScript",
+                "Bootstrap"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "category": "Languages and frameworks",
+            "items": [
+                "PHP 5.x–8.x",
+                "Go",
+                "JavaScript",
+                "Java",
+                "SQL",
+                "Magento 1/2",
+                "Adobe Commerce",
+                "Laravel",
+                "Symfony",
+                "Hyperf",
+                "Swoole",
+                "Vue.js",
+                "WordPress",
+                "VTEX"
+            ]
+        },
+        {
+            "category": "Cloud, delivery and observability",
+            "items": [
+                "AWS (Lambda, S3, SQS)",
+                "Huawei Cloud",
+                "Kubernetes",
+                "KEDA",
+                "Docker",
+                "Terraform",
+                "Helm",
+                "Argo CD and GitOps",
+                "GitLab CI/CD",
+                "GitHub Actions",
+                "SonarQube",
+                "PHPStan",
+                "PHPUnit",
+                "Prometheus",
+                "Grafana",
+                "Loki",
+                "Alertmanager",
+                "Amazon CloudWatch"
+            ]
+        },
+        {
+            "category": "Architecture and data",
+            "items": [
+                "Domain-Driven Design",
+                "Hexagonal Architecture",
+                "Strangler Fig",
+                "Microservices",
+                "Event-Driven Architecture",
+                "Multi-Tenancy",
+                "REST and GraphQL APIs",
+                "SOLID",
+                "MySQL",
+                "PostgreSQL",
+                "Redis",
+                "RabbitMQ",
+                "Amazon SQS",
+                "Transactional Outbox",
+                "Idempotency",
+                "Dead-Letter Queues",
+                "Mass messaging (WhatsApp API)"
+            ]
+        },
+        {
+            "category": "Applied AI and leadership",
+            "items": [
+                "Spec-Driven Development",
+                "Context engineering",
+                "Coding agents (Claude Code, Codex, Cursor, Devin)",
+                "AGENTS.md and CLAUDE.md",
+                "Agent skills and hooks",
+                "Model Context Protocol (MCP)",
+                "Human-in-the-loop",
+                "Automated validation of agent output",
+                "Prompt engineering",
+                "GitHub Copilot",
+                "ChatGPT",
+                "LLM integration via the AWS API",
+                "RAG (retrieval-augmented generation)",
+                "Tool use and function calling",
+                "Customer-service agents and bots",
+                "OCR and structured document extraction",
+                "Engineering team management",
+                "Mentoring",
+                "Incident management",
+                "Root cause analysis",
+                "Scrum",
+                "Jira"
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "Proof of Erasure",
+            "description": "Master's research at Londrina State University (in progress) on proving that data was deleted from a ledger that only allows additions, as blockchains do. Includes Custodia, a prototype that distributes the execution of zero-knowledge proofs. Tech stack: Solana, Hyperledger, Solidity, Python, TypeScript, Rust."
+        },
+        {
+            "name": "DID Behavior Analyzer",
+            "description": "Master's research tool that tests whether behavior across decentralized identifiers can be traced to one identity. Wrote the algorithm that generates and simulates behaviors over synthetic data, with dashboards. Tech stack: Python, Vue.js."
+        },
+        {
+            "name": "Corsair",
+            "description": "Internal automation tool of the e-commerce agency BIS2BIS that creates projects, installs modules from a private catalog, and prepares databases; a more robust successor to Vessel. Tech stack: PHP, Symfony, Docker, Magento."
+        },
+        {
+            "name": "MageSearch",
+            "description": "Search for online stores that ranks results by the relevance of each product attribute. Tech stack: MySQL full-text search, Magento."
+        },
+        {
+            "name": "Magento Multitenancy",
+            "description": "One shared codebase serving many online stores while keeping each store isolated. Started the proof of concept as Technical Lead and evolved it as Software Architect. Tech stack: Magento, Nginx."
+        }
+    ],
+    "education": [
+        {
+            "degree": "Master’s Degree in Computer Science",
+            "school": "Londrina State University",
+            "institution": "UEL",
+            "start": "2025-01",
+            "end": "2026-12",
+            "status": "In Progress",
+            "bullets": [],
+            "description": "Research on privacy, verifiable erasure, cryptography, and the limits of proving data recovery in decentralized systems."
+        },
+        {
+            "degree": "Postgraduate Specialization in Software Engineering",
+            "school": "Londrina State University",
+            "institution": "UEL",
+            "start": "2023-01",
+            "end": "2024-12",
+            "status": null,
+            "bullets": [],
+            "description": "Software architecture, distributed systems, component modeling, design patterns, CI/CD, DevOps, testing, requirements engineering, and technical leadership."
+        },
+        {
+            "degree": "Bachelor's Degree in Software Engineering",
+            "school": "UniFil - Centro Universitário Filadélfia",
+            "institution": "UniFil",
+            "start": "2021-01",
+            "end": "2022-06",
+            "status": null,
+            "bullets": [],
+            "description": "Java, PHP, Spring Boot, MVC architecture, REST APIs, database modeling, automated testing, Git, and agile methodologies."
+        },
+        {
+            "degree": "Technical Diploma in Computing",
+            "school": "SENAI",
+            "institution": "SENAI",
+            "start": "2018-01",
+            "end": "2019-12",
+            "status": null,
+            "bullets": [],
+            "description": "Java, PHP, MySQL, web development, systems analysis, Arduino, C/C++, C#/.NET, sensors, and IoT."
+        },
+        {
+            "degree": "Bachelor's Degree in Advertising",
+            "school": "Faculdade Pitágoras",
+            "institution": "Faculdade Pitágoras",
+            "start": "2014-01",
+            "end": "2017-12",
+            "status": null,
+            "bullets": [],
+            "description": "Consumer behavior, digital marketing, UX, branding, campaign planning, conversion analysis, and digital content."
+        }
+    ],
+    "courses": [
+        {
+            "name": "Artificial Intelligence with PHP-ML — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Certified Kubernetes Application Developer (CKAD) Exam Preparation — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": [],
+            "pdf": true
+        },
+        {
+            "name": "Software Architecture & Technology of Large-Scale Systems — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": [],
+            "pdf": true
+        },
+        {
+            "name": "Microservices Software Architecture: Patterns and Techniques — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": [],
+            "pdf": true
+        },
+        {
+            "name": "Backend Master Class: Golang + Postgres + Kubernetes + gRPC — Udemy",
+            "date": "2025-12",
+            "institution": "Udemy",
+            "bullets": [],
+            "pdf": true
+        },
+        {
+            "name": "Rust — Udemy",
+            "date": "2025-12",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Jira Software — Udemy",
+            "date": "2023-08",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Magento 2 Module Development — Udemy",
+            "date": "2025-12",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Go (Golang): Exploring Google’s Programming Language — Udemy",
+            "date": "2024-02",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Blockchain Programming — Udemy",
+            "date": "2024-02",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Go and Gin: Building REST APIs with Ease — Alura",
+            "date": "2024-02",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "Mastering Databases with MySQL — Udemy",
+            "date": "2024-02",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Docker: An Essential Tool for Developers — Udemy",
+            "date": "2022-11",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Unit Testing and TDD with PHP and PHPUnit — Udemy",
+            "date": "2023-06",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "PHP 8: Complete Web Development Course — Udemy",
+            "date": "2023-06",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "SOLID: The Five Principles of Good Object-Oriented Programming — Udemy",
+            "date": "2022-05",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "GitLab CI: Pipelines, Continuous Delivery, and Deployment — Udemy",
+            "date": "2022-05",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "SOLID with PHP — Alura",
+            "date": "2022-07",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "PHP and Clean Architecture — Alura",
+            "date": "2022-03",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "Microservices: Design Patterns — Alura",
+            "date": "2021-11",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "Scrum Master — Udemy",
+            "date": "2024-02",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "Artificial Intelligence, Machine Learning and Deep Learning — Udemy",
+            "date": "2026-04",
+            "institution": "Udemy",
+            "bullets": []
+        },
+        {
+            "name": "PHP Parallel — Alura",
+            "date": "2022-06",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "GitLab CI and Docker — Alura",
+            "date": "2021-11",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "PHP Composer — Alura",
+            "date": "2022-06",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "Object-Oriented Programming with PHP — Alura",
+            "date": "2023-10",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "Requirements Engineering — Alura",
+            "date": "2023-06",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "HTTP — Alura",
+            "date": "2023-11",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "Git and GitHub — Alura",
+            "date": "2022-07",
+            "institution": "Alura",
+            "bullets": []
+        },
+        {
+            "name": "Object Calisthenics — Alura",
+            "date": "2022-07",
+            "institution": "Alura",
+            "bullets": []
+        }
+    ]
+}
