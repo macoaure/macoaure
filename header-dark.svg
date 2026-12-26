@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 440" width="1600" height="440" role="img" aria-label="Marcos Aurelio, profile index 01, backend systems">
-<defs><linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0f3f8"/><stop offset="0.65" stop-color="#b9bcf5"/><stop offset="1" stop-color="#7d7fe0"/></linearGradient></defs>
+<defs><linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6edf3"/><stop offset="0.65" stop-color="#e6edf3"/><stop offset="1" stop-color="#e6edf3"/></linearGradient></defs>
 <line x1="28" y1="28" x2="1572" y2="28" stroke="#6e7681" stroke-width="1"/>
 <line x1="28" y1="416" x2="1572" y2="416" stroke="#6e7681" stroke-width="1"/>
 <path transform="translate(48.00 52.00) scale(0.01600 -0.01600)" d="M80 0V714H317Q440 714 500.0 656.5Q560 599 560 492Q560 421 534.5 367.5Q509 314 453.5 284.0Q398 254 308 254H220V0ZM293 377Q355 377 385.5 405.5Q416 434 416 486Q416 539 391.0 565.0Q366 591 312 591H220V377Z" fill="#e6edf3"/>
