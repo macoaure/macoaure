@@ -1,9 +1,7 @@
 [🇺🇸 English](README.md)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-light.svg">
-</picture>
+![Marcos Aurelio, profile index 01, backend systems](header-light.svg#gh-light-mode-only)
+![Marcos Aurelio, profile index 01, backend systems](header-dark.svg#gh-dark-mode-only)
 
 ```text
 ID      MA-ENG-204
