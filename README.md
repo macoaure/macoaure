@@ -1,51 +1,51 @@
 [🇧🇷 Português](README.pt-BR.md)
 
 <picture>
-  <source media="(max-width: 700px)" srcset="panel-identity-mobile.svg">
-  <img alt="Profile index 01" src="panel-identity-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="panel-identity-mobile-v2.svg">
+  <img alt="Profile index 01" src="panel-identity-v3.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="panel-name-mobile.svg">
-  <img alt="Marcos Aurelio" src="panel-name-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="panel-name-mobile-v2.svg">
+  <img alt="Marcos Aurelio" src="panel-name-v3.svg" width="100%">
 </picture>
 
 10+ years building and leading backend and platform teams, with deep experience in Magento-based e-commerce. I work mostly with PHP and Go on AWS, with Kubernetes and Terraform.
 
 <picture>
-  <source media="(max-width: 700px)" srcset="panel-spec-mobile.svg">
-  <img alt="02 Build spec and runtime" src="panel-spec-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="panel-spec-mobile-v2.svg">
+  <img alt="02 Build spec and runtime" src="panel-spec-v3.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="panel-modules-mobile.svg">
-  <img alt="Module index" src="panel-modules-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="panel-modules-mobile-v2.svg">
+  <img alt="Module index" src="panel-modules-v3.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="section-03-stack-mobile.svg">
-  <img alt="03 STACK" src="section-03-stack-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="section-03-stack-mobile-v2.svg">
+  <img alt="03 STACK" src="section-03-stack-v3.svg" width="100%">
 </picture>
 
 PHP · Go · AWS · Kubernetes · Terraform · Docker · Magento · Laravel · MySQL · PostgreSQL · Redis · RabbitMQ · SQS · Swoole · Linux · GitHub Actions
 
 <picture>
-  <source media="(max-width: 700px)" srcset="section-04-research-mobile.svg">
-  <img alt="04 RESEARCH" src="section-04-research-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="section-04-research-mobile-v2.svg">
+  <img alt="04 RESEARCH" src="section-04-research-v3.svg" width="100%">
 </picture>
 
 Master's student in Computer Science at Universidade Estadual de Londrina. Custodia: data sharing where the owner keeps grant control and revocation, with blockchain evidence and LGPD/GDPR erasure by design.
 
 <picture>
-  <source media="(max-width: 700px)" srcset="section-05-status-mobile.svg">
-  <img alt="05 STATUS" src="section-05-status-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="section-05-status-mobile-v2.svg">
+  <img alt="05 STATUS" src="section-05-status-v3.svg" width="100%">
 </picture>
 
 Open to Tech Lead, Engineering Manager and Senior Backend Engineer roles. Remote in Brazil or international, on-site or hybrid in Londrina. CLT or PJ, available to start immediately. Also available for contract work in custom software, web development, IT consulting, cloud management and program management.
 
 <picture>
-  <source media="(max-width: 700px)" srcset="section-06-contact-mobile.svg">
-  <img alt="06 CONTACT" src="section-06-contact-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="section-06-contact-mobile-v2.svg">
+  <img alt="06 CONTACT" src="section-06-contact-v3.svg" width="100%">
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/macoaure/) · [Blog and resume](https://macoaure.github.io/) · [GitHub](https://github.com/macoaure)
@@ -66,6 +66,6 @@ MODULE INDEX: A01 API GATEWAY PHP/GO · A02 JOB SCHEDULER QUEUES · A03 DATA PRO
 </details>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="footer-mobile.svg">
-  <img alt="End of profile index 01" src="footer-v2.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="footer-mobile-v2.svg">
+  <img alt="End of profile index 01" src="footer-v3.svg" width="100%">
 </picture>
