@@ -1,6 +1,6 @@
 [🇧🇷 Português](README.pt-BR.md)
 
-![Marcos Aurelio, profile index 01, backend systems](header.png)
+![Marcos Aurelio, profile index 01, backend systems](header.svg)
 
 ```text
 ID      MA-ENG-204
