@@ -1,6 +1,9 @@
 [🇺🇸 English](README.md)
 
-![Marcos Aurelio, profile index 01, backend systems](header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-light.svg">
+</picture>
 
 ```text
 ID      MA-ENG-204
