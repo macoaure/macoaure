@@ -1,12 +1,14 @@
 [🇧🇷 Português](README.pt-BR.md)
 
-<picture>
-  <source media="(max-width: 700px)" srcset="header-compact-v3.svg">
-  <source media="(max-width: 1100px)" srcset="header-medium.svg">
-  <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-wide.svg" width="100%">
-</picture>
+![Profile index 01](panel-identity.svg)
+
+![Marcos Aurelio](panel-name.svg)
 
 10+ years building and leading backend and platform teams, with deep experience in Magento-based e-commerce. I work mostly with PHP and Go on AWS, with Kubernetes and Terraform.
+
+![02 Build spec and runtime](panel-spec.svg)
+
+![Module index](panel-modules.svg)
 
 ![03 STACK](section-03-stack.svg)
 
