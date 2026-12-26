@@ -1,7 +1,11 @@
 [🇧🇷 Português](README.pt-BR.md)
 
-![Marcos Aurelio, profile index 01, backend systems](header-light-v2.svg#gh-light-mode-only)
-![Marcos Aurelio, profile index 01, backend systems](header-dark-v2.svg#gh-dark-mode-only)
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="header-dark-compact.svg">
+  <source media="(max-width: 700px)" srcset="header-light-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark-v3.svg">
+  <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-light-v3.svg" width="100%">
+</picture>
 
 ```text
 ID      MA-ENG-204
