@@ -6,31 +6,7 @@
   <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-wide.svg" width="100%">
 </picture>
 
-```text
-ID      MA-ENG-204
-CLASSE  BACKEND SYSTEMS
-CARGO   TECH LEAD · ENGINEERING MANAGER · SENIOR BACKEND ENGINEER
-BASE    LONDRINA, BRASIL · UTC-03
-MODO    REMOTO, BRASIL OU INTERNACIONAL
-STATUS  ABERTO A TRABALHO
-```
-
 Mais de 10 anos construindo e liderando times de backend e plataforma, com experiência profunda em e-commerce baseado em Magento. Trabalho principalmente com PHP e Go na AWS, com Kubernetes e Terraform.
-
-| MOD | DESCRIÇÃO | STACK | STATUS |
-|---|---|---|---|
-| A01 | API gateway e integrações | PHP · Go | OK |
-| A02 | Filas e agendamento de jobs | SQS · RabbitMQ | OK |
-| A03 | Processamento de dados e automação com OCR | PHP · Swoole | OK |
-| A04 | Observabilidade, confiabilidade e custo | AWS · Kubernetes | OK |
-
-```text
-RUNTIME
-AUTOMAÇÃO OCR    -90% DE DIGITAÇÃO MANUAL
-MEMÓRIA          -50% EM SERVIÇOS CRÍTICOS PHP/SWOOLE
-CPU              -30% EM SERVIÇOS CRÍTICOS PHP/SWOOLE
-EXPERIÊNCIA      10+ ANOS
-```
 
 **Stack** — PHP · Go · AWS · Kubernetes · Terraform · Docker · Magento · Laravel · MySQL · PostgreSQL · Redis · RabbitMQ · SQS · Swoole · Linux · GitHub Actions
 
