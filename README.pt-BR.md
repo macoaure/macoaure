@@ -1,7 +1,8 @@
 [🇺🇸 English](README.md)
 
 <picture>
-  <source media="(max-width: 700px)" srcset="header-compact.svg">
+  <source media="(max-width: 700px)" srcset="header-compact-v2.svg">
+  <source media="(max-width: 1100px)" srcset="header-medium.svg">
   <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-wide.svg" width="100%">
 </picture>
 
