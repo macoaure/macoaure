@@ -1,10 +1,8 @@
 [🇺🇸 English](README.md)
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="header-dark-compact.svg">
-  <source media="(max-width: 700px)" srcset="header-light-compact.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark-v3.svg">
-  <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-light-v3.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="header-compact.svg">
+  <img alt="Marcos Aurelio, profile index 01, backend systems" src="header-wide.svg" width="100%">
 </picture>
 
 ```text
