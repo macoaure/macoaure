@@ -6,8 +6,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="panel-name-mobile-v2.svg">
-  <img alt="Marcos Aurelio" src="panel-name-v3.svg" width="100%">
+  <source media="(max-width: 700px)" srcset="panel-name-mobile-v3.svg">
+  <img alt="Marcos Aurelio" src="panel-name-v4.svg" width="100%">
 </picture>
 
 10+ years building and leading backend and platform teams, with deep experience in Magento-based e-commerce. I work mostly with PHP and Go on AWS, with Kubernetes and Terraform.
