@@ -27,7 +27,14 @@ Mais de 10 anos construindo e liderando times de backend e plataforma, com exper
   <img alt="03 STACK" src="section-03-stack-v3.svg" width="100%">
 </picture>
 
-PHP · Go · AWS · Kubernetes · Terraform · Docker · Magento · Laravel · MySQL · PostgreSQL · Redis · RabbitMQ · SQS · Swoole · Linux · GitHub Actions
+```text
+CORE       PHP · GO
+CLOUD      AWS · KUBERNETES · TERRAFORM · DOCKER
+DATA       MYSQL · POSTGRESQL · REDIS
+MESSAGING  RABBITMQ · SQS
+COMMERCE   MAGENTO · LARAVEL · SWOOLE
+PLATFORM   LINUX · GITHUB ACTIONS · OBSERVABILITY
+```
 
 <picture>
   <source media="(max-width: 700px)" srcset="section-04-pesquisa-mobile-v2.svg">
