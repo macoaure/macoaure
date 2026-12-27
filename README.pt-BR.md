@@ -12,12 +12,9 @@
 
 Mais de 10 anos construindo e liderando times de backend e plataforma, com experiência profunda em e-commerce baseado em Magento. Trabalho principalmente com PHP e Go na AWS, com Kubernetes e Terraform.
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="panel-spec-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="panel-spec-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="panel-spec-dark.svg">
-  <img alt="02 Build spec and runtime: PHP, Go, AWS, Kubernetes, Terraform, e-commerce, OCR -90%, memory -50%, CPU -30%, 10+ years" src="panel-spec-light.svg" width="100%">
-</picture>
+**02 BUILD SPEC** · CORE PHP / GO · CLOUD AWS / K8S · INFRA TERRAFORM · DOMAIN E-COMMERCE
+
+**RUNTIME** · OCR -90% MANUAL DATA ENTRY · MEM -50% CRITICAL SERVICES · CPU -30% CRITICAL SERVICES · EXP 10+ YEARS
 
 | MOD | DESCRIPTION | STACK | STATUS |
 |---|---|---|---|
