@@ -23,10 +23,10 @@ Tech Lead, Engineering Manager and Senior Backend Engineer with 10+ years buildi
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="panel-tech-dark-mobile-v2.svg">
-  <source media="(max-width: 700px)" srcset="panel-tech-light-mobile-v2.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="panel-tech-dark-v2.svg">
-  <img alt="Tech stack from LinkedIn skills: Go, PHP, AWS, Kubernetes, Terraform, EKS, Helm, Docker, Elasticsearch, MySQL, PostgreSQL, RabbitMQ, SQS, Magento, Swoole, Laravel, Symfony, Ansible, Prometheus, Grafana, GitHub Actions, Argo CD, GitLab CI" src="panel-tech-light-v2.svg" width="100%">
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="panel-tech-dark-mobile-v3.svg">
+  <source media="(max-width: 700px)" srcset="panel-tech-light-mobile-v3.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="panel-tech-dark-v3.svg">
+  <img alt="Tech stack from LinkedIn skills: Go, PHP, AWS, Kubernetes, Terraform, EKS, Helm, Docker, Elasticsearch, MySQL, PostgreSQL, RabbitMQ, SQS, Magento, Swoole, Laravel, Symfony, Ansible, Prometheus, Grafana, GitHub Actions, Argo CD, GitLab CI" src="panel-tech-light-v3.svg" width="100%">
 </picture>
 
 <picture>
