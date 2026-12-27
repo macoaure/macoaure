@@ -16,12 +16,7 @@ Mais de 10 anos construindo e liderando times de backend e plataforma, com exper
 
 **RUNTIME** · OCR -90% MANUAL DATA ENTRY · MEM -50% CRITICAL SERVICES · CPU -30% CRITICAL SERVICES · EXP 10+ YEARS
 
-| MOD | DESCRIPTION | STACK | STATUS |
-|---|---|---|---|
-| A01 | API GATEWAY | PHP / GO | OK |
-| A02 | JOB SCHEDULER | QUEUES | OK |
-| A03 | DATA PROCESSING | OCR | OK |
-| A04 | OBSERVABILITY | AWS | OK |
+**MODULE INDEX** · A01 API GATEWAY, PHP / GO, OK · A02 JOB SCHEDULER, QUEUES, OK · A03 DATA PROCESSING, OCR, OK · A04 OBSERVABILITY, AWS, OK
 
 <picture>
   <source media="(max-width: 700px)" srcset="section-03-stack-mobile-v2.svg">
