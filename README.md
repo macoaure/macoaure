@@ -23,10 +23,10 @@ Tech Lead, Engineering Manager and Senior Backend Engineer with 10+ years buildi
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="panel-tech-dark-mobile-v4.svg">
-  <source media="(max-width: 700px)" srcset="panel-tech-light-mobile-v4.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="panel-tech-dark-v4.svg">
-  <img alt="Tech stack: Go, PHP, Node.js, Rust, Java, Vue.js, AWS, Kubernetes, Terraform, EKS, Helm, Docker, S3, Elasticsearch, MySQL, PostgreSQL, Redis, RabbitMQ, SQS, Magento, Swoole, Hyperf, Laravel, Symfony, Spring Boot, Ansible, Prometheus, Grafana, GitHub Actions, Argo CD, GitLab CI" src="panel-tech-light-v4.svg" width="100%">
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="panel-tech-dark-mobile-v5.svg">
+  <source media="(max-width: 700px)" srcset="panel-tech-light-mobile-v5.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="panel-tech-dark-v5.svg">
+  <img alt="Tech stack: Languages Go, PHP, Node.js, Rust, Java. Frameworks Vue.js, Laravel, Symfony, Swoole, Hyperf, Spring Boot, Magento. Cloud AWS, Kubernetes, Terraform, EKS, Helm, S3. Data Elasticsearch, MySQL, PostgreSQL, Redis. Messaging RabbitMQ, SQS. Platform Docker, Ansible, Prometheus, Grafana, GitHub Actions, Argo CD, GitLab CI" src="panel-tech-light-v5.svg" width="100%">
 </picture>
 
 <picture>
