@@ -12,13 +12,12 @@
 
 10+ years building and leading backend and platform teams, with deep experience in Magento-based e-commerce. I work mostly with PHP and Go on AWS, with Kubernetes and Terraform.
 
-```text
-02 BUILD SPEC              RUNTIME
-CORE    PHP / GO           OCR  -90% MANUAL DATA ENTRY
-CLOUD   AWS / K8S          MEM  -50% CRITICAL SERVICES
-INFRA   TERRAFORM          CPU  -30% CRITICAL SERVICES
-DOMAIN  E-COMMERCE         EXP  10+ YEARS
-```
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="panel-spec-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="panel-spec-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="panel-spec-dark.svg">
+  <img alt="02 Build spec and runtime: PHP, Go, AWS, Kubernetes, Terraform, e-commerce, OCR -90%, memory -50%, CPU -30%, 10+ years" src="panel-spec-light.svg" width="100%">
+</picture>
 
 | MOD | DESCRIPTION | STACK | STATUS |
 |---|---|---|---|
@@ -32,14 +31,12 @@ DOMAIN  E-COMMERCE         EXP  10+ YEARS
   <img alt="03 STACK" src="section-03-stack-v3.svg" width="100%">
 </picture>
 
-```text
-CORE       PHP · GO
-CLOUD      AWS · KUBERNETES · TERRAFORM · DOCKER
-DATA       MYSQL · POSTGRESQL · REDIS
-MESSAGING  RABBITMQ · SQS
-COMMERCE   MAGENTO · LARAVEL · SWOOLE
-PLATFORM   LINUX · GITHUB ACTIONS · OBSERVABILITY
-```
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="panel-tech-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="panel-tech-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="panel-tech-dark.svg">
+  <img alt="Tech stack: PHP, Go, AWS, Kubernetes, Terraform, Docker, MySQL, PostgreSQL, Redis, RabbitMQ, SQS, Magento, Laravel, Swoole, Linux, GitHub Actions, observability" src="panel-tech-light.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(max-width: 700px)" srcset="section-04-research-mobile-v2.svg">
